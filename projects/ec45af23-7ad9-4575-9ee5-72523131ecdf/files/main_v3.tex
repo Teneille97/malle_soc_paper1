@@ -686,6 +686,18 @@ examined to infer the continuity of weathering in the treatments
 	excluded zero, and results were visualized using forest plots of
 	treatment--Control differences.
 
+	Directional Bayesian $p$-values ($p_{\mathrm{B}}$) were derived from
+	the posterior contrast distributions as the posterior tail
+	probability opposing the direction of the effect, defined as
+	$p_{\mathrm{B}} = 1 - P(T_1 > T_2)$ for positive contrasts and
+	$p_{\mathrm{B}} = P(T_1 > T_2)$ for negative contrasts (and
+	analogously relative to zero for regression coefficients). While
+	$p_{\mathrm{B}}$ provides an intuitive analogue to a one-sided
+	frequentist $p$-value, it is conceptually distinct because it
+	measures the posterior probability of an effect's direction given
+	the data and model rather than the frequency of observing extreme
+	data under a null hypothesis.
+
 	Associations between soil geochemical parameters and SoilR-derived
 	decomposition rates, transfer coefficients, pool ages, and system
 	transit time were investigated by performing correlation analyses
@@ -763,20 +775,22 @@ examined to infer the continuity of weathering in the treatments
 
 	\subsubsection{General soil chemistry and exchangeable cations}
 
-	Soil pH increased relative to the control under Bolsdorfer (+0.21;
-	95\% CrI: 0.05--0.37), lime (+0.19; 95\% CrI: 0.02--0.34), and H\"uhnerberg
-	(+0.16; 95\% CrI: 0.00--0.33), whereas the smaller increase under Eifelgold
-	was more uncertain (+0.10; $-0.07$ to 0.27;
-	Fig.~\ref{fig:pHECCEC_comparison}A). Soil EC and CEC changed
-	comparatively little, although Bolsdorfer showed a tendency toward
-	higher EC and base saturation. Exchangeable Ca increased across all
-	amendments (+0.34 to +0.50~cmol$_c$~kg$^{-1}$), while the clearest
-	treatment-specific differences involved Mg under H\"uhnerberg
-	(+0.27~cmol$_c$~kg$^{-1}$; 95\% CrI: 0.03--0.48) and K and Na under
-	Bolsdorfer (+0.08 and +0.03~cmol$_c$~kg$^{-1}$, respectively; 95\%
-		CrI: 0.003--0.15 and 0.01--0.05;
-	Fig.~\ref{fig:pHECCEC_comparison}B). Exchangeable Fe showed no
-	clear treatment differences.
+	Soil pH increased relative to the control under Bolsdorfer ($+0.21$;
+	$p_{\mathrm{B}} = 0.008$), lime ($+0.19$; $p_{\mathrm{B}} = 0.018$),
+	and H\"{u}hnerberg ($+0.16$; $p_{\mathrm{B}} = 0.025$), whereas the
+	smaller increase under Eifelgold was more uncertain ($+0.10$;
+	$p_{\mathrm{B}} = 0.117$; Fig.~\ref{fig:pHECCEC_comparison}A). Soil
+	EC and CEC changed comparatively little, although Bolsdorfer showed
+	a tendency toward higher EC and base saturation. Exchangeable Ca
+	increased across all amendments ($+0.34$ to
+	$+0.50~\mathrm{cmol}_{\mathrm{c}}~\mathrm{kg}^{-1}$), while the
+	clearest treatment-specific differences involved Mg under
+	H\"{u}hnerberg ($+0.27~\mathrm{cmol}_{\mathrm{c}}~\mathrm{kg}^{-1}$;
+	$p_{\mathrm{B}} = 0.015$) and K and Na under Bolsdorfer ($+0.08$ and
+		$+0.03~\mathrm{cmol}_{\mathrm{c}}~\mathrm{kg}^{-1}$, respectively;
+		$p_{\mathrm{B}} = 0.022$ and $p_{\mathrm{B}} = 0.001$;
+	Fig.~\ref{fig:pHECCEC_comparison}B). Exchangeable Fe showed no clear
+	treatment differences.
 
 	Across the individual plots, soil pH was positively associated with
 	acetic acid-extractable Ca (Spearman's $\rho$ = 0.757) and Mg ($\rho$
@@ -791,26 +805,30 @@ examined to infer the continuity of weathering in the treatments
 	Tessier extractions further distinguished the weathering pathways
 	(Fig.~\ref{fig:tessier_comparison}). Bolsdorfer produced the
 	clearest increases in acetic acid-extractable Na
-	(+0.138~mg~g$^{-1}$; 95\% CrI: 0.072--0.223) and K
-	(+0.077~mg~g$^{-1}$; 0.047--0.106), consistent with its Na-rich
-	feldspathoid mineralogy. H\"uhnerberg, in contrast, showed the
-	strongest increase in acetic acid-extractable Mg
-	(+0.016~mg~g$^{-1}$; 0.008--0.023), alongside increases in
-	hydroxylamine-extractable Fe (+0.426~mg~g$^{-1}$; 0.012--0.803) and
-	Si (+0.361~mg~g$^{-1}$; 0.062--0.634). Bolsdorfer also increased
-	hydroxylamine-extractable Si (+0.307~mg~g$^{-1}$; 0.016--0.579).
-	Eifelgold showed a smaller increase in acetic acid-extractable Na,
-	whereas lime produced modest changes in oxidizable Fe,
-	Al and Si fractions.
+	($+0.138~\mathrm{mg}~\mathrm{g}^{-1}$; $p_{\mathrm{B}} < 0.001$) and
+	K ($+0.077~\mathrm{mg}~\mathrm{g}^{-1}$; $p_{\mathrm{B}} < 0.001$),
+	consistent with its Na-rich feldspathoid mineralogy. H\"{u}hnerberg,
+	in contrast, showed the strongest increase in acetic
+	acid-extractable Mg ($+0.016~\mathrm{mg}~\mathrm{g}^{-1}$;
+	$p_{\mathrm{B}} = 0.001$), alongside increases in
+	hydroxylamine-extractable Fe ($+0.426~\mathrm{mg}~\mathrm{g}^{-1}$;
+	$p_{\mathrm{B}} = 0.022$) and Si
+	($+0.361~\mathrm{mg}~\mathrm{g}^{-1}$; $p_{\mathrm{B}} = 0.012$).
+	Bolsdorfer also increased hydroxylamine-extractable Si
+	($+0.307~\mathrm{mg}~\mathrm{g}^{-1}$; $p_{\mathrm{B}} = 0.021$).
+	Eifelgold showed a smaller increase in acetic acid-extractable Na
+	($+0.058~\mathrm{mg}~\mathrm{g}^{-1}$; $p_{\mathrm{B}} = 0.023$),
+	whereas lime produced modest changes in oxidizable Fe, Al and Si fractions.
 
 	\subsubsection{Amorphous and crystalline metal oxides}
 
 	Changes in oxalate:DCB extraction ratios provided further evidence
 	of contrasting reactive mineral responses
 	(Fig.~\ref{fig:Oxalate_DCB_comparisons}). The
-	oxalate:DCB-extractable Si ratio increased under Bolsdorfer (+0.78;
-	95\% CrI: 0.34--1.16) and Eifelgold (+0.40; 0.02--0.75), but
-	changed less under H\"uhnerberg. Oxalate-extractable Fe:Si and
+	oxalate:DCB-extractable Si ratio increased under Bolsdorfer
+	($+0.78$; $p_{\mathrm{B}} = 0.002$) and Eifelgold ($+0.40$;
+	$p_{\mathrm{B}} = 0.020$), but changed less under
+	H\"{u}hnerberg.Oxalate-extractable Fe:Si and
 	Al:Si ratios decreased across all silicate amendments, with the
 	largest decreases generally occurring under Bolsdorfer and
 	Eifelgold. The plot-level correlation analysis further revealed
@@ -834,41 +852,46 @@ examined to infer the continuity of weathering in the treatments
 		Despite the contrasting geochemical responses, bulk SOC, oPOM-C and
 		MAOM-C showed no clear differences among treatments after three
 		years. The most evident stock response was instead an increase in
-		fPOM-C under H\"uhnerberg (+10.54~g~C~kg$^{-1}$; 95\% CrI:
-		0.49--19.65) and a similar but more uncertain tendency under
-		Bolsdorfer (+9.11~g~C~kg$^{-1}$; $-0.79$ to 18.67). Smaller
-		increases occurred under lime and Eifelgold. These results suggest
-		that amendment effects were more apparent in particulate C
-		allocation than in the accumulation of mineral-associated or
-		occluded organic matter.
+		fPOM-C under H\"{u}hnerberg
+		($+10.54~\mathrm{g}~\mathrm{C}~\mathrm{kg}^{-1}$; $p_{\mathrm{B}} =
+		0.021$) and a similar but more uncertain tendency under Bolsdorfer
+		($+9.11~\mathrm{g}~\mathrm{C}~\mathrm{kg}^{-1}$; $p_{\mathrm{B}} =
+		0.033$). Smaller increases occurred under lime and Eifelgold. These
+		results suggest that amendment effects were more apparent in
+		particulate C allocation than in the accumulation of
+		mineral-associated or occluded organic matter.
 
 		Radiocarbon signatures likewise showed no clear treatment
-		differences in bulk, oPOM or MAOM $\Delta^{14}$C
-		(Fig.~\ref{fig:C14C_comparison}). Bulk $\Delta^{14}$C tended to
-		decrease under Bolsdorfer ($-22.49$\textperthousand{}; 95\% CrI:
-		$-59.11$ to 14.14), whereas fPOM $\Delta^{14}$C tended to increase
-		under H\"uhnerberg (+22.20\textperthousand{}; $-0.54$ to 42.72).
-		Thus, the greater fPOM-C concentrations under H\"uhnerberg and
-		Bolsdorfer were not accompanied by clear increases in the more
+		differences in bulk, oPOM or MAOM $\Delta^{14}\mathrm{C}$
+		(Fig.~\ref{fig:C14C_comparison}). Bulk $\Delta^{14}\mathrm{C}$
+		tended to decrease under Bolsdorfer ($-22.49$\textperthousand{};
+		$p_{\mathrm{B}} = 0.107$), whereas fPOM $\Delta^{14}\mathrm{C}$
+		tended to increase under H\"{u}hnerberg
+		($+22.20$\textperthousand{}; $p_{\mathrm{B}} = 0.028$). Thus, the
+		greater fPOM-C concentrations under H\"{u}hnerberg and Bolsdorfer
+		were not accompanied by clear increases in the more
 		mineral-associated C fractions or consistent shifts in their
 		radiocarbon signatures.
 
 		Bayesian regression models identified several relationships between
 		soil properties and C pools that help interpret these patterns
-		(Tables~\ref{tab:cd14c_mod_perf}--\ref{tab:coeffs_cd14c} and Fig.
-		\ref{fig:obs_vs_pred_C} and Fig. \ref{fig:obs_vs_pred_d14C}). Bulk SOC
-		was positively associated with exchangeable Ca (+0.178 percentage
-		points per predictor SD; 95\% CrI: 0.108--0.234), while oPOM-C was
-		positively associated with exchangeable Al (+4.37; 2.23--6.33) and
-		hydroxylamine-extractable Si (+3.21; 1.09--5.16). MAOM-C was
-		positively associated with water-stable aggregate fractal dimension
-		($D$-H$_2$O; +0.216; 0.152--0.275). For radiocarbon signatures,
-		bulk $\Delta^{14}$C was negatively associated with acetic
-		acid-extractable Na ($-19.04$\textperthousand{} per predictor SD;
-		95\% CrI: $-26.06$ to $-11.27$), whereas MAOM $\Delta^{14}$C was
-		positively associated with hydroxylamine-extractable Si
-		(+16.14\textperthousand{}; 9.17--22.86) and $D$-H$_2$O
-		(+15.26\textperthousand{}; 7.94--21.93). These associations
+		(Tables~\ref{tab:cd14c_mod_perf}--\ref{tab:coeffs_cd14c},
+		Fig.~\ref{fig:obs_vs_pred_C}, and Fig.~\ref{fig:obs_vs_pred_d14C}).
+		Bulk SOC was positively associated with exchangeable Ca ($+0.178$
+		percentage points per predictor SD; $p_{\mathrm{B}} < 0.001$),
+		while oPOM-C was positively associated with exchangeable Al
+		($+4.37$; $p_{\mathrm{B}} < 0.001$) and hydroxylamine-extractable
+		Si ($+3.21$; $p_{\mathrm{B}} = 0.004$). MAOM-C was positively
+		associated with water-stable aggregate fractal dimension
+		($\mathrm{D\text{-}H}_{2}\mathrm{O}$; $+0.216$; $p_{\mathrm{B}} <
+		0.001$). For radiocarbon signatures, bulk $\Delta^{14}\mathrm{C}$
+		was negatively associated with acetic acid-extractable Na
+		($-19.04$\textperthousand{} per predictor SD; $p_{\mathrm{B}} <
+		0.001$), whereas MAOM $\Delta^{14}\mathrm{C}$ was positively
+		associated with hydroxylamine-extractable Si
+		($+16.14$\textperthousand{}; $p_{\mathrm{B}} < 0.001$) and
+		$\mathrm{D\text{-}H}_{2}\mathrm{O}$ ($+15.26$\textperthousand{};
+		$p_{\mathrm{B}} < 0.001$).These associations
 		highlight potential links between cation availability, reactive
 		Si-bearing phases, aggregate structure and C allocation, although
 		they do not establish causal mechanisms.
@@ -909,23 +932,27 @@ examined to infer the continuity of weathering in the treatments
 		constants
 		(Figs.~\ref{fig:pairs_plot_control}--\ref{fig:convergence_plot_Lime}).
 
-		Fast-pool decomposition rates ($k_f$) were higher under all
-		amendments (0.325--0.440~yr$^{-1}$) than in the control
-		(0.278~yr$^{-1}$), although treatment contrasts were uncertain. In
-		contrast, oPOM decomposition rates ($k_i$) tended to be lower
-		across amendments (0.027--0.053~yr$^{-1}$) than in the control
-		(0.056~yr$^{-1}$). The clearest difference in MAOM decomposition
-		($k_s$) occurred under H\"uhnerberg, where the posterior mean was
-		0.040~yr$^{-1}$ compared with 0.015~yr$^{-1}$ in the control
-		(difference: +0.024~yr$^{-1}$; 95\% CrI: $-0.010$ to 0.046).
+		Fast-pool decomposition rates ($k_{\mathrm{f}}$) were higher under
+		all amendments ($0.325$--$0.440~\mathrm{yr}^{-1}$) than in the
+		control ($0.278~\mathrm{yr}^{-1}$), although treatment contrasts
+		were uncertain. In contrast, oPOM decomposition rates
+		($k_{\mathrm{i}}$) tended to be lower across amendments
+		($0.027$--$0.053~\mathrm{yr}^{-1}$) than in the control
+		($0.056~\mathrm{yr}^{-1}$). The clearest difference in MAOM
+		decomposition ($k_{\mathrm{s}}$) occurred under H\"{u}hnerberg,
+		where the posterior mean was $0.040~\mathrm{yr}^{-1}$ compared with
+		$0.015~\mathrm{yr}^{-1}$ in the control (difference:
+		$+0.024~\mathrm{yr}^{-1}$; $p_{\mathrm{B}} = 0.075$).
 
-		The estimated oPOM-to-MAOM transfer coefficient ($\alpha_{is}$) was
-		higher under lime (+0.231; 95\% CrI: $-0.034$ to 0.456), Eifelgold
-		(+0.205; $-0.049$ to 0.446) and H\"uhnerberg (+0.174; $-0.055$ to
-		0.438) than under the control (0.051), whereas Bolsdorfer remained
-		close to the control (+0.001; $-0.079$ to 0.080;
+		The estimated oPOM-to-MAOM transfer coefficient
+		($\alpha_{\mathrm{is}}$) was higher under lime ($+0.231$;
+		$p_{\mathrm{B}} = 0.064$), Eifelgold ($+0.205$; $p_{\mathrm{B}} =
+		0.100$) and H\"{u}hnerberg ($+0.174$; $p_{\mathrm{B}} = 0.127$)
+		than under the control ($0.051$), whereas Bolsdorfer remained close
+		to the control ($+0.001$; $p_{\mathrm{B}} = 0.492$;
 		Fig.~\ref{fig:SoilRpars_comparisonA}). Thus, increased transfer
-		towards MAOM was not a consistent response across silicate amendments.
+		towards MAOM was not a consistent response across silicate
+		amendments ($r = -0.54$; $p_{\mathrm{B}} = 0.031$).
 
 		Estimated MAOM pool ages further distinguished the treatments
 		(Fig.~\ref{fig:SoilRpars_comparisonB}). Mean MAOM age was highest
@@ -948,7 +975,7 @@ examined to infer the continuity of weathering in the treatments
 		(Table~\ref{tab:soilr_corr_sub};
 		Fig.~\ref{fig:soilR_spearmancorr}). MAOM decomposition ($k_s$) was
 		negatively associated with exchangeable Al ($r=-0.54$;
-		$\Pr(r<0)=0.97$), while MAOM $\Delta^{14}$C was positively
+		$p_{\mathrm{B}} = 0.031$), while MAOM $\Delta^{14}$C was positively
 		associated with both hydroxylamine-extractable Si and water-stable
 		aggregate fractal dimension. Together with the positive
 		associations of these properties with oPOM-C and MAOM-C,
@@ -1458,12 +1485,18 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/pHECCEC_comparison.png}
-			\caption{Bayesian treatment-versus-control comparisons for soil
-				pH, electrical conductivity (EC), cation exchange capacity (CEC),
-				titratable acidity, base saturation, and
-				$\text{NH}_4\text{OAc}$-extractable exchangeable cations
-				($\text{Ca}, \text{Mg}, \text{K}, \text{Na}, \text{Mn}, \text{Al},
-			\text{Fe}$) three years after amendment application (February 2026).}
+			\caption{textbf{Soil pH and exchangeable cations.} Posterior
+				distributions of soil pH and exchangeable Ca, K, Mg, Na and Al
+				across the control, lime and silicate-amended treatments, three
+				years after treatment application. Distributions represent
+				posterior estimates from Bayesian regression models, with dashed
+				vertical lines indicating posterior medians. Coloured labels show
+				the Bayesian $p$-value ($p_{\mathrm{B}}$) for each amended
+				treatment relative to the control, calculated as $1 - \max[P(T >
+				C), P(T < C)]$, where $T$ and $C$ denote the treatment and control
+				posterior estimates, respectively. Lower $p_{\mathrm{B}}$ values
+				indicate stronger directional separation between treatment and
+			control estimates.}
 			\label{fig:pHECCEC_comparison}
 		\end{figure}
 
@@ -1472,11 +1505,19 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/tessier_comparisons.png}
-			\caption{Bayesian treatment-versus-control comparisons for
-				elements sequentially extracted via the modified Tessier
-				procedure: 1 M acetic acid (exchangeable/carbonate-associated),
-				hydroxylamine (reducible $\text{Fe/Mn}$ oxide-associated), and
-			$\text{H}_2\text{O}_2$ (oxidizable/organic-matter-associated) fractions.}
+			\caption{\textbf{Tessier fractions and selected oxalate ratios.}
+				Posterior distributions of exchangeable and mineral-associated
+				geochemical fractions across the control, lime and
+				silicate-amended treatments. Panels show the Tessier acetic
+				acid-extractable (carbonate-associated) Ca, K, Na and Mg
+				fractions; hydroxylamine-extractable (reducible) Fe, Al, Mn and Si
+				fractions; and selected oxalate-extractable element ratios
+				($\mathrm{Si}_{\mathrm{ox}}/\mathrm{DCB}$,
+					$\mathrm{Fe}_{\mathrm{ox}}/\mathrm{Si}_{\mathrm{ox}}$ and
+				$\mathrm{Al}_{\mathrm{ox}}/\mathrm{Si}_{\mathrm{ox}}$). Dashed
+				vertical lines indicate posterior medians, while coloured labels
+				show Bayesian $p$-values ($p_{\mathrm{B}}$) comparing each amended
+			treatment with the control.}
 			\label{fig:tessier_comparison}
 		\end{figure}
 
@@ -1513,14 +1554,22 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/SoilRpars_comparisonA.png}
-			\caption{Posterior comparisons of three-pool SoilR compartmental
-				model parameters (decomposition rate constants (panel A) for free
-					particulate ($k_f$), occluded particulate ($k_i$), and
-					mineral-associated ($k_s$) organic matter (yr$^{-1}$) and transfer
-					coefficients (panel B) from fPOM to oPOM ($\alpha_{fi}$) and oPOM
-				to MAOM ($\alpha_{is}$)) between amended treatments and the
-				unamended control (1,000 posterior draws per treatment after
-			20,000 burn-in iterations from 50,000 adaptive Metropolis MCMC steps).}
+			\caption{Posterior distributions of SoilR decomposition rates and
+				carbon transfer coefficients across the control, lime and
+				silicate-amended treatments.
+				(A) Decomposition rates of the free particulate organic matter
+				(fPOM), occluded particulate organic matter (oPOM) and
+				mineral-associated organic matter (MAOM) pools ($k_f$, $k_i$ and
+				$k_s$, respectively).
+				(B) Carbon transfer coefficients from fPOM to oPOM
+				($\alpha_{fi}$) and from oPOM to MAOM ($\alpha_{is}$).
+				Solid curves represent posterior distributions, and dotted
+				vertical lines indicate posterior medians. Coloured labels
+				indicate the Bayesian probability measure ($p_B$) comparing each
+				amended treatment with the control, calculated as
+				$1-\max[P(T>C),P(T<C)]$, where $T$ and $C$ denote treatment and
+				control posterior draws, respectively. Lower $p_B$ values indicate
+			greater directional separation between the posterior distributions.}
 			\label{fig:SoilRpars_comparisonA}
 		\end{figure}
 
@@ -1528,15 +1577,21 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/SoilRpars_comparisonB.png}
-			\caption{Posterior comparisons of three-pool SoilR compartmental
-				model parameters (pool ages (yr) (panel A) for free particulate
-					($k_f$), occluded particulate ($k_i$), and mineral-associated
-					($k_s$) organic matter, and whole-system carbon transit time (yr,
-						time from fPOM input to respiratory loss; plots shown for mean,
-				median and 95$^{th}$ percentile distributions) (panel B)) between
-				amended treatments and the unamended control (1,000 posterior
-					draws per treatment after 20,000 burn-in iterations from 50,000
-			adaptive Metropolis MCMC steps).}
+			\caption{Posterior comparisons of carbon-pool ages and
+				whole-system carbon transit times derived from the three-pool
+				SoilR compartmental model between the amended treatments and the
+				unamended control.
+				(A) Mean pool ages (yr) for free particulate organic matter
+				(fPOM), occluded particulate organic matter (oPOM), and
+				mineral-associated organic matter (MAOM).
+				(B) Whole-system carbon transit time (yr), representing the time
+				from fPOM input to respiratory loss, shown as posterior
+				distributions of the mean, median and 95th percentile.
+				Dotted vertical lines indicate posterior medians, and coloured
+				labels show the Bayesian probability measure ($p_B$) comparing
+				each amended treatment with the control. Posterior distributions
+				are based on 1,000 draws per treatment following 20,000 burn-in
+			iterations from 50,000 adaptive Metropolis MCMC steps.}
 			\label{fig:SoilRpars_comparisonB}
 		\end{figure}
 

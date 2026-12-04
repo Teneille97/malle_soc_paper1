@@ -129,17 +129,6 @@
     "isBinary": false
   },
   {
-    "id": "3lw3IwOgoW0bZLlX6dapj",
-    "name": "C14C_comparison.png",
-    "path": "/figures/C14C_comparison.png",
-    "type": "file",
-    "createdAt": 1796223587168,
-    "lastModified": 1796224687437,
-    "size": 908812,
-    "mimeType": "image/png",
-    "isBinary": true
-  },
-  {
     "id": "4NJoje2ICwz-Ue3FKeGFQ",
     "name": "subcaption.sty",
     "path": "/.texlyre_cache/__tex/subcaption.sty",
@@ -195,6 +184,17 @@
     "isBinary": true
   },
   {
+    "id": "5feLrTBVnCAcHbC2rdnIq",
+    "name": "pasted_1796398120281.png",
+    "path": "/images/pasted_1796398120281.png",
+    "type": "file",
+    "createdAt": 1796398120327,
+    "lastModified": 1796398120327,
+    "size": 560,
+    "mimeType": "image/png",
+    "isBinary": true
+  },
+  {
     "id": "5glt2BKy6pqLC28lzsjcg",
     "name": "cmtt12.pfb",
     "path": "/.texlyre_cache/__tex/cmtt12.pfb",
@@ -237,6 +237,17 @@
     "size": 1753,
     "mimeType": "application/octet-stream",
     "isBinary": false
+  },
+  {
+    "id": "7m7TyHvVQ4Pnab6cp-T4c",
+    "name": "Oxalate_DCB_comparisons.png",
+    "path": "/figures/Oxalate_DCB_comparisons.png",
+    "type": "file",
+    "createdAt": 1796399502508,
+    "lastModified": 1796399514884,
+    "size": 873474,
+    "mimeType": "image/png",
+    "isBinary": true
   },
   {
     "id": "8VjisHjW5yAr2iwdgn895",
@@ -379,6 +390,17 @@
     "isBinary": false
   },
   {
+    "id": "EAMWxSIpbxmH1692xHeS0",
+    "name": "SoilRpars_comparisonA.png",
+    "path": "/figures/SoilRpars_comparisonA.png",
+    "type": "file",
+    "createdAt": 1796399283307,
+    "lastModified": 1796399296341,
+    "size": 1026068,
+    "mimeType": "image/png",
+    "isBinary": true
+  },
+  {
     "id": "ExHOEjqvSOAcMHel6iuv5",
     "name": "amsgen.sty",
     "path": "/.texlyre_cache/__tex/amsgen.sty",
@@ -410,17 +432,6 @@
     "size": 8447,
     "mimeType": "application/octet-stream",
     "isBinary": false
-  },
-  {
-    "id": "FgJOC623iy-3W11mou0tx",
-    "name": "tessier_comparisons.png",
-    "path": "/figures/tessier_comparisons.png",
-    "type": "file",
-    "createdAt": 1796224288042,
-    "lastModified": 1796224492002,
-    "size": 862573,
-    "mimeType": "image/png",
-    "isBinary": true
   },
   {
     "id": "FnebM74YGt0H_VY4-BPAK",
@@ -603,17 +614,6 @@
     "createdAt": 1795016156796,
     "lastModified": 1795016156796,
     "size": 163337,
-    "mimeType": "image/png",
-    "isBinary": true
-  },
-  {
-    "id": "K1qe7YevBgafQ-WavjOZw",
-    "name": "FTIR_comparison.png",
-    "path": "/figures/FTIR_comparison.png",
-    "type": "file",
-    "createdAt": 1796223121715,
-    "lastModified": 1796224878107,
-    "size": 1133951,
     "mimeType": "image/png",
     "isBinary": true
   },
@@ -975,17 +975,6 @@
     "isBinary": true
   },
   {
-    "id": "USPmT9umz0XINIsm-HYEi",
-    "name": "SoilRpars_comparisonB.png",
-    "path": "/figures/SoilRpars_comparisonB.png",
-    "type": "file",
-    "createdAt": 1796218579396,
-    "lastModified": 1796224787524,
-    "size": 972170,
-    "mimeType": "image/png",
-    "isBinary": true
-  },
-  {
     "id": "VmcZc0RWRuSDuxVUQN21C",
     "name": "hpdftex.def",
     "path": "/.texlyre_cache/__tex/hpdftex.def",
@@ -1072,17 +1061,6 @@
     "size": 5766,
     "mimeType": "application/octet-stream",
     "isBinary": false
-  },
-  {
-    "id": "Xt4DQiwRzcMyGfXb0B3Fx",
-    "name": "SoilRpars_comparisonA.png",
-    "path": "/figures/SoilRpars_comparisonA.png",
-    "type": "file",
-    "createdAt": 1796218536969,
-    "lastModified": 1796224776849,
-    "size": 1028943,
-    "mimeType": "image/png",
-    "isBinary": true
   },
   {
     "id": "YJ6Tdw_TiUuf-hfLEoptM",
@@ -1329,10 +1307,21 @@
     "path": "/main_v3.tex",
     "type": "file",
     "createdAt": 1795437684109,
-    "lastModified": 1796323228645,
-    "size": 149420,
+    "lastModified": 1796399921598,
+    "size": 152522,
     "mimeType": "application/x-tex",
     "isBinary": false
+  },
+  {
+    "id": "fF7b_bf5ZEWnMZhekPKzC",
+    "name": "FTIR_comparison.png",
+    "path": "/figures/FTIR_comparison.png",
+    "type": "file",
+    "createdAt": 1796399450323,
+    "lastModified": 1796399463094,
+    "size": 1475198,
+    "mimeType": "image/png",
+    "isBinary": true
   },
   {
     "id": "fSaQ8gJOZSWaNm5CXK2Dd",
@@ -1377,6 +1366,15 @@
     "size": 940,
     "mimeType": "application/x-tex-tfm",
     "isBinary": true
+  },
+  {
+    "id": "fkqrqcXid-cgHe6P36rz_",
+    "name": "images",
+    "path": "/images",
+    "type": "directory",
+    "createdAt": 1793882720705,
+    "lastModified": 1796398120296,
+    "size": 0
   },
   {
     "id": "futX5xWJ2ajrqibSOtHjv",
@@ -1467,17 +1465,6 @@
     "isBinary": false
   },
   {
-    "id": "hjhsUDB1wKTK6if2g9MEX",
-    "name": "Oxalate_DCB_comparisons.png",
-    "path": "/figures/Oxalate_DCB_comparisons.png",
-    "type": "file",
-    "createdAt": 1796224321195,
-    "lastModified": 1796224350104,
-    "size": 369102,
-    "mimeType": "image/png",
-    "isBinary": true
-  },
-  {
     "id": "hmS4vPKrXvZXmkj4gf8Ir",
     "name": "ltxcmds.sty",
     "path": "/.texlyre_cache/__tex/ltxcmds.sty",
@@ -1555,6 +1542,17 @@
     "isBinary": false
   },
   {
+    "id": "jVjDs2QbT4IcHn5rBhhQZ",
+    "name": "pasted_1796398136833.png",
+    "path": "/images/pasted_1796398136833.png",
+    "type": "file",
+    "createdAt": 1796398136839,
+    "lastModified": 1796398136839,
+    "size": 560,
+    "mimeType": "image/png",
+    "isBinary": true
+  },
+  {
     "id": "jW-N090sGlwWxuemdqFX5",
     "name": "amsfonts.sty",
     "path": "/.texlyre_cache/__tex/amsfonts.sty",
@@ -1597,6 +1595,17 @@
     "size": 12560,
     "mimeType": "application/octet-stream",
     "isBinary": false
+  },
+  {
+    "id": "ks3HB7-p7x6eokXI2Jmwk",
+    "name": "SoilRpars_comparisonB.png",
+    "path": "/figures/SoilRpars_comparisonB.png",
+    "type": "file",
+    "createdAt": 1796399283308,
+    "lastModified": 1796399307422,
+    "size": 1151755,
+    "mimeType": "image/png",
+    "isBinary": true
   },
   {
     "id": "l7-c1YQsC7KyXPZ-Z8ni0",
@@ -1643,6 +1652,17 @@
     "isBinary": true
   },
   {
+    "id": "mVL7UHBaLvaoCIS8JiWLM",
+    "name": "C14C_comparison.png",
+    "path": "/figures/C14C_comparison.png",
+    "type": "file",
+    "createdAt": 1796399401924,
+    "lastModified": 1796399421298,
+    "size": 1234246,
+    "mimeType": "image/png",
+    "isBinary": true
+  },
+  {
     "id": "mqUop9TJyae1G4JufHrR-",
     "name": "sfrm1200.pfb",
     "path": "/.texlyre_cache/__tex/sfrm1200.pfb",
@@ -1672,6 +1692,17 @@
     "createdAt": 1795082855327,
     "lastModified": 1796225598019,
     "size": 1282607,
+    "mimeType": "image/png",
+    "isBinary": true
+  },
+  {
+    "id": "n--KzHmd7dKw16YrwCliQ",
+    "name": "pHECCEC_comparison.png",
+    "path": "/figures/pHECCEC_comparison.png",
+    "type": "file",
+    "createdAt": 1796399542428,
+    "lastModified": 1796399550071,
+    "size": 938851,
     "mimeType": "image/png",
     "isBinary": true
   },
@@ -1731,6 +1762,17 @@
     "isBinary": true
   },
   {
+    "id": "oCyZopbUQOZoNPZ30zSWx",
+    "name": "tessier_comparisons.png",
+    "path": "/figures/tessier_comparisons.png",
+    "type": "file",
+    "createdAt": 1796399605879,
+    "lastModified": 1796399614978,
+    "size": 1161795,
+    "mimeType": "image/png",
+    "isBinary": true
+  },
+  {
     "id": "oU36lg_rWmNHkUJY9JgQk",
     "name": "main_v1.tex",
     "path": "/main_v1.tex",
@@ -1740,17 +1782,6 @@
     "size": 0,
     "mimeType": "application/x-tex",
     "isBinary": false
-  },
-  {
-    "id": "oashv82J49zmmMzpH6Y_O",
-    "name": "temporal_porewater_Al.png",
-    "path": "/figures/temporal_porewater_Al.png",
-    "type": "file",
-    "createdAt": 1795093687436,
-    "lastModified": 1795093687436,
-    "size": 27112,
-    "mimeType": "image/png",
-    "isBinary": true
   },
   {
     "id": "octI4vP3S1T8YlvTit_cD",
@@ -1981,17 +2012,6 @@
     "isBinary": true
   },
   {
-    "id": "sR0DMn7qZLEu9wjCXYkid",
-    "name": "pHECCEC_comparison.png",
-    "path": "/figures/pHECCEC_comparison.png",
-    "type": "file",
-    "createdAt": 1796223976221,
-    "lastModified": 1796224463040,
-    "size": 605561,
-    "mimeType": "image/png",
-    "isBinary": true
-  },
-  {
     "id": "sbXCFRRLsTxiVl767cvNU",
     "name": "cmbx10.tfm",
     "path": "/.texlyre_cache/__tex/cmbx10.tfm",
@@ -2000,17 +2020,6 @@
     "lastModified": 1796317775969,
     "size": 1328,
     "mimeType": "application/x-tex-tfm",
-    "isBinary": true
-  },
-  {
-    "id": "sbulNlKUegl78WtBFSvgv",
-    "name": "temporal_porewater_Fe.png",
-    "path": "/figures/temporal_porewater_Fe.png",
-    "type": "file",
-    "createdAt": 1795093687436,
-    "lastModified": 1795093687436,
-    "size": 28779,
-    "mimeType": "image/png",
     "isBinary": true
   },
   {
@@ -2363,6 +2372,18 @@
     "isDeleted": true
   },
   {
+    "id": "9ar9cq0IXDB9BqFnMt6gq",
+    "name": "SoilR_fig2_ages_transit_time.png",
+    "path": "/figures/SoilR_fig2_ages_transit_time.png",
+    "type": "file",
+    "createdAt": 1796399283308,
+    "lastModified": 1796399307438,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
     "id": "9gV-uYa8CRqVr-A3vwA0u",
     "name": "pasted_1793882720677.png",
     "path": "/images/pasted_1793882720677.png",
@@ -2375,12 +2396,36 @@
     "isDeleted": true
   },
   {
+    "id": "9woiyLK8zWULnKpoKmfBV",
+    "name": "Posterior_Treatment_Densities_Carbon_and_Radiocarbon.png",
+    "path": "/figures/Posterior_Treatment_Densities_Carbon_and_Radiocarbon.png",
+    "type": "file",
+    "createdAt": 1796399401924,
+    "lastModified": 1796399421314,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
     "id": "FLYqC-CSRKLPx6pf4sk3j",
     "name": "Posterior_Contrast_Densities_Figure_1_Decomposition_Transfer.png",
     "path": "/figures/Posterior_Contrast_Densities_Figure_1_Decomposition_Transfer.png",
     "type": "file",
     "createdAt": 1796218536969,
     "lastModified": 1796224776856,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
+    "id": "MTzMlwS1pG4vj7eMWWgAK",
+    "name": "Posterior_Treatment_Densities_Oxalate_DCB_Ratios.png",
+    "path": "/figures/Posterior_Treatment_Densities_Oxalate_DCB_Ratios.png",
+    "type": "file",
+    "createdAt": 1796399502508,
+    "lastModified": 1796399514896,
     "size": 0,
     "mimeType": "image/png",
     "isBinary": true,
@@ -2423,6 +2468,18 @@
     "isDeleted": true
   },
   {
+    "id": "UG3hT-Xz_JTklWLXzol2-",
+    "name": "fig1_composite.png",
+    "path": "/figures/fig1_composite.png",
+    "type": "file",
+    "createdAt": 1796399542428,
+    "lastModified": 1796399550086,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
     "id": "Vds1LiFGttm3fXr0-mZjv",
     "name": "contrasts_fig3_composite.png",
     "path": "/figures/contrasts_fig3_composite.png",
@@ -2444,6 +2501,18 @@
     "size": 0,
     "mimeType": "application/x-tex",
     "isBinary": false,
+    "isDeleted": true
+  },
+  {
+    "id": "ZrS1J8c6WjiXglmWyEsUN",
+    "name": "Posterior_Treatment_Densities_FTIR.png",
+    "path": "/figures/Posterior_Treatment_Densities_FTIR.png",
+    "type": "file",
+    "createdAt": 1796399450323,
+    "lastModified": 1796399463118,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
     "isDeleted": true
   },
   {
@@ -2495,6 +2564,18 @@
     "isDeleted": true
   },
   {
+    "id": "dEQT22Nev-kAruD-DiHPw",
+    "name": "fig2_composite.png",
+    "path": "/figures/fig2_composite.png",
+    "type": "file",
+    "createdAt": 1796399605879,
+    "lastModified": 1796399614991,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
     "id": "fcDgJJiak91TAwWn78uNR",
     "name": "main_discussion_restructured.tex",
     "path": "/main_discussion_restructured.tex",
@@ -2504,16 +2585,6 @@
     "size": 0,
     "mimeType": "application/x-tex",
     "isBinary": false,
-    "isDeleted": true
-  },
-  {
-    "id": "fkqrqcXid-cgHe6P36rz_",
-    "name": "images",
-    "path": "/images",
-    "type": "directory",
-    "createdAt": 1793882720705,
-    "lastModified": 1795016133501,
-    "size": 0,
     "isDeleted": true
   },
   {
@@ -2565,12 +2636,48 @@
     "isDeleted": true
   },
   {
+    "id": "oashv82J49zmmMzpH6Y_O",
+    "name": "temporal_porewater_Al.png",
+    "path": "/figures/temporal_porewater_Al.png",
+    "type": "file",
+    "createdAt": 1795093687436,
+    "lastModified": 1796399564592,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
+    "id": "oft3R3tyUQGZ9T7Gh_bzd",
+    "name": "SoilR_fig1_decomposition_transfer.png",
+    "path": "/figures/SoilR_fig1_decomposition_transfer.png",
+    "type": "file",
+    "createdAt": 1796399283307,
+    "lastModified": 1796399296354,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
     "id": "s7ugtMGQrddkgkhge-c40",
     "name": "Primary_Forest_Aggregate_Stability.png",
     "path": "/figures/Primary_Forest_Aggregate_Stability.png",
     "type": "file",
     "createdAt": 1795012207981,
     "lastModified": 1795012225194,
+    "size": 0,
+    "mimeType": "image/png",
+    "isBinary": true,
+    "isDeleted": true
+  },
+  {
+    "id": "sbulNlKUegl78WtBFSvgv",
+    "name": "temporal_porewater_Fe.png",
+    "path": "/figures/temporal_porewater_Fe.png",
+    "type": "file",
+    "createdAt": 1795093687436,
+    "lastModified": 1796399570888,
     "size": 0,
     "mimeType": "image/png",
     "isBinary": true,
