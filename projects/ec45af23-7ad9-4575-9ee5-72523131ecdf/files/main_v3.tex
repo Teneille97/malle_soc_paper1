@@ -1505,16 +1505,13 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/tessier_comparisons.png}
-			\caption{\textbf{Tessier fractions and selected oxalate ratios.}
+			\caption{\textbf{Tessier fractions}
 				Posterior distributions of exchangeable and mineral-associated
-				geochemical fractions across the control, lime and
-				silicate-amended treatments. Panels show the Tessier acetic
+				cation pools across the control, lime and
+				silicate-amended treatments. Panels show selected Tessier acetic
 				acid-extractable (carbonate-associated) Ca, K, Na and Mg
-				fractions; hydroxylamine-extractable (reducible) Fe, Al, Mn and Si
-				fractions; and selected oxalate-extractable element ratios
-				($\mathrm{Si}_{\mathrm{ox}}/\mathrm{DCB}$,
-					$\mathrm{Fe}_{\mathrm{ox}}/\mathrm{Si}_{\mathrm{ox}}$ and
-				$\mathrm{Al}_{\mathrm{ox}}/\mathrm{Si}_{\mathrm{ox}}$). Dashed
+				fractions and hydroxylamine-extractable (reducible) Fe, Al, Mn and Si
+				fractions. Dashed
 				vertical lines indicate posterior medians, while coloured labels
 				show Bayesian $p$-values ($p_{\mathrm{B}}$) comparing each amended
 			treatment with the control.}
@@ -1526,11 +1523,16 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/Oxalate_DCB_comparisons.png}
-			\caption{Bayesian treatment-versus-control comparisons for ratios
-				of poorly crystalline/short-range-order oxide-associated elements
-				(0.2 M acid ammonium oxalate, pH 3, dark) relative to crystalline
-				plus poorly crystalline oxides (dithionite-citrate-bicarbonate,
-			DCB) and elemental $\text{Fe:Si}$ and $\text{Al:Si}$ oxalate ratios.}
+			\caption{
+				Posterior comparisons of oxalate-extractable and
+				dithionite-citrate-bicarbonate (DCB)-extractable elements between
+				the amended treatments and the unamended control.
+				Ratios of poorly crystalline and short-range-order
+				oxide-associated elements, extracted using 0.2 M acid ammonium
+				oxalate (pH 3, in the dark), relative to total crystalline plus
+				poorly crystalline oxide-associated elements extracted using DCB
+				are shown alongside oxalate-extractable elemental ratios of Fe:Si and Al:Si.
+			}
 			\label{fig:Oxalate_DCB_comparisons}
 		\end{figure}
 
@@ -1539,13 +1541,16 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/C14C_comparison.png}
-			\caption{Bayesian treatment-versus-control comparisons of organic
-				carbon concentrations and radiocarbon signatures
-				($\Delta^{14}\text{C}$, \textperthousand{}) in bulk soil and
-				sodium polytungstate (SPT, $1.60\text{--}1.62\text{ g cm}^{-3}$)
-				density fractions: free particulate (fPOM), occluded particulate
-				(oPOM, dispersed at $450\text{ J mL}^{-1}$), and
-			mineral-associated organic matter (MAOM).}
+			\caption{
+				Posterior comparisons of organic carbon concentrations and
+				radiocarbon signatures ($\Delta^{14}\mathrm{C}$,
+				\textperthousand{}) between the amended treatments and the
+				unamended control in bulk soil and sodium polytungstate (SPT,
+				$1.60$--$1.62\ \mathrm{g\ cm}^{-3}$) density fractions.
+				Fractions comprise free particulate organic matter (fPOM),
+				occluded particulate organic matter (oPOM, dispersed at
+				$450\ \mathrm{J\ mL}^{-1}$), and mineral-associated organic matter (MAOM).
+			}
 			\label{fig:C14C_comparison}
 		\end{figure}
 
@@ -1554,44 +1559,53 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/SoilRpars_comparisonA.png}
-			\caption{Posterior distributions of SoilR decomposition rates and
-				carbon transfer coefficients across the control, lime and
-				silicate-amended treatments.
-				(A) Decomposition rates of the free particulate organic matter
-				(fPOM), occluded particulate organic matter (oPOM) and
-				mineral-associated organic matter (MAOM) pools ($k_f$, $k_i$ and
-				$k_s$, respectively).
+			\caption{
+				Posterior comparisons of three-pool SoilR compartmental model
+				parameters between the amended treatments and the unamended control.
+				(A) Decomposition rate constants ($\mathrm{yr}^{-1}$) for free
+				particulate organic matter (fPOM; $k_f$), occluded particulate
+				organic matter (oPOM; $k_i$), and mineral-associated organic
+				matter (MAOM; $k_s$).
 				(B) Carbon transfer coefficients from fPOM to oPOM
 				($\alpha_{fi}$) and from oPOM to MAOM ($\alpha_{is}$).
-				Solid curves represent posterior distributions, and dotted
-				vertical lines indicate posterior medians. Coloured labels
-				indicate the Bayesian probability measure ($p_B$) comparing each
-				amended treatment with the control, calculated as
+				Dotted vertical lines indicate posterior medians, and coloured
+				labels show the Bayesian probability measure ($p_B$) comparing
+				each amended treatment with the control, calculated as
 				$1-\max[P(T>C),P(T<C)]$, where $T$ and $C$ denote treatment and
-				control posterior draws, respectively. Lower $p_B$ values indicate
-			greater directional separation between the posterior distributions.}
+				control posterior draws, respectively. Lower $p_B$ values
+				indicate greater directional separation between posterior
+				distributions. Posterior distributions are based on 1,000 draws
+				per treatment following 20,000 burn-in iterations from 50,000
+				adaptive Metropolis MCMC steps.
+			}
 			\label{fig:SoilRpars_comparisonA}
 		\end{figure}
 
 		\clearpage
+
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/SoilRpars_comparisonB.png}
-			\caption{Posterior comparisons of carbon-pool ages and
-				whole-system carbon transit times derived from the three-pool
-				SoilR compartmental model between the amended treatments and the
-				unamended control.
-				(A) Mean pool ages (yr) for free particulate organic matter
-				(fPOM), occluded particulate organic matter (oPOM), and
+			\caption{
+				Posterior comparisons of carbon-pool ages and whole-system carbon
+				transit times derived from the three-pool SoilR compartmental
+				model between the amended treatments and the unamended control.
+				(A) Mean pool ages ($\mathrm{yr}$) for free particulate organic
+				matter (fPOM), occluded particulate organic matter (oPOM), and
 				mineral-associated organic matter (MAOM).
-				(B) Whole-system carbon transit time (yr), representing the time
-				from fPOM input to respiratory loss, shown as posterior
-				distributions of the mean, median and 95th percentile.
+				(B) Whole-system carbon transit time ($\mathrm{yr}$),
+				representing the time from fPOM input to respiratory loss, shown
+				as posterior distributions of the mean, median and 95th percentile.
 				Dotted vertical lines indicate posterior medians, and coloured
 				labels show the Bayesian probability measure ($p_B$) comparing
-				each amended treatment with the control. Posterior distributions
-				are based on 1,000 draws per treatment following 20,000 burn-in
-			iterations from 50,000 adaptive Metropolis MCMC steps.}
+				each amended treatment with the control, calculated as
+				$1-\max[P(T>C),P(T<C)]$, where $T$ and $C$ denote treatment and
+				control posterior draws, respectively. Lower $p_B$ values
+				indicate greater directional separation between posterior
+				distributions. Posterior distributions are based on 1,000 draws
+				per treatment following 20,000 burn-in iterations from 50,000
+				adaptive Metropolis MCMC steps.
+			}
 			\label{fig:SoilRpars_comparisonB}
 		\end{figure}
 
@@ -2895,11 +2909,19 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/FTIR_comparison.png}
-			\caption{Bayesian treatment-versus-control comparisons of relative
-				changes ($\Delta A_{\text{band}}$, \%) in integrated ATR-FTIR band
-				areas following 1 M $\text{NH}_4\text{OAc}$ (pH 7) cation
-				extraction on ALS baseline-corrected, L2 vector-normalised spectra
-			(800--3000 cm$^{-1}$)}.
+			\caption{
+				Posterior comparisons of relative changes in integrated
+				attenuated total reflectance Fourier-transform infrared
+				(ATR-FTIR) band areas ($\Delta A_{\mathrm{band}}$, \%) following
+				cation extraction with 1 M ammonium acetate ($\mathrm{NH_4OAc}$,
+				pH 7) between the amended treatments and the unamended control.
+				Band areas were integrated from ALS baseline-corrected, L2
+				vector-normalised spectra over the
+				$800$--$3000\ \mathrm{cm}^{-1}$ spectral range. Changes in band
+				areas represent relative differences following extraction and
+				provide an indication of changes in the spectral features
+				associated with the extracted cation fraction.
+			}
 			\label{fig:FTIR_comparison}
 		\end{figure}
 
@@ -2908,12 +2930,16 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.0\textwidth]{figures/aggstab_comparison.png}
-			\caption{Bayesian treatment-versus-control comparisons for
-				wet-sieving aggregate stability indices—mean weight diameter
-				(MWD), geometric mean diameter (GMD), and fractal dimension
-				($D$)—under baseline $\text{H}_2\text{O}$ soaking and as
-				$\text{Oxalate}:\text{H}_2\text{O}$ ratios isolating
-			oxalate-extractable cementing phases.}
+			\caption{
+				Posterior comparisons of soil aggregate stability indices between
+				the amended treatments and the unamended control.
+				Wet-sieving indices comprise mean weight diameter (MWD),
+				geometric mean diameter (GMD), and aggregate fractal dimension
+				($D$), measured following water ($\mathrm{H_2O}$) soaking.
+				Oxalate-to-water ratios ($\mathrm{Oxalate}:\mathrm{H_2O}$) are
+				also shown to assess the relative contribution of
+				oxalate-extractable cementing phases to aggregate stability.
+			}
 			\label{fig:aggstab_comparison}
 		\end{figure}
 
