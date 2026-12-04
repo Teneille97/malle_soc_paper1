@@ -665,7 +665,12 @@ examined to infer the continuity of weathering in the treatments
 	a function of treatment using a Student-$t$ likelihood (4 degrees
 	of freedom), regularizing normal priors ($\mu \sim
 	\mathcal{N}(0,1)$) for treatment-specific parameters, and a
-	half-Student-$t$ prior for the residual standard deviation. Models
+	half-Student-$t$ prior for the residual standard deviation. Weakly
+	informative priors were used to regularise treatment-effect
+	estimates, given the relatively small sample size and limited
+	within-treatment replication, thereby stabilising model estimation
+	and reducing the risk of overfitting while constraining implausibly
+	large effects on the standardised response scale. Models
 	were fitted using four MCMC chains, each with 2000 warm-up and 2000
 	sampling iterations. Treatment effects were quantified as posterior
 	contrasts against the untreated Control for Lime, H\"uhnerberg,
@@ -875,13 +880,15 @@ examined to infer the continuity of weathering in the treatments
 
 		Bayesian regression models identified several relationships between
 		soil properties and C pools that help interpret these patterns
-		(Tables~\ref{tab:cd14c_mod_perf}--\ref{tab:coeffs_cd14c},
+		(Tables~\ref{tab:cd14c_mod_perf}--\ref{tab:coeffs_cd14c}, Fig.
+			\ref{fig:predictor_importance_C_d14C},
 		Fig.~\ref{fig:obs_vs_pred_C}, and Fig.~\ref{fig:obs_vs_pred_d14C}).
 		Bulk SOC was positively associated with exchangeable Ca ($+0.178$
 		percentage points per predictor SD; $p_{\mathrm{B}} < 0.001$),
 		while oPOM-C was positively associated with exchangeable Al
 		($+4.37$; $p_{\mathrm{B}} < 0.001$) and hydroxylamine-extractable
-		Si ($+3.21$; $p_{\mathrm{B}} = 0.004$). MAOM-C was positively
+		Si ($+3.21$; $p_{\mathrm{B}} = 0.004$) (Fig.
+		\ref{fig:predictor_importance_C_d14C}A). MAOM-C was positively
 		associated with water-stable aggregate fractal dimension
 		($\mathrm{D\text{-}H}_{2}\mathrm{O}$; $+0.216$; $p_{\mathrm{B}} <
 		0.001$). For radiocarbon signatures, bulk $\Delta^{14}\mathrm{C}$
@@ -891,7 +898,8 @@ examined to infer the continuity of weathering in the treatments
 		associated with hydroxylamine-extractable Si
 		($+16.14$\textperthousand{}; $p_{\mathrm{B}} < 0.001$) and
 		$\mathrm{D\text{-}H}_{2}\mathrm{O}$ ($+15.26$\textperthousand{};
-		$p_{\mathrm{B}} < 0.001$).These associations
+		$p_{\mathrm{B}} < 0.001$) (Fig.
+		\ref{fig:predictor_importance_C_d14C}B).These associations
 		highlight potential links between cation availability, reactive
 		Si-bearing phases, aggregate structure and C allocation, although
 		they do not establish causal mechanisms.
@@ -1016,23 +1024,14 @@ examined to infer the continuity of weathering in the treatments
 		alkalinity were accompanied by variation in readily extractable base cations.
 
 		Plot-level correlations further revealed positive associations
-		between hydroxylamine-extractable Fe and Si, and between
-		hydroxylamine-extractable Si and H$_2$O$_2$-extractable Fe. These
-		relationships indicate covariation among operationally defined Fe
-		and Si pools, potentially reflecting interacting processes of
-		silicate dissolution and secondary phase formation. However,
-		operational extractions alone cannot
-		establish the identity of the secondary minerals formed.
-
-		The plot-level correlations further indicate that
-		hydroxylamine-extractable Fe and Si
-		were strongly positively associated, while
-		hydroxylamine-extractable Si was also positively associated with
-		H$_2$O$_2$-extractable Fe. These relationships suggest that
-		variation in extractable Si was accompanied by variation in Fe
-		partitioning across the experimental plots. Such covariation may
-		reflect interacting processes of silicate dissolution, element
-		redistribution and secondary phase formation.
+		between hydroxylamine-extractable Fe and Si, as well as between
+		hydroxylamine-extractable Si and H$_2$O$_2$-extractable Fe,
+		indicating that variation in extractable Si coincided with shifts
+		in Fe partitioning across experimental plots. This covariation
+		among operationally defined Fe and Si pools likely reflects coupled
+		silicate dissolution, element redistribution, and secondary phase
+		formation, although operational extractions alone cannot identify
+		the specific secondary minerals formed.
 
 		The negative associations of the Al:Si ratio with acetic
 		acid-extractable K and Na further highlight covariation between
@@ -1043,7 +1042,22 @@ examined to infer the continuity of weathering in the treatments
 		increases in bulk SOC, oPOM-C or MAOM-C. The clearest concentration
 		response was instead higher fPOM-C under H\"uhnerberg and
 		Bolsdorfer, suggesting that weathering altered C allocation and
-		turnover more readily than it increased C accumulation in protected fractions.
+		turnover more readily than it increased C accumulation in protected
+		fractions. These muted bulk SOC responses align with emerging field-scale ERW
+		syntheses, which show that while silicate amendments reliably
+		increase soil pH and base cation availability, short- to
+		medium-term changes in bulk SOC stocks are highly variable and
+		frequently neutral \citep{Kantola2023,Skov2024,Verbruggen2021}.
+		Several ERW and liming studies report that alleviating soil acidity
+		and nutrient limitation can stimulate microbial activity and
+		accelerate organic matter mineralization, potentially offsetting
+		new C inputs or mineral stabilization
+		\citep{Paradelo2015,Dietzen2018,tePas2023}. Our fractionation and
+		radiocarbon modeling results help reconcile these conflicting bulk
+		SOC observations in the ERW literature by showing that active
+		mineral weathering can substantially reorganize internal C pools
+		(e.g., increasing fPOM-C and altering $\alpha_{is}$) even when net
+		bulk SOC stocks remain unchanged.
 
 		\subsection{Weathering altered carbon allocation, but evidence for
 		increased physical and mineral protection was limited}
@@ -1066,8 +1080,23 @@ examined to infer the continuity of weathering in the treatments
 		decoupling. High Na$^{+}$ concentrations can promote clay
 		dispersion and compete with polyvalent cations for negatively
 		charged exchange sites and organic functional groups, potentially
-		limiting aggregation and mineral--organic associations. The negative
-		association between acetic acid-extractable Na and bulk $\Delta^14$C
+		limiting aggregation and mineral--organic associations. In the
+		context of ERW feedstock selection, much of the literature
+		emphasizes rapid dissolution kinetics as a primary criterion for
+		maximizing inorganic carbon removal
+		\citep{Beerling2020,Renforth2012}. However, our Bolsdorfer results
+		support warnings that fast-weathering, Na-rich alkaline feedstocks
+		(such as nepheline-bearing phonolites or certain industrial slags)
+		can introduce sodicity risks that degrade soil physical structure
+		and inhibit polyvalent cation bridging
+		\citep{Beerling2018,Rinder2021}. This demonstrates a critical
+		biogeochemical trade-off in ERW: minerals that weather fastest to
+		generate alkalinity do not necessarily supply the divalent cations
+		($\text{Ca}^{2+}$, $\text{Mg}^{2+}$) required to stabilize organic
+		carbon.
+
+		The negative association between acetic acid-extractable Na and
+		bulk $\Delta^{14}$C
 		suggests that Na-rich weathering environments were associated with
 		differences in bulk SOC radiocarbon composition, although this does
 		not establish a direct effect on C persistence. Similarly, the
@@ -1107,10 +1136,21 @@ examined to infer the continuity of weathering in the treatments
 		(oxyhydr)oxides \citep{sun2026tradeoff,khomo2017timescales}. The
 		higher modeled MAOM decomposition rate is consistent with this
 		possibility, although the specific binding mechanisms were not
-		directly measured.
+		directly measured. Comparable dynamics have been observed in ERW
+		experiments using olivine- or dunite-rich feedstocks, where rapid
+		$\text{Mg}^{2+}$ release and pH elevation stimulate microbial
+		respiration and accelerate the turnover of labile and
+		mineral-associated C pools \citep{Dietzen2018,Amann2020,tePas2023}.
+		Furthermore, while ERW models often assume that newly formed
+		secondary phyllosilicates and (oxyhydr)oxides will monotonically
+		increase MAOM storage capacity \citep{Goll2021,Vicca2022}, our
+		findings align with recent soil organic matter frameworks showing
+		that mineral addition or transformation can initially create weakly
+		sorbed, microbially accessible MAOM fractions that cycle rapidly
+		before long-term stabilization occurs \citep{Jilling2018,Lavallee2020}.
 
 		At the plot level, hydroxylamine-extractable Si was positively
-		associated with both oPOM-C and MAOM $\Delta^14$C, while exchangeable
+		associated with both oPOM-C and MAOM $\Delta^{14}$C, while exchangeable
 		Al was positively associated with oPOM-C and negatively associated
 		with modelled MAOM decomposition. These relationships suggest
 		potential links between reactive mineral phases, polyvalent cations
@@ -1120,7 +1160,7 @@ examined to infer the continuity of weathering in the treatments
 		Aggregate stability responses under H"uhnerberg were limited, despite
 		tendencies towards higher water-stable GMD and MWD. At the plot
 		level, the fractal dimension of water-stable aggregates was
-		positively associated with both MAOM-C and MAOM $\Delta^14$C, while
+		positively associated with both MAOM-C and MAOM $\Delta^{14}$C, while
 		also covarying positively with CEC-associated Al. Acetic
 		acid-extractable Ca was positively associated with the
 		$D_{ox}:D_{H_2O}$ ratio.
@@ -1185,7 +1225,20 @@ examined to infer the continuity of weathering in the treatments
 		\citep{Rowley2018,Buss2024,sokol2024reduced,rowley2021calcium}.
 		However, the absence of a clear increase in bulk SOC or MAOM-C
 		under lime indicates that these processes did not necessarily
-		result in measurable additional C accumulation over the study period.
+		result in measurable additional C accumulation over the study
+		period. This gradual response parallels field trials using
+		slower-weathering basaltic feedstocks, where sustained, moderate
+		release of $\text{Ca}^{2+}$, $\text{Mg}^{2+}$, and dissolved Si
+		supports gradual organo-mineral association without triggering the
+		acute pH shocks or microbial priming associated with rapid
+		dissolution \citep{Kelland2020,Kantola2023,Buckingham2023}.
+		Moreover, the comparable transit times observed under Eifelgold and
+		agricultural lime reinforce recent calls to include conventional
+		liming controls in ERW trials \citep{Dietzen2018,Skov2024}, as
+		Ca-mediated flocculation and pH-driven shifts in microbial carbon
+		use efficiency can drive similar short-term SOC stabilization
+		trajectories regardless of whether alkalinity is supplied by
+		carbonates or silicates \citep{Rowley2018,Malik2018}.
 
 		Taken together, the treatment comparisons demonstrate that
 		weathering-induced changes in C allocation and modeled turnover
@@ -1230,6 +1283,17 @@ examined to infer the continuity of weathering in the treatments
 		radiocarbon measurements, will therefore be essential to determine
 		whether the modelled differences translate into sustained changes in
 		soil C storage under continued agricultural management.
+
+		From a Measurement, Reporting, and Verification (MRV) perspective,
+		these findings caution against assuming additive organic carbon
+		co-benefits in ERW carbon accounting frameworks solely from
+		weathering rates or alkalinity fluxes
+		\citep{Goll2021,Clarkson2024}. Because feedstock mineralogy governs
+		whether weathering promotes C persistence or accelerates MAOM
+		turnover, ERW deployments aimed at maximizing net greenhouse gas
+		removal must evaluate organic and inorganic carbon pathways jointly
+		over multi-year timescales.
+
 		\section{Conclusions}
 		\label{sec:conclusions}
 
@@ -1295,7 +1359,7 @@ examined to infer the continuity of weathering in the treatments
 		Planck Institute for Biogeochemistry in Jena, Germany for
 		radiocarbon measurements.
 
-		\textbf{CRediT author contributions:} T.N.: Conceptualization,
+		\section*{CRediT author contributions:} T.N.: Conceptualization,
 		Methodology, Investigation, Data curation, Formal analysis, Data
 		visualization, Writing – original draft, Writing – review and
 		editing. L.S.: Formal analysis, Writing – review and editing. L.B.:
@@ -1607,6 +1671,28 @@ examined to infer the continuity of weathering in the treatments
 				adaptive Metropolis MCMC steps.
 			}
 			\label{fig:SoilRpars_comparisonB}
+		\end{figure}
+
+		\clearpage
+
+		\begin{figure}[htbp]
+			\centering
+			\includegraphics[width=\textwidth]{figures/importance_predictors.png}
+			\caption{\textbf{Relative importance of selected predictors in
+					Bayesian regression models for soil carbon pools and radiocarbon
+				signatures.}
+				Horizontal bars show the relative importance (\%) of each
+				retained predictor in the best-performing Bayesian models for
+				(\textbf{A}) soil organic carbon concentrations (\%; Bulk, free
+					particulate organic matter [fPOM], occluded particulate organic
+				matter [oPOM], and mineral-associated organic matter [MAOM]) and
+				(\textbf{B}) corresponding $\Delta^{14}\text{C}$ values (\textperthousand).
+				Relative importance is calculated as the absolute standardised
+				posterior mean regression coefficient of each predictor expressed
+				as a percentage of the sum of absolute standardised posterior mean
+				coefficients across all non-intercept terms retained in the
+			respective best model.}
+			\label{fig:predictor_importance_C_d14C}
 		\end{figure}
 
 		\clearpage
@@ -2949,13 +3035,17 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.2\textwidth]{figures/observed_vs_predicted_panel_C_pools.png}
-			\caption{Observed versus posterior predictive organic carbon
-				concentrations across bulk soil and physical density fractions
-				(fPOM, oPOM, and MAOM) from one-standard-error parsimonious
-				Bayesian Gaussian models selected via projection predictive
-				variable selection (projpred) and PSIS-LOO cross-validation on
-				standardized ($z$-scored) geochemical and spectroscopic predictors
-			(n = 15 plots).  }
+			\caption{Observed versus posterior mean predicted organic carbon
+    concentrations across bulk soil and physical density fractions
+    (fPOM, oPOM, and MAOM) from one-standard-error parsimonious
+    Bayesian Gaussian models selected via projection predictive
+    variable selection (projpred) and PSIS-LOO cross-validation on
+    standardized ($z$-scored) geochemical and spectroscopic predictors
+    ($n = 15$ plots). Points represent posterior mean fitted values
+    ($\mu$), with blue intervals indicating 95\% credible intervals
+    for the fitted means and grey intervals indicating 95\% posterior
+    predictive intervals for replicated observations ($y_{\mathrm{rep}}$),
+			which additionally incorporate residual variation.}
 			\label{fig:obs_vs_pred_C}
 		\end{figure}
 
@@ -2963,16 +3053,20 @@ examined to infer the continuity of weathering in the treatments
 		\begin{figure}[htbp]
 			\centering
 			\includegraphics[width=1.2\textwidth]{figures/observed_vs_predicted_panel_d14C_pools.png}
-			\caption{Observed versus posterior predictive radiocarbon
-				concentrations ($\Delta^{14}$C) across bulk soil and physical
-				density fractions (fPOM, oPOM, and MAOM) from one-standard-error
-				parsimonious Bayesian Gaussian models selected via projection
-				predictive variable selection (projpred) and PSIS-LOO
-				cross-validation on standardized ($z$-scored) geochemical and
-			spectroscopic predictors (n = 15 plots).  }
+			\caption{Observed versus posterior mean predicted radiocarbon
+    values ($\Delta^{14}$C) across bulk soil and physical density
+    fractions (fPOM, oPOM, and MAOM) from one-standard-error
+    parsimonious Bayesian Gaussian models selected via projection
+    predictive variable selection (projpred) and PSIS-LOO
+    cross-validation on standardized ($z$-scored) geochemical and
+    spectroscopic predictors ($n = 15$ plots). Points represent
+    posterior mean fitted values ($\mu$), with blue intervals
+    indicating 95\% credible intervals for the fitted means and
+    grey intervals indicating 95\% posterior predictive intervals
+    for replicated observations ($y_{\mathrm{rep}}$), which
+			additionally incorporate residual variation.}
 			\label{fig:obs_vs_pred_d14C}
 		\end{figure}
-
 		\clearpage
 
 		% density and pair plots SoilR modeled pars
