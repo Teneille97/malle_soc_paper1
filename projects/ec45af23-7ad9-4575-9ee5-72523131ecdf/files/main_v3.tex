@@ -657,20 +657,26 @@ examined to infer the continuity of weathering in the treatments
 	calculated using pairwise complete observations. Heatmaps were used
 	to display only strong correlations, defined as \(|\rho| > 0.7\).
 
-	Bayesian treatment effects on soil geochemical properties
-	(aggregate stability indices, extractable cation ratios,
-	physicochemical properties, and FTIR spectral shifts) were
-	evaluated using separate regression models fitted in Stan via
-	\texttt{cmdstanr}. Standardized response variables were modelled as
-	a function of treatment using a Student-$t$ likelihood (4 degrees
-	of freedom), regularizing normal priors ($\mu \sim
-	\mathcal{N}(0,1)$) for treatment-specific parameters, and a
-	half-Student-$t$ prior for the residual standard deviation. Weakly
+	Bayesian treatment effects on soil geochemical properties (aggregate
+		stability indices, extractable cation ratios, physicochemical
+	properties, and FTIR spectral shifts) were evaluated using separate
+	regression models fitted in Stan via `cmdstanr`. Response variables
+	were standardised (z-scored) prior to model fitting, and modelled as
+	a function of treatment using a Student-\(t\) likelihood (4 degrees
+	of freedom), regularising normal priors (\(\mu \sim
+	\mathcal{N}(0,1)\)) for treatment-specific parameters, and a
+	half-Student-\(t\) prior for the residual standard deviation. Weakly
 	informative priors were used to regularise treatment-effect
 	estimates, given the relatively small sample size and limited
 	within-treatment replication, thereby stabilising model estimation
 	and reducing the risk of overfitting while constraining implausibly
-	large effects on the standardised response scale. Models
+	large effects on the standardised response scale. For visualisation
+	and interpretation, posterior draws of treatment-specific means were
+	back-transformed to the original measurement scale using the
+	response-specific means and standard deviations calculated before
+	standardisation. Consequently, posterior distributions are presented
+	in the original units, while model fitting was performed on the
+	standardised scale. Models
 	were fitted using four MCMC chains, each with 2000 warm-up and 2000
 	sampling iterations. Treatment effects were quantified as posterior
 	contrasts against the untreated Control for Lime, H\"uhnerberg,
@@ -1553,8 +1559,9 @@ examined to infer the continuity of weathering in the treatments
 				distributions of soil pH and exchangeable Ca, K, Mg, Na and Al
 				across the control, lime and silicate-amended treatments, three
 				years after treatment application. Distributions represent
-				posterior estimates from Bayesian regression models, with dashed
-				vertical lines indicating posterior medians. Coloured labels show
+				posterior estimates from Bayesian regression models,
+				back-transformed to the original measurement scales. Dashed
+				vertical lines indicate posterior medians. Coloured labels show
 				the Bayesian $p$-value ($p_{\mathrm{B}}$) for each amended
 				treatment relative to the control, calculated as $1 - \max[P(T >
 				C), P(T < C)]$, where $T$ and $C$ denote the treatment and control
@@ -1575,7 +1582,9 @@ examined to infer the continuity of weathering in the treatments
 				silicate-amended treatments. Panels show selected Tessier acetic
 				acid-extractable (carbonate-associated) Ca, K, Na and Mg
 				fractions and hydroxylamine-extractable (reducible) Fe, Al, Mn and Si
-				fractions. Dashed
+				fractions. Distributions represent posterior estimates from
+				Bayesian regression models, back-transformed to the original
+				measurement scales. Dashed
 				vertical lines indicate posterior medians, while coloured labels
 				show Bayesian $p$-values ($p_{\mathrm{B}}$) comparing each amended
 			treatment with the control.}
@@ -1595,7 +1604,10 @@ examined to infer the continuity of weathering in the treatments
 				oxide-associated elements, extracted using 0.2 M acid ammonium
 				oxalate (pH 3, in the dark), relative to total crystalline plus
 				poorly crystalline oxide-associated elements extracted using DCB
-				are shown alongside oxalate-extractable elemental ratios of Fe:Si and Al:Si.
+				are shown alongside oxalate-extractable elemental ratios of Fe:Si
+				and Al:Si. Distributions represent posterior estimates from
+				Bayesian regression models, back-transformed to the original
+				measurement scales. Dashed vertical lines indicate posterior medians.
 			}
 			\label{fig:Oxalate_DCB_comparisons}
 		\end{figure}
@@ -1613,7 +1625,10 @@ examined to infer the continuity of weathering in the treatments
 				$1.60$--$1.62\ \mathrm{g\ cm}^{-3}$) density fractions.
 				Fractions comprise free particulate organic matter (fPOM),
 				occluded particulate organic matter (oPOM, dispersed at
-				$450\ \mathrm{J\ mL}^{-1}$), and mineral-associated organic matter (MAOM).
+				$450\ \mathrm{J\ mL}^{-1}$), and mineral-associated organic
+				matter (MAOM). Distributions represent posterior estimates from
+				Bayesian regression models, back-transformed to the original
+				measurement scales. Dashed vertical lines indicate posterior medians.
 			}
 			\label{fig:C14C_comparison}
 		\end{figure}
