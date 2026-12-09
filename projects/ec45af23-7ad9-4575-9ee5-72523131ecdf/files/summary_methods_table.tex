@@ -1,0 +1,191 @@
+
+\documentclass[10pt]{article}
+
+%------------------------------------------------
+% PAGE SETUP: 16:9 LANDSCAPE
+%------------------------------------------------
+\usepackage[
+    paperwidth=13.333in,
+    paperheight=7.5in,
+    margin=0.4in
+]{geometry}
+
+%------------------------------------------------
+% PACKAGES
+%------------------------------------------------
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{lmodern}
+\usepackage{ragged2e}
+
+%------------------------------------------------
+% FORMATTING
+%------------------------------------------------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\definecolor{darkgreen}{RGB}{55,105,82}
+\definecolor{lightgray}{RGB}{245,247,245}
+
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+
+\begin{document}
+
+%================================================
+% PAGE 1: SOIL GEOCHEMISTRY
+%================================================
+
+\vspace*{0.25in}
+
+{\LARGE\bfseries\color{darkgreen}
+Soil geochemistry and mineral properties}
+
+\vspace{0.3in}
+
+\renewcommand{\arraystretch}{1.8}
+\setlength{\tabcolsep}{10pt}
+
+\begin{tabularx}{\textwidth}{
+L{0.23\textwidth}
+L{0.28\textwidth}
+Y
+}
+
+\toprule
+\textbf{Method / fraction} &
+\textbf{Measured elements} &
+\textbf{Purpose} \\
+\midrule
+
+\multicolumn{3}{l}{\textit{\textbf{\color{darkgreen}
+Sequential Tessier extraction}}} \\
+
+Exchangeable &
+Ca, Mg, K, Na, Al, Fe &
+Quantification of readily exchangeable elements \\
+
+Acetic acid-extractable &
+Ca, Mg, K, Na, Al, Fe &
+Characterisation of acid-soluble and carbonate-associated elements \\
+
+Hydroxylamine-extractable &
+Fe, Al, Mn, Si &
+Characterisation of elements associated with reducible Fe/Mn (hydr)oxides \\
+
+Oxidizable &
+Organic matter-associated elements &
+Characterisation of the organic matter-associated elemental pool \\
+
+\midrule
+
+\multicolumn{3}{l}{\textit{\textbf{\color{darkgreen}
+Selective mineral extractions}}} \\
+
+Acid oxalate &
+Fe$_{\mathrm{o}}$, Al$_{\mathrm{o}}$,
+Mn$_{\mathrm{o}}$, Si$_{\mathrm{o}}$ &
+Quantification of poorly crystalline and non-crystalline mineral phases \\
+
+DCB extraction &
+Fe$_{\mathrm{DCB}}$, Al$_{\mathrm{DCB}}$,
+Mn$_{\mathrm{DCB}}$, Si$_{\mathrm{DCB}}$ &
+Estimation of elements associated with more crystalline Fe- and Al-bearing phases \\
+
+Oxalate/DCB ratios &
+Fe$_{\mathrm{o}}$/Fe$_{\mathrm{DCB}}$,
+Al$_{\mathrm{o}}$/Al$_{\mathrm{DCB}}$ &
+Assessment of the relative contribution of poorly crystalline phases \\
+
+\bottomrule
+\end{tabularx}
+
+\newpage
+
+%================================================
+% PAGE 2: AGGREGATE STABILITY
+%================================================
+
+\vspace*{0.25in}
+
+{\LARGE\bfseries\color{darkgreen}
+Soil aggregate stability}
+
+\vspace{0.3in}
+
+\renewcommand{\arraystretch}{1.8}
+
+\begin{tabularx}{\textwidth}{
+L{0.25\textwidth}
+L{0.29\textwidth}
+Y
+}
+
+\toprule
+\textbf{Method} &
+\textbf{Measured indices} &
+\textbf{Purpose} \\
+\midrule
+
+\multicolumn{3}{l}{\textit{\textbf{\color{darkgreen}
+Water wet-sieving}}} \\
+
+Mean weight diameter (MWD) &
+$\displaystyle \sum_i w_i x_i$ &
+Mass-weighted mean aggregate size; reflects changes in macroaggregates \\
+
+Geometric mean diameter (GMD) &
+$\displaystyle \exp\left(\sum_i w_i \ln x_i\right)$ &
+Log-based average aggregate size; characterises changes in the aggregate-size distribution \\
+
+Fractal dimension ($D$) &
+$\displaystyle M_r(<x_i)\propto x_i^D$ &
+Characterisation of aggregate-size distribution and packing density \\
+
+\midrule
+
+\multicolumn{3}{l}{\textit{\textbf{\color{darkgreen}
+Oxalate-pretreated wet-sieving}}} \\
+
+Oxalate versus water comparison &
+MWD, GMD and $D$ &
+Assessment of the contribution of oxalate-extractable phases to aggregate stability \\
+
+\bottomrule
+\end{tabularx}
+
+\vspace{0.35in}
+
+\colorbox{lightgray}{
+\parbox{\dimexpr\textwidth-2\fboxsep}{
+\textbf{Calculation and interpretation}
+
+\vspace{0.12in}
+
+\begin{minipage}{0.48\textwidth}
+\[
+\mathrm{MWD}=\sum_i w_i x_i
+\]
+
+\[
+\mathrm{GMD}=
+\exp\left(\sum_i w_i\ln x_i\right)
+\]
+\end{minipage}
+\begin{minipage}{0.48\textwidth}
+\[
+M_r(<x_i)\propto x_i^D
+\]
+
+\small
+$w_i$ = proportion of total mass in size class $i$;
+
+$x_i$ = representative aggregate diameter;
+
+$D$ = slope of the log--log relationship.
+\end{minipage}
+}}
+
+\end{document}
