@@ -140,19 +140,18 @@ urlcolor=blue]{hyperref}
 		exchangeable Na$^{+}$/K$^{+}$ and reactive Si; H\"uhnerberg showed
 		increases in pH and exchangeable Mg$^{2+}$, alongside reactive Fe
 		and Si; and Eifelgold produced more moderate changes. Bulk SOC,
-		occluded particulate organic matter (oPOM)-C and
-		mineral-associated organic matter (MAOM)-C showed no clear
-		treatment differences, whereas fPOM-C was higher under
-		H\"uhnerberg and Bolsdorfer. Modeled carbon turnover parameters
-		and fluxes differed in their posterior medians, but treatment
-		contrasts were generally uncertain. H\"uhnerberg had higher median
-		MAOM decomposition and oPOM-to-MAOM transfer fluxes than the
-		control, although their uncertainty intervals were broad and
-		overlapping. Eifelgold and lime had longer estimated mean
-		transit times, but these differences were also uncertain.
-		Bayesian regression analyses identified associations between
-		carbon fractions and radiocarbon signatures and exchangeable
-		cations, reactive mineral phases and aggregate structure.
+		occluded particulate organic matter (oPOM)-C and mineral-associated
+		organic matter (MAOM)-C showed no clear treatment differences,
+		whereas fPOM-C was higher under H\"uhnerberg and Bolsdorfer.
+		Modelled carbon turnover parameters and fluxes differed in their
+		posterior medians, but treatment contrasts were generally
+		uncertain. H\"uhnerberg had the highest median MAOM decomposition
+		flux, while median oPOM-to-MAOM transfer fluxes were higher under
+		Eifelgold, H\"uhnerberg and lime than in the control. However, the
+		corresponding uncertainty intervals were broad and overlapping.
+		Bayesian regression analyses identified associations between carbon
+		fractions and radiocarbon signatures and exchangeable cations,
+		reactive mineral phases and aggregate structure.
 
 		Overall, the results provide clear evidence that feedstock
 		mineralogy shaped soil geochemical responses, but only limited
@@ -163,9 +162,8 @@ urlcolor=blue]{hyperref}
 		promote C transfer into protected fractions, while also showing
 		that changes in C distribution do not necessarily imply greater C
 		persistence. Longer-term measurements are needed to determine
-		whether the observed differences in C fractions and modeled
+		whether the observed differences in C fractions and modelled
 		turnover develop into sustained changes in SOC storage.
-
 	\end{abstract}
 	\begin{keyword}
 		Soil organic carbon
@@ -391,8 +389,8 @@ examined to infer the continuity of weathering in the treatments
 \subsubsection{Soil physicochemical, spectroscopic and isotopic
 analyses}
 Sequential chemical extractions were performed following a modified
-Tessier procedure \citep{Tessier1979}, as described by
-\citet{steinwidder2025beyond} to quantify cations in exchangeable,
+Tessier procedure \citep{Tessier1979, steinwidder2025beyond} to
+quantify cations in exchangeable,
 carbonate-bound (acetic acid-extractable), reducible
 (hydroxylamine-extractable Fe/Mn (hydr)oxides) and
 oxidizable(organic matter-associated) fractions (Table
@@ -602,8 +600,8 @@ oxidizable(organic matter-associated) fractions (Table
 			Hua et al. (2022) \citep{Hua2022} with projected atmospheric
 			$\Delta^{14}\text{C}$ values for $2020\text{--}2026$. Projections
 			were generated in R using exponential smoothing models
-			(\texttt{ets()}), following the forecasting approach of
-			\citet{sierra2014radiocarbon}. The fitted model was used to forecast values
+			(\texttt{ets()}), following a forecasting approach
+			\citep{sierra2014radiocarbon}. The fitted model was used to forecast values
 			for the subsequent seven years using the \texttt{forecast()} function.
 
 			Annual carbon inputs were fixed at 100 g C m$^{-2}$ yr$^{-1}$
@@ -675,16 +673,17 @@ oxidizable(organic matter-associated) fractions (Table
 			parameter draws ($k_f$, $k_i$, $k_s$, $\alpha_{\mathrm{fi}}$, and
 			$\alpha_{\mathrm{is}}$) and the corresponding modelled pool carbon
 			stocks ($C_{\mathrm{fPOM}}$, $C_{\mathrm{oPOM}}$, and
-			$C_{\mathrm{MAOM}}$) at the final time step (quasi-steady state).
+			$C_{\mathrm{MAOM}}$) at the final time step of the simulation.
 			Gross decomposition fluxes were computed as $k_f C_{\mathrm{fPOM}}$,
 			$k_i C_{\mathrm{oPOM}}$, and $k_s C_{\mathrm{MAOM}}$; transfer
 			fluxes from fPOM to oPOM and from oPOM to MAOM were computed as
 			$\alpha_{\mathrm{fi}} k_f C_{\mathrm{fPOM}}$ and
 			$\alpha_{\mathrm{is}} k_i C_{\mathrm{oPOM}}$; and respiration fluxes
 			were obtained as $(1 - \alpha_{\mathrm{fi}}) k_f C_{\mathrm{fPOM}}$,
-			$(1 - \alpha_{\mathrm{is}}) k_i C_{\mathrm{oPOM}}$, and $k_s
-			C_{\mathrm{MAOM}}$ for MAOM. Posterior medians and uncertainty
-			intervals were then summarized across MCMC draws for each treatment.
+			$(1 - \alpha_{\mathrm{is}}) k_i C_{\mathrm{oPOM}}$, and
+			$k_s C_{\mathrm{MAOM}}$ for MAOM. Posterior medians and 90\%
+			credible intervals (5th--95th percentiles) were summarized across
+			MCMC draws for each treatment.
 
 			\subsubsection{Integrated statistical models}
 			To explore relationships among soil geochemical properties, pairwise
@@ -954,16 +953,19 @@ oxidizable(organic matter-associated) fractions (Table
 			between pools, not the absolute amount transferred. The
 			oPOM-to-MAOM flux therefore also depends on the oPOM decomposition
 			rate and the size of the oPOM pool. Median oPOM-to-MAOM transfer
-			fluxes were higher under all amendments than in the control, with
-			the highest median under H\"uhnerberg, but the 90\% credible
-			intervals were broad and overlapping
-			(Table~\ref{tab:fluxes_treatments}). The same table shows that
+			fluxes were higher under Eifelgold, H\"uhnerberg, and Lime than in
+			the control, with the highest median under Lime (15.5 compared with
+			5.5~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$; Table~\ref{tab:fluxes_treatments}).
+			Bolsdorfer had a slightly lower median flux than the control
+			(4.9~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$). However, the 90\% credible
+			intervals were broad and overlapping. The same table shows that
 			median MAOM decomposition flux was highest under H\"uhnerberg.
 			However, its uncertainty interval overlapped that of the control,
-			so this difference should be interpreted as a modeled tendency
+			so this difference should be interpreted as a model-derived tendency
 			rather than a clearly resolved treatment effect. Median fluxes
-			from fPOM to oPOM also varied among treatments, while their
-			uncertainty intervals were broad.
+			from fPOM to oPOM were also higher under Bolsdorfer, Eifelgold,
+			and Lime than in the control, although their uncertainty intervals
+			were broad.
 
 			Estimated MAOM pool ages were highest under lime and Eifelgold
 			and lowest under H\"uhnerberg, but treatment contrasts were
@@ -1065,18 +1067,19 @@ oxidizable(organic matter-associated) fractions (Table
 			the fraction of decomposed oPOM transferred to MAOM; it is not
 			itself a measure of the amount of C transferred. The corresponding
 			flux additionally depends on the oPOM decomposition rate and the
-			modeled oPOM pool size. Median oPOM-to-MAOM fluxes were higher
-			under the amendments than in the control, with the highest median
-			under H\"uhnerberg (15.9 compared with
-			7.1~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$; Table~\ref{tab:fluxes_treatments}).
-			However, the 90\% credible intervals were broad and overlapping.
-			The median MAOM decomposition flux was also higher under
-			H\"uhnerberg (118.9 compared with
-			54.1~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$), but its uncertainty interval
-			overlapped that of the control. These flux estimates therefore
-			illustrate potentially different balances of transfer and
-			decomposition, but do not establish treatment-level differences
-			in net MAOM accumulation or persistence.
+			modelled oPOM pool size. Median oPOM-to-MAOM fluxes were higher
+			under Eifelgold, H\"uhnerberg, and Lime than in the control, with
+			the highest median under Lime (15.5 compared with
+			5.5~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$; Table~\ref{tab:fluxes_treatments}).
+			In contrast, Bolsdorfer had a slightly lower median flux than the
+			control. However, the 90\% credible intervals were broad and
+			overlapping. The median MAOM decomposition flux was highest under
+			H\"uhnerberg (118.7 compared with
+			42.4~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ in the control), but its
+			uncertainty interval also overlapped that of the control. These
+			flux estimates therefore illustrate potentially different
+			balances of transfer and decomposition, but do not establish
+			treatment-level differences in net MAOM accumulation or persistence.
 
 			More generally, the fluxes show why transfer coefficients should
 			not be interpreted in isolation. For example, the median
@@ -1144,12 +1147,12 @@ oxidizable(organic matter-associated) fractions (Table
 			signature, consistent with dissolution of nepheline and
 			\aa kermanite. It also increased exchangeable Ca and showed
 			higher fPOM-C, but there was no clear increase in oPOM-C or
-			MAOM-C. The median oPOM-to-MAOM flux was higher than in the control,
-			but the credible intervals were broad and overlapping
-			(Table~\ref{tab:fluxes_treatments}) and whole-system mean transit
-			time remained close to the control. Thus, the results provide
-			limited evidence for a substantial change in C transfer or
-			modeled persistence under Bolsdorfer.
+			MAOM-C. Its median oPOM-to-MAOM flux was slightly lower than
+			in the control, and the credible intervals were broad and
+			overlapping (Table~\ref{tab:fluxes_treatments}). Whole-system
+			mean transit time also remained close to the control. Thus,
+			the results provide limited evidence for a substantial change
+			in C transfer or modelled persistence under Bolsdorfer.
 
 			The Na enrichment warrants consideration when selecting feedstocks,
 			because high Na availability can affect soil structure under
@@ -1168,13 +1171,17 @@ oxidizable(organic matter-associated) fractions (Table
 			H\"uhnerberg showed the strongest Mg enrichment, alongside
 			increases in hydroxylamine-extractable Fe and Si, and higher
 			fPOM-C. Its estimated oPOM-to-MAOM transfer coefficient and
-			median transfer flux were higher than in the control. At the same
-			time, H\"uhnerberg had the highest median MAOM decomposition
-			flux and a higher posterior median MAOM decomposition rate.
-			However, the decomposition-rate contrast provided only borderline
+			median transfer flux were higher than in the control
+			(12.8 compared with 5.5~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$).
+			At the same time, H\"uhnerberg had the highest median MAOM
+			decomposition flux (118.7 compared with
+			42.4~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ in the control) and a
+			higher posterior median MAOM decomposition rate. However,
+			the decomposition-rate contrast provided only borderline
 			evidence, and the transfer and flux estimates had broad,
-			overlapping credible intervals. These patterns therefore suggest
-			a possible combination of greater transfer and faster turnover.
+			overlapping credible intervals. These patterns therefore
+			suggest a possible combination of greater transfer and
+			faster turnover.
 
 			The modeled response could be consistent with differences in the
 			mineral surfaces introduced or transformed by H\"uhnerberg.
@@ -1204,15 +1211,16 @@ oxidizable(organic matter-associated) fractions (Table
 			responses than Bolsdorfer and H\"uhnerberg, alongside changes in
 			oxalate:DCB-extractable Si and oxalate-extractable Fe:Si and
 			Al:Si ratios. Its estimated oPOM-to-MAOM transfer coefficient
-			and median transfer flux were higher than in the control, while
-			its median MAOM decomposition rate was comparatively close to
-			the control. Eifelgold also had higher posterior medians for
-			MAOM age and whole-system mean transit time. However, these
-			model-derived differences were uncertain, and neither MAOM-C
-			nor MAOM $\Delta^{14}$C showed a clear treatment response.
-			Consequently, the results do not establish that Eifelgold
-			increased SOC persistence or that its mineral assemblage was
-			more favourable for stabilization.
+			and median transfer flux were higher than in the control
+			(14.5 compared with 5.5~$\mathrm{g\ C\ m^{-2}\ yr^{-1}}$),
+			while its median MAOM decomposition rate was comparatively
+			close to the control. Eifelgold also had higher posterior
+			medians for MAOM age and whole-system mean transit time.
+			However, these model-derived differences were uncertain, and
+			neither MAOM-C nor MAOM $\Delta^{14}$C showed a clear treatment
+			response. Consequently, the results do not establish that
+			Eifelgold increased SOC persistence or that its mineral
+			assemblage was more favourable for stabilization.
 
 			The Eifelgold response also resembled that under agricultural
 			lime in some modeled persistence metrics. Lime had a similarly
@@ -1296,30 +1304,34 @@ oxidizable(organic matter-associated) fractions (Table
 			showed tendencies towards higher water-stable aggregate GMD and
 			MWD. Nevertheless, there were no clear treatment-related
 			increases in bulk SOC, oPOM-C or MAOM-C, and aggregate responses
-			were not consistent across indices. While some changes in C distribution
-			may have occurred, we did not obesrve
-			corresponding accumulation in the measured protected fractions.
-			The second hypothesis received tentative, model-dependent
-			support: some turnover estimates were compatible with faster
-			decomposition, particularly under
-			H\"uhnerberg, but the relevant treatment contrasts were uncertain.
-			The results therefore do not demonstrate a general pH-driven
-			decline in SOC persistence.
+			were not consistent across indices. While some changes in C
+			distribution may have occurred, we did not observe corresponding
+			accumulation in the measured protected fractions. The second
+			hypothesis received tentative, model-dependent support: some
+			turnover estimates were compatible with faster decomposition,
+			particularly under H\"uhnerberg, but the relevant treatment
+			contrasts were uncertain. The results therefore do not demonstrate
+			a general pH-driven decline in SOC persistence.
 
 			Taken together, the study shows that distinct weathering
 			pathways can occur without clear short-term changes in bulk SOC
-			or protected C stocks. The modeled transfer coefficients and
+			or protected C stocks. The modelled transfer coefficients and
 			fluxes further illustrate that C transfer, pool decomposition
 			and net C accumulation are related but distinct quantities.
-			Because these estimates are conditional on a common assumed C
-			input rate and have substantial uncertainty, they should be
-			interpreted as potential differences in C processing rather than
-			as definitive treatment effects on persistence. Longer-term
-			measurements, including independent constraints on plant C
-			inputs and observations across deeper soil layers, are needed
-			to establish whether the observed geochemical and modeled
-			differences translate into sustained changes in SOC storage
-			under ERW.
+			Median oPOM-to-MAOM transfer fluxes were higher under Eifelgold,
+			H\"uhnerberg and Lime than in the control, while H\"uhnerberg
+			also showed the highest median MAOM decomposition flux.
+			However, these model-derived differences were uncertain and
+			did not correspond to clear treatment-level increases in MAOM-C
+			or evidence of enhanced persistence. Because these estimates
+			are conditional on a common assumed C input rate and have
+			substantial uncertainty, they should be interpreted as potential
+			differences in C processing rather than as definitive treatment
+			effects on persistence. Longer-term measurements, including
+			independent constraints on plant C inputs and observations
+			across deeper soil layers, are needed to establish whether the
+			observed geochemical and modelled differences translate into
+			sustained changes in SOC storage under ERW.
 			\section*{Funding}
 			This work was supported by the University of Antwerp through the
 			Special Research Fund  awarded to T.N. (BOF; Grant No. FN542400002)
@@ -1449,7 +1461,7 @@ oxidizable(organic matter-associated) fractions (Table
 			\end{landscape}
 
 			\clearpage
-  
+
 			\begin{landscape}
 				\scriptsize
 				\setlength{\LTleft}{0pt}
@@ -1605,54 +1617,94 @@ oxidizable(organic matter-associated) fractions (Table
 			\end{table}
 
 			\clearpage
-
 			\begin{landscape}
-				\begin{table}[p]
+    \begin{table}[p]
 					\centering
-					\caption{Posterior median fluxes and 90\% credible intervals
-						(5th--95th percentiles, in $\mathrm{g\ C\ m^{-2}\ yr^{-1}}$)
-					across treatments.}
-					\label{tab:fluxes_treatments}
+					\caption{Posterior median carbon stocks and fluxes with 90\% credible
+						intervals (5th--95th percentiles) across treatments. Carbon stocks
+						are reported in $\mathrm{g\ C\ m^{-2}}$ and fluxes and carbon
+					balances in $\mathrm{g\ C\ m^{-2}\ yr^{-1}}$.}
+					\label{tab:carbon_fluxes_treatments}
 					\scriptsize
 					\setlength{\tabcolsep}{2.5pt}
 					\renewcommand{\arraystretch}{1.12}
-					% no resizebox: fixed-width columns sized for the landscape page
 
 					\begin{tabular}{@{}p{1.8cm}p{3.5cm}*{5}{>{\centering\arraybackslash}p{2.7cm}}@{}}
 						\toprule
 						\textbf{Category} & \textbf{Flux} & \textbf{Control} &
 						\textbf{Bolsdorfer} & \textbf{Eifelgold} & \textbf{Hühnerberg}
 						& \textbf{Lime} \\
+						\midrule			
+
+						Decomposition & fPOM decomposition
+						& 169.5 (153.8--179.0)
+						& 176.6 (164.0--182.9)
+						& 176.4 (138.8--183.6)
+						& 172.2 (137.0--183.5)
+						& 179.7 (172.6--183.4) \\
+
+						Decomposition & oPOM decomposition
+						& 124.8 (29.5--223.8)
+						& 115.3 (26.8--247.0)
+						& 65.2 (17.7--171.1)
+						& 72.7 (18.2--160.4)
+						& 64.4 (18.1--142.7) \\
+
+						Decomposition & MAOM decomposition
+						& 42.4 (4.9--114.8)
+						& 39.6 (3.7--115.4)
+						& 40.4 (4.0--114.3)
+						& 118.7 (57.9--137.4)
+						& 23.8 (3.4--68.2) \\
 						\midrule
-						Decomposition & fPOM decomposition & 174.7 (139.7--222.8) &
-						176.2 (122.8--260.6) & 181.2 (62.3--366.5) & 186.7
-						(110.0--274.9) & 187.7 (139.2--220.2) \\
-						Decomposition & oPOM decomposition & 182.3 (36.6--339.9) &
-						268.3 (139.0--463.9) & 60.9 (21.5--185.6) & 65.2 (16.8--145.9)
-						& 45.7 (17.2--103.7) \\
-						Decomposition & MAOM decomposition & 54.1 (2.4--126.6) & 44.6
-						(0.4--125.4) & 44.7 (8.6--103.5) & 118.9 (57.7--142.4) & 24.5
-						(1.7--57.7) \\
-						Transfer & fPOM $\rightarrow$ oPOM transfer & 40.2 (4.9--76.9)
-						& 51.9 (14.8--94.0) & 58.8 (15.0--151.6) & 37.9 (8.4--100.5) &
-						46.7 (6.2--101.2) \\
-						Transfer & oPOM $\rightarrow$ MAOM transfer & 7.1 (0.9--22.2) &
-						12.9 (1.8--35.6) & 12.1 (0.5--60.0) & 15.9 (1.1--50.3) & 10.2
-						(0.8--38.1) \\
-						Respiration & fPOM respiration & 133.7 (91.0--183.3) & 118.2
-						(74.6--206.3) & 117.1 (39.7--240.4) & 143.1 (79.9--232.3) &
-						135.6 (89.7--183.8) \\
-						Respiration & oPOM respiration & 174.0 (33.4--324.5) & 253.1
-						(131.5--433.4) & 44.7 (18.1--129.7) & 45.6 (13.5--114.5) & 34.1
-						(15.4--75.8) \\
-						Respiration & MAOM respiration & 54.1 (2.4--126.6) & 44.6
-						(0.4--125.4) & 44.7 (8.6--103.5) & 118.9 (57.7--142.4) & 24.5
-						(1.7--57.7) \\
+
+						Transfer & fPOM $\rightarrow$ oPOM transfer
+						& 37.2 (4.4--80.4)
+						& 58.4 (9.9--86.2)
+						& 57.4 (15.3--87.8)
+						& 42.7 (4.0--79.1)
+						& 56.7 (7.5--86.5) \\
+
+						Transfer & oPOM $\rightarrow$ MAOM transfer
+						& 5.5 (0.4--17.0)
+						& 4.9 (0.4--17.2)
+						& 14.5 (1.5--59.6)
+						& 12.8 (1.1--52.6)
+						& 15.5 (1.9--49.8) \\
+						\midrule
+
+						Respiration & fPOM respiration
+						& 130.9 (87.2--166.0)
+						& 117.9 (90.6--166.1)
+						& 110.3 (81.1--156.6)
+						& 127.2 (85.6--165.1)
+						& 122.1 (92.7--170.2) \\
+
+						Respiration & oPOM respiration
+						& 120.5 (27.5--210.8)
+						& 109.1 (25.2--227.7)
+						& 48.2 (12.8--129.5)
+						& 55.4 (14.0--130.1)
+						& 44.9 (13.5--105.5) \\
+
+						Respiration & MAOM respiration
+						& 42.4 (4.9--114.8)
+						& 39.6 (3.7--115.4)
+						& 40.4 (4.0--114.3)
+						& 118.7 (57.9--137.4)
+						& 23.8 (3.4--68.2) \\
+
+						Respiration & Total respiration
+						& 297.3 (204.4--379.6)
+						& 281.3 (183.5--395.2)
+						& 216.5 (145.0--300.4)
+						& 300.6 (241.2--354.1)
+						& 201.7 (144.9--273.3) \\
+
 						\bottomrule
 					\end{tabular}
-				\end{table}
+    \end{table}
 			\end{landscape}
-
 			\section{Figures}
 
 			\begin{figure}[htbp]
