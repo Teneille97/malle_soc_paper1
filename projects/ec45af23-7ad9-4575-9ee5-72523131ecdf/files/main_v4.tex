@@ -899,8 +899,7 @@ oxidizable(organic matter-associated) fractions (Table
 			inputs, changes in decomposition, or both. Without independent
 			measurements of plant C inputs, these mechanisms cannot be distinguished.
 			Smaller and more uncertain fPOM-C increases occurred under lime and
-			Eifelgold. The higher fPOM-C concentrations were not accompanied
-			by clear increases in oPOM-C or MAOM-C.
+			Eifelgold.
 
 			Radiocarbon signatures likewise showed no statistically supported
 			treatment differences in bulk, oPOM or MAOM
@@ -932,11 +931,11 @@ oxidizable(organic matter-associated) fractions (Table
 			Sensitivity analyses of the four-predictor model for fPOM
 			$\Delta^{14}\mathrm{C}$ showed that the full model provided the
 			best predictive performance, with the lowest RMSE (7.20) and
-			highest $R^2$ (0.847) and $\mathrm{elpd}_{\mathrm{loo}}$ (-14.65)
+			highest $R^2$ (0.847) and ELPD (-14.65)
 			(Table~\ref{tab:sens_diagnostics}). MCMC convergence was
-			satisfactory across all models. Mn\_Oct20 and FTIR\_delta retained
+			satisfactory across all models. Two preditcors retained
 			positive associations in the full model and most reduced models,
-			whereas the negative association with CEC\_Mn became less certain
+			whereas the negative association with exchangeable Mn became less certain
 			when predictors were removed (Table~\ref{tab:sens_coefficients}).
 			These results suggest that the full predictor combination provided
 			the strongest predictive performance, although individual
@@ -949,7 +948,7 @@ oxidizable(organic matter-associated) fractions (Table
 			the water-stable and oxalate-pretreated indices. The increase in
 			$D_{\mathrm{ox}}:D_{\mathrm{H_2O}}$ under lime was the clearest
 			additional response. At the plot level, acetic acid-extractable
-			Ca was positively associated with the oxalate:H$_2$O ratio
+			Ca was positively associated with $D_{\mathrm{ox}}:D_{\mathrm{H_2O}}$
 			(Table~\ref{tab:geochemical_correlations}).
 
 			ATR-FTIR spectra following NH$_4$OAc extraction showed tendencies
@@ -963,111 +962,71 @@ oxidizable(organic matter-associated) fractions (Table
 			turnover and persistence}
 			\label{subsec:carbon_fractions_models}
 
-			\subsection{Radiocarbon signatures and modeled responses of carbon
-			turnover and persistence}
-			\label{subsec:carbon_fractions_models}
-
 			The three-pool SoilR models yielded treatment-specific estimates
 			of decomposition rates, transfer coefficients and C persistence
-			metrics, with uncertainty varying substantially among parameters
-			(Tables~\ref{tab:carbon_fluxes_treatments}, \ref{tab:soilr_means}
+			metrics, with parameter uncertainty varying substantially across
+			treatments (Tables~\ref{tab:carbon_fluxes_treatments}, \ref{tab:soilr_means}
 				and \ref{tab:soilr_tmt};
 			Figs.~\ref{fig:pairs_plot_control}--\ref{fig:convergence_plot_Lime}).
 
-			Agricultural lime produced a statistically supported increase in
-			the fPOM decomposition rate ($k_f$; posterior median difference
-				$+0.089~\mathrm{yr^{-1}}$, 95\% CrI $[0.007, 0.266]$,
-			$p_{\mathrm{B}} = 0.017$) and a corresponding statistically
-			supported decrease in mean fPOM age ($-0.93~\mathrm{yr}$, 95\% CrI
-			$[-2.02, -0.08]$, $p_{\mathrm{B}} = 0.017$) relative to the
-			control (Table~\ref{tab:soilr_tmt};
-			Fig.~\ref{fig:SoilRpars_comparisonA}A). The silicate amendments
-			also had higher posterior medians for $k_f$ and lower medians for
-			fPOM age than the control, but these contrasts provided only weak
-			evidence ($p_{\mathrm{B}} = 0.151\text{--}0.405$). For oPOM
-			decomposition ($k_i$), posterior medians were slightly lower under
-			Eifelgold ($0.022~\mathrm{yr^{-1}}$), lime ($0.025~\mathrm{yr^{-1}}$)
-			and H\"uhnerberg ($0.026~\mathrm{yr^{-1}}$) and higher under
-			Bolsdorfer ($0.060~\mathrm{yr^{-1}}$) than in the control
-			($0.039~\mathrm{yr^{-1}}$; Table~\ref{tab:soilr_means}), with weak
-			evidence across all treatment--control contrasts
-			($p_{\mathrm{B}} = 0.306\text{--}0.352$). Similarly, H\"uhnerberg
-			had the highest posterior median MAOM decomposition rate ($k_s$;
-			$0.042$ compared with $0.023~\mathrm{yr^{-1}}$ in the control),
-			whereas lime ($0.008~\mathrm{yr^{-1}}$), Eifelgold
-			($0.013~\mathrm{yr^{-1}}$) and Bolsdorfer ($0.014~\mathrm{yr^{-1}}$)
-			had lower posterior medians; however, all $k_s$ contrasts
-			provided weak evidence ($p_{\mathrm{B}} = 0.168\text{--}0.344$).
-			Posterior medians of the oPOM-to-MAOM transfer coefficient
-			($\alpha_{\mathrm{is}}$) were slightly higher under lime
-			($0.297$), Bolsdorfer ($0.281$) and Eifelgold ($0.257$) and
-			slightly lower under H\"uhnerberg ($0.212$) than in the control
-			($0.245$), with broad credible intervals and weak contrast
-			evidence ($p_{\mathrm{B}} = 0.424\text{--}0.474$).
+			Agricultural lime produced a clear, statistically supported
+			increase in the fPOM decomposition rate ($k_f$) and a
+			corresponding decrease in mean fPOM age relative to the control
+			(Table~\ref{tab:soilr_tmt};
+			Fig.~\ref{fig:SoilRpars_comparisonA}A). Silicate amendments
+			followed the same general direction toward higher $k_f$ and
+			younger fPOM, but their contrasts with the control were weakly
+			supported. Across treatments, oPOM decomposition ($k_i$) was
+			slightly lower under Eifelgold, lime and H\"uhnerberg and higher
+			under Bolsdorfer than in the control, while MAOM decomposition
+			($k_s$) peaked under H\"uhnerberg and trended lower under lime,
+			Eifelgold and Bolsdorfer; however, evidence for these
+			treatment--control differences in $k_i$ and $k_s$ was weak
+			(Table~\ref{tab:soilr_means}). Similarly, posterior medians for
+			the oPOM-to-MAOM transfer coefficient ($\alpha_{\mathrm{is}}$)
+			varied only modestly around the control with broad uncertainty
+			and weak contrast support.
 
-			The flux estimates provide a complementary view because a transfer
-			coefficient represents the fraction of decomposed C transferred
-			between pools, not the absolute amount transferred. The
-			oPOM-to-MAOM flux therefore also depends on the oPOM decomposition
-			rate and the size of the oPOM pool. In contrast to the transfer
-			coefficient alone, the posterior median oPOM-to-MAOM transfer flux
-			was highest under Bolsdorfer ($36.9$ compared with
-				$19.3~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ in the control;
-			Table~\ref{tab:carbon_fluxes_treatments}), reflecting its higher
-			median oPOM decomposition flux ($141.8$ compared with
-			$100.3~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$). Median oPOM-to-MAOM
-			transfer fluxes were lower than in the control under lime
-			($15.5~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$), Eifelgold
-			($14.5~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$) and H\"uhnerberg
-			($12.8~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$), although the 90\% credible
-			intervals were broad and overlapping across all treatments.
-			Table~\ref{tab:carbon_fluxes_treatments} also shows that the median
-			MAOM decomposition flux was highest under H\"uhnerberg ($118.7$
-			compared with $72.8~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ in the control)
-			and lowest under lime ($23.8~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$).
-			Because their 90\% credible intervals overlapped that of the
-			control, these flux differences represent model-derived tendencies
-			rather than clearly resolved treatment effects. Median fluxes
-			from fPOM to oPOM were higher under Bolsdorfer ($59.0$), Eifelgold
-			($57.4$), lime ($56.7$) and H\"uhnerberg ($42.7$) than in the
-			control ($37.6~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$), again with broad,
-			overlapping uncertainty intervals.
+			Carbon fluxes offer a complementary perspective because a
+			transfer coefficient reflects the share of decomposed C moved
+			between pools rather than the absolute mass transferred, which
+			also depends on decomposition rate and pool size. Thus,
+			Bolsdorfer showed the highest median oPOM-to-MAOM transfer flux
+			relative to the control (Table~\ref{tab:carbon_fluxes_treatments}),
+			driven primarily by its elevated oPOM decomposition flux rather
+			than $\alpha_{\mathrm{is}}$ alone. By contrast, median
+			oPOM-to-MAOM transfer fluxes under lime, Eifelgold and
+			H\"uhnerberg trended below the control. Median MAOM decomposition
+			flux was highest under H\"uhnerberg and lowest under lime, while
+			median fPOM-to-oPOM fluxes were higher across all amendments
+			than in the control; however, broad, overlapping uncertainty
+			intervals mean these flux patterns represent tendencies rather
+			than well-resolved treatment effects.
 
-			Estimated mean MAOM pool ages had higher posterior medians under
-			lime ($168.3~\mathrm{yr}$), Eifelgold ($140.9~\mathrm{yr}$) and
-			Bolsdorfer ($104.6~\mathrm{yr}$) and a lower median under
-			H\"uhnerberg ($70.1~\mathrm{yr}$) than in the control
-			($84.8~\mathrm{yr}$), but treatment contrasts provided weak
-			evidence ($p_{\mathrm{B}} = 0.183\text{--}0.426$;
-			Table~\ref{tab:soilr_tmt}; Fig.~\ref{fig:SoilRpars_comparisonB}A).
-			Whole-system mean transit time had higher posterior medians under
-			Eifelgold ($24.4~\mathrm{yr}$) and lime ($21.2~\mathrm{yr}$) than
-			in the control ($11.9~\mathrm{yr}$), whereas Bolsdorfer
-			($13.8~\mathrm{yr}$) and H\"uhnerberg ($13.4~\mathrm{yr}$) remained
-			close to the control. These differences were not resolved across
-			the posterior distributions ($p_{\mathrm{B}} = 0.166\text{--}0.425$),
-			with apparent separation among treatments driven primarily by the
-			upper tails (95th percentiles) rather than the central estimates
-			(Fig.~\ref{fig:SoilRpars_comparisonB}B).
+			Estimated mean MAOM ages trended older under lime, Eifelgold and
+			Bolsdorfer and younger under H\"uhnerberg compared with the
+			control, but treatment contrasts were weakly supported
+			(Table~\ref{tab:soilr_tmt};
+			Fig.~\ref{fig:SoilRpars_comparisonB}A). Whole-system mean
+			transit time also trended longer under Eifelgold and lime than
+			under Bolsdorfer, H\"uhnerberg or the control, but these
+			differences were poorly resolved across posterior distributions
+			and largely reflected upper-tail behavior rather than central
+			shifts (Fig.~\ref{fig:SoilRpars_comparisonB}B).
 
-			Posterior Spearman correlations between SoilR parameters and soil
-			properties highlighted additional borderline associations across
-			treatments (Table~\ref{tab:soilr_corr_sub};
-			Fig.~\ref{fig:soilR_spearmancorr}). Specifically, MAOM
-			decomposition ($k_s$) was negatively associated with exchangeable
-			Al ($r_{\mathrm{med}} = -0.50$, 95\% CrI $[-1.00, 0.20]$,
-			$p_{\mathrm{B}} = 0.046$), fPOM mean age was negatively associated
-			with oxidizable (H$_2$O$_2$-extractable) Fe ($r_{\mathrm{med}} =
-			-0.50$, 95\% CrI $[-0.90, 0.20]$, $p_{\mathrm{B}} = 0.050$), and
-			fPOM decomposition ($k_f$) was negatively associated with the
-			ATR-FTIR polysaccharide band-area shift ($r_{\mathrm{med}} = -0.50$,
-			95\% CrI $[-0.90, 0.20]$, $p_{\mathrm{B}} = 0.061$) and positively
-			associated with oxidizable Al ($r_{\mathrm{med}} = 0.50$, 95\% CrI
-			$[-0.20, 0.90]$, $p_{\mathrm{B}} = 0.099$). Together with the
-			plot-level regression results, these relationships indicate that
-			reactive mineral phases, exchangeable cations and organic
-			functional-group shifts covaried with C distribution and modelled
-			turnover, without establishing causal effects on C persistence.
+			Posterior Spearman correlations between SoilR parameters and
+			soil properties pointed to additional borderline associations
+			across treatments (Table~\ref{tab:soilr_corr_sub};
+			Fig.~\ref{fig:soilR_spearmancorr}). In particular, MAOM
+			decomposition ($k_s$) was negatively associated with
+			exchangeable Al, fPOM mean age was negatively associated with
+			oxidizable (H$_2$O$_2$-extractable) Fe, and fPOM
+			decomposition ($k_f$) correlated negatively with the ATR-FTIR
+			polysaccharide band-area shift and positively with oxidizable
+			Al. Together with the plot-level regressions, these patterns
+			indicate that reactive mineral phases, exchangeable cations and
+			organic functional-group shifts covaried with C dynamics,
+			without demonstrating causal effects on C persistence.
 
 			\section{Discussion}
 			\label{sec:discussion}
@@ -1167,16 +1126,16 @@ oxidizable(organic matter-associated) fractions (Table
 			not be interpreted in isolation. For example, Bolsdorfer and lime
 			had similar posterior median transfer coefficients
 			($\alpha_{\mathrm{is}} = 0.281$ and $0.297$, respectively), yet
-			Bolsdorfer's higher median oPOM decomposition flux ($141.8$
-			compared with $64.4~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ under lime)
+			Bolsdorfer's higher median oPOM decomposition flux
 			yielded more than double the median oPOM-to-MAOM transfer flux
-			($36.9$ compared with $15.5~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$).
+			($36.9$ compared with $15.5~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ under lime).
 			Likewise, gross transfer into MAOM does not indicate whether MAOM
 			accumulates, because its stock also depends on decomposition and
 			respiration from that pool. The wide credible intervals for the
 			fluxes reinforce the need to interpret posterior medians as
 			summaries of uncertain model-derived quantities rather than
 			resolved treatment effects.
+
 			The general geochemical associations provide further context but
 			should also be interpreted as correlations rather than mechanisms.
 			Exchangeable Ca was positively associated with bulk SOC, while
@@ -1231,16 +1190,14 @@ oxidizable(organic matter-associated) fractions (Table
 			signature, consistent with dissolution of nepheline and
 			\aa kermanite. It also increased exchangeable Ca and showed
 			higher fPOM-C, but there was no clear increase in oPOM-C or
-			MAOM-C. Although Bolsdorfer exhibited the highest posterior median
-			oPOM-to-MAOM transfer flux ($36.9$ compared with
-				$19.3~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ in the control;
-			Table~\ref{tab:carbon_fluxes_treatments}), its transfer coefficient
+			MAOM-C. Although Bolsdorfer exhibited the highest modeled
+			oPOM-to-MAOM transfer flux relative to the control
+			(Table~\ref{tab:carbon_fluxes_treatments}), its transfer coefficient
 			($\alpha_{\mathrm{is}}$) and flux had broad, overlapping credible
-			intervals ($p_{\mathrm{B}} = 0.428$), and whole-system mean
-			transit time remained close to the control ($13.8$ compared with
-			$11.9~\mathrm{yr}$). Thus, the results provide limited evidence for
-			a resolved change in net C stabilization or modelled persistence
-			under Bolsdorfer.
+			intervals with weak contrast support, and whole-system mean
+			transit time remained close to the control. Thus, the results provide
+			limited evidence for a resolved change in net C stabilization or
+			modeled persistence under Bolsdorfer.
 
 			The Na enrichment warrants consideration when selecting feedstocks,
 			because high Na availability can affect soil structure under
@@ -1257,21 +1214,15 @@ oxidizable(organic matter-associated) fractions (Table
 
 			H\"uhnerberg showed the strongest Mg enrichment, alongside
 			increases in hydroxylamine-extractable Fe and Si, and higher
-			fPOM-C. Unlike Bolsdorfer, H\"uhnerberg's posterior median
-			oPOM-to-MAOM transfer coefficient ($0.212$ compared with $0.245$
-			in the control) and median transfer flux ($12.8$ compared with
-			$19.3~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$) were slightly lower than
-			in the control, with weak contrast evidence ($p_{\mathrm{B}} = 0.464$).
-			At the same time, H\"uhnerberg had the highest median MAOM
-			decomposition flux ($118.7$ compared with
-			$72.8~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ in the control), a higher
-			posterior median MAOM decomposition rate ($0.042$ compared with
-			$0.023~\mathrm{yr^{-1}}$), and the lowest median MAOM age ($70.1$
-			compared with $84.8~\mathrm{yr}$). Because the contrasts for $k_s$
-			($p_{\mathrm{B}} = 0.170$) and MAOM age ($p_{\mathrm{B}} = 0.372$)
-			provided weak evidence and the flux intervals overlapped, these
-			patterns point only tentatively toward faster MAOM cycling rather
-			than a resolved loss of persistence.
+			fPOM-C. Unlike Bolsdorfer, H\"uhnerberg's modeled
+			oPOM-to-MAOM transfer coefficient and transfer flux trended slightly
+			below the control, with weak contrast support. At the same time,
+			H\"uhnerberg had the highest modeled MAOM decomposition flux, a
+			higher MAOM decomposition rate, and the lowest modeled MAOM age.
+			Because the contrasts for MAOM turnover and age were weakly
+			supported and the flux intervals overlapped, these patterns point
+			only tentatively toward faster MAOM cycling rather than a resolved
+			loss of persistence.
 
 			The modeled response could be consistent with differences in the
 			mineral surfaces introduced or transformed by H\"uhnerberg.
@@ -1300,43 +1251,36 @@ oxidizable(organic matter-associated) fractions (Table
 			Eifelgold produced more moderate exchangeable cation and pH
 			responses than Bolsdorfer and H\"uhnerberg, alongside changes in
 			oxalate:DCB-extractable Si and oxalate-extractable Fe:Si and
-			Al:Si ratios. Although its posterior median oPOM-to-MAOM transfer
-			coefficient ($0.257$) was slightly above the control ($0.245$), its
-			lower median oPOM decomposition rate ($0.022$ compared with
-			$0.039~\mathrm{yr^{-1}}$) resulted in a slightly lower median
-			oPOM-to-MAOM transfer flux ($14.5$ compared with
-				$19.3~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$ in the control;
-			Table~\ref{tab:carbon_fluxes_treatments}). Eifelgold also had a
-			lower median MAOM decomposition rate ($0.013~\mathrm{yr^{-1}}$) and
-			higher posterior medians for MAOM age ($140.9~\mathrm{yr}$) and
-			whole-system mean transit time ($24.4~\mathrm{yr}$). However,
-			these contrasts provided weak evidence ($p_{\mathrm{B}} =
-			0.166\text{--}0.474$),
-			and neither MAOM-C nor MAOM $\Delta^{14}$C showed a clear treatment
-			response. Consequently, the results do not establish that
-			Eifelgold increased SOC persistence or that its mineral
-			assemblage was more favourable for stabilization.
+			Al:Si ratios. Although its oPOM-to-MAOM transfer coefficient
+			trended slightly above the control, its lower oPOM decomposition
+			rate resulted in a slightly lower oPOM-to-MAOM transfer flux
+			relative to the control (Table~\ref{tab:carbon_fluxes_treatments}).
+			Eifelgold also had a lower MAOM decomposition rate and longer
+			modeled MAOM age and whole-system mean transit time. However,
+			these contrasts were weakly supported, and neither MAOM-C nor MAOM
+			$\Delta^{14}$C showed a clear treatment response. Consequently, the
+			results do not establish that Eifelgold increased SOC persistence
+			or that its mineral assemblage was more favorable for
+			stabilization.
 
 			The Eifelgold response also resembled that under agricultural
 			lime in slow-pool persistence metrics, as lime likewise had a
-			longer posterior median MAOM age ($168.3~\mathrm{yr}$) and system
-			transit time ($21.2~\mathrm{yr}$) alongside a lower median
-			oPOM-to-MAOM transfer flux ($15.5~\mathrm{g\ C\ m^{-2}\ yr^{-1}}$).
-			Unlike Eifelgold, however, lime significantly accelerated fPOM
-			turnover ($k_f$; $p_{\mathrm{B}} = 0.017$) and reduced fPOM mean
-			age ($p_{\mathrm{B}} = 0.017$). Ca-mediated interactions
-			may contribute to aggregation and mineral--organic associations
+			longer modeled MAOM age and system transit time alongside a lower
+			oPOM-to-MAOM transfer flux. Unlike Eifelgold, however, lime
+			significantly accelerated fPOM turnover ($k_f$) and reduced fPOM
+			mean age. Ca-mediated interactions may contribute to aggregation
+			and mineral--organic associations
 			\citep{Rowley2018,Malik2018,Buss2024,sokol2024reduced,
 			rowley2021calcium}, yet neither lime nor Eifelgold produced
 			a clear increase in bulk SOC or MAOM-C. Our lime comparison therefore
 			reinforces the value of including lime controls in ERW
 			experiments \citep{Dietzen2018,Skov2024}, while cautioning
-			against interpreting longer posterior median transit times as
-			evidence of increased SOC storage. Although gradual release of
-			base cations and dissolved Si has
-			been discussed in studies of basalt weathering and field ERW
-			\citep{Kelland2020,Buckingham2023}, our results do not test
-			whether slower weathering itself promotes greater SOC retention.
+			against interpreting longer modeled transit times as evidence of
+			increased SOC storage. Although gradual release of base cations and
+			dissolved Si has been discussed in studies of basalt weathering and
+			field ERW \citep{Kelland2020,Buckingham2023}, our results do not
+			test whether slower weathering itself promotes greater SOC
+			retention.
 
 			\subsection{Implications for enhanced rock weathering}
 			\label{subsec:erw_implications}
@@ -1407,9 +1351,9 @@ oxidizable(organic matter-associated) fractions (Table
 			accumulation in the measured protected fractions. The second
 			hypothesis received support only for the labile particulate pool
 			under liming, where agricultural lime significantly increased the
-			fPOM decomposition rate and reduced fPOM mean age
-			($p_{\mathrm{B}} = 0.017$). For slower-cycling pools, silicate
-			treatments showed weak contrast evidence ($p_{\mathrm{B}} \ge 0.166$),
+			fPOM decomposition rate and reduced fPOM mean age. For
+			slower-cycling pools, silicate
+			treatments showed weak contrast evidence,
 			so the results do not demonstrate a general pH-driven decline in
 			long-term SOC persistence.
 
