@@ -836,7 +836,7 @@ oxidizable(organic matter-associated) fractions (Table
 			predictive performance was compared using Pareto-smoothed
 			importance sampling leave-one-out cross-validation (EDLP LOO and
 			Pareto $k$ diagnostics), complemented by descriptive in-sample fit
-			metrics (RMSE, MAE, R2 and 95\% interval coverage) and posterior
+			metrics (RMSE, MAE, R$^2$ and 95\% interval coverage) and posterior
 			coefficient summaries.
 
 			\section{Results}
@@ -895,7 +895,10 @@ oxidizable(organic matter-associated) fractions (Table
 			\ref{tab:geochem_comparisons}). The clearest concentration
 			response was higher fPOM-C under H\"uhnerberg, with statistically
 			supported evidence, and a similar tendency under Bolsdorfer.
-			Smaller and more uncertain increases occurred under lime and
+			Higher fPOM-C concentrations may reflect increased plant-derived C
+			inputs, changes in decomposition, or both. Without independent
+			measurements of plant C inputs, these mechanisms cannot be distinguished.
+			Smaller and more uncertain fPOM-C increases occurred under lime and
 			Eifelgold. The higher fPOM-C concentrations were not accompanied
 			by clear increases in oPOM-C or MAOM-C.
 
@@ -925,6 +928,19 @@ oxidizable(organic matter-associated) fractions (Table
 			$D_{\mathrm{H_2O}}$. These associations were statistically
 			supported within the selected regression models, but describe
 			covariation rather than causal effects.
+
+			Sensitivity analyses of the four-predictor model for fPOM
+			$\Delta^{14}\mathrm{C}$ showed that the full model provided the
+			best predictive performance, with the lowest RMSE (7.20) and
+			highest $R^2$ (0.847) and $\mathrm{elpd}_{\mathrm{loo}}$ (-14.65)
+			(Table~\ref{tab:sens_diagnostics}). MCMC convergence was
+			satisfactory across all models. Mn\_Oct20 and FTIR\_delta retained
+			positive associations in the full model and most reduced models,
+			whereas the negative association with CEC\_Mn became less certain
+			when predictors were removed (Table~\ref{tab:sens_coefficients}).
+			These results suggest that the full predictor combination provided
+			the strongest predictive performance, although individual
+			coefficient estimates were partly sensitive to model specification.
 
 			Aggregate stability responses were generally modest
 			(Fig.~\ref{fig:aggstab_comparison}). H\"uhnerberg and Bolsdorfer
@@ -2445,8 +2461,9 @@ oxidizable(organic matter-associated) fractions (Table
 			\begin{landscape}
 				\begin{table}[htbp]
 					\centering
-					\caption{Sensitivity analysis model performance, PSIS-LOO
-						cross-validation, and MCMC convergence diagnostics across
+					\caption{Sensitivity analysis of Bayesian regression models predicting
+						fPOM radiocarbon ($\Delta^{14}\mathrm{C}$): model performance,
+						PSIS-LOO cross-validation, and MCMC convergence diagnostics across
 					candidate predictor subsets.}
 					\label{tab:sens_diagnostics}
 					\begingroup
@@ -2491,8 +2508,10 @@ oxidizable(organic matter-associated) fractions (Table
 			\begin{landscape}
 				\begin{table}[htbp]
 					\centering
-					\caption{Posterior summaries, directional probabilities, and
-					original-scale effect estimates across sensitivity analysis models.}
+					\caption{Sensitivity analysis of Bayesian regression models predicting
+						fPOM radiocarbon ($\Delta^{14}\mathrm{C}$): posterior coefficient
+						summaries, directional probabilities, and original-scale effect
+					estimates across candidate predictor subsets.}
 					\label{tab:sens_coefficients}
 					\begingroup
 					\scriptsize
