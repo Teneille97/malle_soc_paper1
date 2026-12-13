@@ -1,0 +1,2156 @@
+% =============================================================================
+% GEODERMA MANUSCRIPT TEMPLATE
+% Elsevier elsarticle class
+% =============================================================================
+
+\documentclass[preprint,12pt]{elsarticle}
+
+% -----------------------------------------------------------------------------
+% 1. PACKAGES
+% -----------------------------------------------------------------------------
+
+% Mathematics
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+
+% Figures
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{subcaption}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{threeparttable}
+\usepackage{makecell}
+\usepackage{pdflscape}
+\usepackage{array}
+\usepackage{longtable}
+
+% SI units
+\usepackage{siunitx}
+\sisetup{
+	detect-all,
+	separate-uncertainty = true
+}
+
+% Text formatting
+\usepackage{lineno}
+\usepackage{microtype}
+
+% Hyperlinks and cross-referencing
+\usepackage[colorlinks=true,
+	linkcolor=blue,
+	citecolor=blue,
+urlcolor=blue]{hyperref}
+
+% corresponding author contact details at bottom
+\makeatletter
+\def\ps@pprintTitle{%
+	\let\@oddhead\@empty
+	\let\@evenhead\@empty
+	\def\@oddfoot{%
+		\reset@font\footnotesize
+		\emph{Preprint submitted to \ifx\@journal\@empty Elsevier\else\@journal\fi}%
+		\hfill
+		\thepage
+		\hfill
+		\@date
+	}%
+	\let\@evenfoot\@oddfoot
+}
+\makeatother
+
+% Supplementary
+\usepackage{xr}
+\usepackage[nameinlink,noabbrev]{cleveref}
+
+% Line numbers
+\usepackage{listings}
+
+\lstset{
+	numbers=left,
+	stepnumber=5,
+	firstnumber=1,
+	numberfirstline=true
+}
+
+% -----------------------------------------------------------------------------
+% 2. JOURNAL AND BIBLIOGRAPHY SETTINGS
+% -----------------------------------------------------------------------------
+
+% Elsevier bibliography style
+% Use numerical citations: [1], [2], [3]
+\bibliographystyle{elsarticle-num}
+
+% -----------------------------------------------------------------------------
+% 3. JOURNAL METADATA
+% -----------------------------------------------------------------------------
+
+\journal{Geoderma}
+
+% -----------------------------------------------------------------------------
+% TITLE AND AUTHORS
+% -----------------------------------------------------------------------------
+\begin{document}
+\linenumbers
+
+\begin{center}
+\Large\textbf{Supplementary Information}\\[0.5em]
+\large Mineralogy-dependent effects of silicate amendments on soil organic carbon distribution and persistence\\[0.5em]
+\normalsize Teneille Nel, Lucilla Boito, Laura Steinwidder, Carlos A. Sierra, Sara Vicca
+\end{center}
+\vspace{1em}
+			% -----------------------------------------------------------------------------
+			% 11. SUPPLEMENTARY MATERIAL
+			% -----------------------------------------------------------------------------
+			\section{Supplementary Information}
+			\label{sec:si}
+
+			% Reset counters so numbering restarts at 1 (S1, S2, ...)
+			\setcounter{figure}{0}
+			\setcounter{table}{0}
+			\setcounter{equation}{0}
+
+			% Prepend 'S' to all counters globally
+			\renewcommand{\thesection}{S\arabic{section}}
+			\renewcommand{\thefigure}{S\arabic{figure}}
+			\renewcommand{\thetable}{S\arabic{table}}
+			\renewcommand{\theequation}{S\arabic{equation}}
+
+			% Configure cleveref labels
+			\crefname{section}{Section}{Sections}
+			\crefname{figure}{Fig.}{Figs.}
+			\crefname{table}{Table}{Tables}
+			\crefname{equation}{Eq.}{Eqs.}
+
+			\subsection{Supplementary Methods}
+			\label{sec:si_methods}
+
+			The following detailed procedures supplement the concise
+			descriptions in the main Methods section.
+
+			\subsubsection{Aggregate stability}
+
+			Aggregate stability was assessed using wet sieving to investigate
+			the contributions of mineral-associated cementing agents to soil
+			aggregation. Aggregate stability was determined by wet sieving,
+			following established procedures \citep{KemperRosenau2018}. To
+			distinguish the contribution of poorly crystalline Fe and Al phases
+			from the combined effects of water-soluble and readily dispersible
+			constituents, a subset of samples was subjected to an oxalate
+			extraction prior to wet sieving. Oxalate-extractable Fe and Al
+			phases were operationally targeted using 0.2 M ammonium oxalate at
+			pH 3 in the dark, which preferentially dissolves short-range-order
+			and poorly crystalline Fe and Al oxides. Aggregate stability
+			following this treatment was compared with that of untreated
+			water-sieved samples to evaluate the contribution of
+			oxalate-soluble cementing agents to aggregate stability.
+
+			Bulk soil samples were collected using Kopecky rings to minimise
+			disturbance to the soil structure. A subsample of air-dried soil
+			was weighed before and after oven-drying at (105 $^\circ$ C) to
+			determine gravimetric moisture content and correct subsequent
+			measurements to an oven-dry soil mass basis. A separate 150-g
+			subsample of air-dried soil was divided into five 30-g subsamples
+			using a soil splitter to obtain representative and comparable
+			aggregate-size distributions among replicate measurements. The
+			subsamples were subjected to identical wet-sieving procedures,
+			differing only in the pretreatment applied. For the oxalate
+			treatment, soil was soaked overnight in 0.2 M ammonium oxalate
+			solution (pH 3) at a soil-to-solution ratio of 1:10, in the dark
+			and without shaking. The corresponding untreated samples were
+			soaked in distilled water under otherwise identical conditions.
+
+			Following pretreatment, the extractant was decanted, and the soil
+			was centrifuged before the supernatant was removed. The remaining
+			material was subsequently subjected to wet sieving using distilled
+			water. Aggregates were separated into four size fractions: (>2) mm,
+			0.25--2 mm, 0.063--0.25 mm and (<0.063) mm. The fractions were
+			rinsed with distilled water until the wash water ran clear,
+			oven-dried at 105 $^\circ$ C and weighed to determine the mass
+			distribution among aggregate-size classes.
+
+			Aggregate stability was quantified using the mean weight diameter
+			(MWD) of water-stable aggregates, calculated as the sum of the
+			representative diameter of each aggregate-size fraction weighted by
+			its proportion of the total recovered sample mass
+			\citep{Abiven2009,KemperRosenau2018,Franzluebbers2022,Jimenez2025}:
+
+			\begin{equation}
+				\mathrm{MWD} =
+				\sum_{i=1}^{n} x_i w_i
+				\label{eq:mwd}
+			\end{equation}
+
+			where ($x_i$) represents the representative diameter (mm) of
+			aggregate-size fraction (i), ($w_i$) represents the proportion of
+			the total recovered sample mass in that fraction, and (n) is the
+			number of aggregate-size fractions. The mass proportion of each
+			fraction was calculated as:
+
+			\begin{equation}
+				w_i =
+				\frac{M_i}{\sum_{i=1}^{n} M_i}
+				\label{eq:mass_proportion}
+			\end{equation}
+
+			where ($M_i$) is the oven-dry mass (g) of fraction (i).
+			Representative aggregate diameters were assigned using the midpoint
+			of the corresponding sieve interval. The representative diameters
+			used were 3 mm for the (>2) mm fraction (assuming an upper
+			aggregate-size boundary of 8 mm), 1.125 mm for the 0.25--2 mm
+			fraction, 0.1565 mm for the 0.063--0.25 mm fraction and 0.0315 mm
+			for the (<0.063) mm fraction. This midpoint-based approach allowed
+			the calculation of MWD across the full range of measured aggregate
+			sizes, including the open-ended largest and smallest fractions
+			\citep{Franzluebbers2022,Jimenez2025}.
+
+			\subsubsection{ATR-FTIR analyses}
+
+			Attenuated total reflectance Fourier-transform infrared (ATR-FTIR)
+			spectroscopy was used to investigate changes in SOM functional
+			groups following the removal of exchangeable base cations,
+			providing insight into potential cation-mediated organo-mineral
+			associations. For each soil sample, three replicate aliquots of
+			approximately 3 g ($\pm 0.05$ g) were weighed into separate 50 mL
+			centrifuge tubes. Exchangeable cations were extracted using 1 M
+			ammonium acetate (pH = 7). A volume of 18 mL of extractant was
+			added to each soil aliquot, followed by shaking at 450 rpm for 2 h.
+			Samples were subsequently centrifuged at 4500 rpm for 15 min, after
+			which the supernatant was discarded while retaining the soil
+			residue. The residues were washed with 30 mL of distilled water,
+			shaken at 450 rpm for 30 min and centrifuged again at 4500 rpm for
+			15 min to remove residual extractant. The resulting supernatants
+			were discarded, and the soil residues were frozen overnight before
+			being freeze-dried.
+
+			ATR-FTIR spectra were acquired from the untreated soils and
+			corresponding NH$_4$OAc-extracted residues to evaluate changes in
+			organic functional groups following cation extraction. Spectra were
+			recorded in absorbance mode over a wavenumber range of 400--4000
+			cm$^{-1}$, using 64 scans per measurement and a spectral resolution
+			of 4 cm$^{-1}$. Spectral measurements were exported as individual
+			data files for subsequent processing and comparison of the
+			untreated soils and extracted residues.
+
+			ATR-FTIR spectra were processed in R. Individual spectra were
+			imported and associated with their respective soil sample
+			identifiers and replicate measurements. Baseline correction was
+			performed using the asymmetric least squares (ALS) algorithm
+			implemented in the \texttt{baseline} package. Following baseline
+			correction, spectra were restricted to the 800--3000 cm$^{-1}$
+			region to focus on the principal organic functional group
+			absorption bands and relevant mineral-associated vibrations. Each
+			spectrum was subsequently vector-normalised using its Euclidean
+			(L2) norm to account for differences in overall spectral intensity
+			and facilitate comparison of relative band contributions between
+			samples. Normalisation was performed as:
+
+			\begin{equation}
+				A_{\mathrm{norm},i} =
+				\frac{A_{\mathrm{corr},i}}
+				{\sqrt{\displaystyle\sum_{j=1}^{n} A_{\mathrm{corr},j}^{2}}}
+				\label{eq:ftir_vector_normalisation}
+			\end{equation}
+
+			where $A_{\mathrm{norm},i}$ and $A_{\mathrm{corr},i}$ represent the
+			normalised and baseline-corrected absorbance at wavenumber $i$,
+			respectively, and $n$ represents the total number of spectral
+			observations within the selected wavenumber range.
+
+			\subsubsection{Sequential cation extractions}
+
+			Sequential chemical extractions were performed on soil samples in
+			triplicate following the modified Tessier procedure
+			\citep{Tessier1979}, as described by Steinwidder et al. (2025). The
+			procedure sequentially targeted exchangeable, carbonate-bound,
+			reducible (Fe/Mn (hydr)oxides), and oxidizable (organic
+			matter-associated) elemental fractions using increasingly
+			aggressive extractants. Following each extraction step, samples
+			were centrifuged (8 min at 4500 rpm) and the supernatant was
+			filtered (0.45 $\mu$m) for quantitative analysis. The remaining
+			soil residues were washed with distilled water before proceeding to
+			the next extraction step. To account for residual water entrained
+			in the soil pellets following washing, each centrifuge tube was
+			weighed manually after discarding the supernatant. The mass
+			difference was used to estimate the volume of entrained water,
+			assuming a water density of 1 g mL\(^{-1}\), to correct for
+			dilution of the extractant in the following extraction step. Cation
+			concentrations extracted from soil samples at the final sampling
+			time point were not corrected for contributions from the unamended
+			feedstocks or immediately post-amendment soils, as the objective
+			was to characterise the extractable mineral-derived elements
+			remaining in the soil after three years of field exposure, rather
+			than to quantify net inorganic carbon dissolution; given
+			substantial leaching of initially readily extractable cations under
+			the high-rainfall conditions, such corrections would not accurately
+			represent the end-point soil composition.
+
+			\subsubsection{Metal oxide phases}
+
+			Dithionite-citrate-bicarbonate (DCB) and acid oxalate extractions
+			were performed on  soil samples in triplicate to quantify pedogenic
+			Fe, Al, Mn and Si associated with crystalline and non-crystalline
+			soil oxide phases, respectively.
+			Crystalline (DCB-extractable) oxide-associated elements were
+			extracted following the Mehra and Jackson procedure
+			\citep{Mehra1958}  at the Laboratory for Mineralogy and Petrology,
+			Ghent University. Briefly, soil was treated with a sodium
+			citrate-bicarbonate buffer and sodium dithionite as a reducing
+			agent. The extraction was performed at 75 $^\circ$ C, with repeated
+			additions of sodium dithionite to promote the dissolution of free
+			iron oxides and associated compounds. Following the addition of
+			saturated potassium chloride, the suspension was centrifuged and
+			the supernatant collected. The extraction was repeated, and the
+			combined supernatants were brought to a known final volume for
+			elemental analysis.
+			Non-crystalline (oxalate-extractable) oxide-associated elements in
+			soil samples were measured in triplicate using an acid oxalate
+			extraction \citep{Rennert2021}. For this procedure, 0.7 g of soil
+			was combined with 35
+			mL of 0.2 M oxalate extractant (pH 3) and shaken for 2 h in the
+			dark to minimise light-induced reactions. Samples were subsequently
+			centrifuged, and the supernatants filtered through 0.45 $\mu$m
+			filters. Concentrations of Fe, Al, Mn and Si in the oxalate
+			extracts were determined by ICP-OES.
+
+			\subsubsection{Density fractionation and radiocarbon analysis}
+			Soil organic matter was physically separated into three distinct
+			density fractions - fPOM, oPOM and MAOM - using sequential density
+			fractionation with sodium polytungstate (SPT;
+			$\text{Na}_6[\text{H}_2\text{W}_{12}\text{O}_{40}]$, TC-Tungsten)
+			adapted from established protocols \citep{Gaudinski2000, Crow2007}.
+			To prevent modern carbon contamination prior to subsequent
+			radiocarbon analysis, all glassware was pre-baked at 500 $^\circ$
+			C, non-bakeable equipment was rinsed with acetone, and
+			double-deionized water was used throughout the procedure.
+
+			Approximately 10 g of sieved soil ($<$2 mm) was gently added
+			without stirring to $128\,\text{g}$ ($80\,\text{mL}$) of freshly
+			prepared SPT solution adjusted to a target density of
+			$1.60\text{--}1.62\,\text{g}\,\text{cm}^{-3}$ in a $250\,\text{mL}$
+			glass centrifuge tube. Samples were agitated on a horizontal shaker
+			for $10\,\text{min}$ and centrifuged at $2889 \times g$
+			($3500\,\text{rpm}$) for $30\,\text{min}$. The floating fPOM
+			fraction was aspirated using a glass pipette – keeping the tip at
+			least $0.5\text{--}1.0\,\text{cm}$ above the settled mineral pellet
+			– and collected via vacuum filtration onto pre-weighed glass
+			microfiber filters ($1.6\,\mu\text{m}$ pore size, Sartorius MGA).
+			Reclaimed SPT solution was used to resuspend the pellet, and the
+			shaking, centrifugation, and aspiration steps were repeated two to
+			three times until no floating organic material remained.
+
+			Following fPOM removal, the remaining soil pellet was resuspended
+			in fresh SPT solution
+			($1.60\text{--}1.62\,\text{g}\,\text{cm}^{-3}$) to the initial
+			volume mark. To disrupt soil aggregates and release occluded
+			organic matter, samples were dispersed using a calibrated
+			ultrasonic disruptor horn immersed $1.0\text{--}1.5\,\text{cm}$
+			into the suspension at an energy input of
+			$450\,\text{J}\,\text{mL}^{-1}$ \citep{Crow2007, Guggenberger2013}.
+			During sonication, centrifuge tubes were kept in an ice-water
+			cooling bath to prevent thermal alteration of organic matter. After
+			rinsing particles adhering to the ultrasonic probe back into the
+			tube with SPT, samples were centrifuged at $2889 \times g$ for
+			$30\,\text{min}$, and the released oPOM was collected onto a fresh
+			glass microfiber filter via vacuum filtration, repeating the
+			extraction two to three times as described for fPOM.
+
+			Both the isolated fPOM and oPOM fractions were thoroughly rinsed on
+			their respective filters with DDI water to remove residual SPT,
+			transferred into pre-weighed round-bottom flasks and freeze-dried
+			for at least 24 h. The remaining mineral-associated heavy fraction
+			(HF) pellet was resuspended in DDI water and washed via repeated
+			centrifugation ($2889 \times g$, $20\,\text{min}$) until the
+			supernatant was clear. When clay dispersion occurred during
+			washing, a few drops of MgCl$_2$ were added to induce flocculation
+			and prevent clay loss. Finally, the washed HF was transferred to a
+			pre-weighed round-bottom flask and freeze-dried for at least 24 h
+			prior to gravimetric mass balance determination and subsequent
+			carbon and isotopic analyses.
+
+			Freeze-dried density fractions (fPOM, oPOM, and MAOM) and
+			corresponding bulk soil samples were prepared for radiocarbon
+			($^{14}\text{C}$) analysis following the standard protocols of the
+			radiocarbon laboratory at the Max Planck Institute for
+			Biogeochemistry (Jena, Germany) \citep{Steinhof2017}. Prior to
+			combustion and graphitization, samples were acidified with
+			$1\,\text{M}\,\text{HCl}$ to remove inorganic carbonates, agitated
+			on a shaker (MixMate, Eppendorf, Wesseling-Berzdorf, Germany), and
+			dried at $60\,^{\circ}\text{C}$ using a rotational vacuum
+			concentrator (Martin Christ GmbH, Osterode, Germany)
+			\citep{Steinhof2017}. Subsequently, decalcified samples were
+			weighed into tin capsules, combusted to $\text{CO}_2$ in an
+			elemental analyzer, and graphitized via catalytic reduction with
+			$\text{H}_2$ over an iron ($\text{Fe}$) catalyst
+			\citep{Steinhof2017}. The $^{14}\text{C}$ abundance of the
+			resulting graphite targets was measured using a Mini Carbon Dating
+			System accelerator mass spectrometer (MICADAS, Ionplus, Dietikon,
+			Switzerland) \citep{Steinhof2017}. Procedural backgrounds arising
+			from combustion, graphitization, and AMS measurement were corrected
+			using appropriate $^{14}\text{C}$-free and modern reference
+			standards \citep{Steinhof2017}.
+
+			Radiocarbon data are expressed as Fraction Modern
+			($\text{F}^{14}\text{C}$), representing the
+			$^{14}\text{C}/^{12}\text{C}$ ratio of the sample ($A_{\text{s}}$)
+			normalized to $0.95$ times the measured ratio of the Oxalic Acid I
+			standard ($A_{\text{OX1}}$) and corrected for mass-dependent
+			isotopic fractionation to a common $\delta^{13}\text{C}$ value of
+			$-25\,\text{\textperthousand}$ \citep{Stuiver1977, Trumbore2009}:
+
+			\begin{equation}
+				\text{F}^{14}\text{C} = \left( \frac{A_{\text{s}}}{0.95 \cdot
+				A_{\text{OX1}}} \right) \times \left( \frac{0.975}{0.981} \right)
+				\times \left( \frac{1 +
+					\frac{\delta^{13}\text{C}_{\text{OX1}}}{1000}}{1 +
+				\frac{\delta^{13}\text{C}_{\text{s}}}{1000}} \right)
+			\end{equation}
+
+			where $\delta^{13}\text{C}$ denotes the relative deviation of the
+			$^{13}\text{C}/^{12}\text{C}$ ratio from the Vienna Pee Dee
+			Belemnite (VPDB) standard in per mil ($\text{\textperthousand}$)
+			\citep{Stuiver1977}:
+
+			\begin{equation}
+				\delta^{13}\text{C} = \left(
+					\frac{\left(^{13}\text{C}/^{12}\text{C}\right)_{\text{s}}}{\left(^{13}\text{C}/^{12}\text{C}\right)_{\text{ref}}}
+				- 1 \right) \times 1000
+			\end{equation}
+
+			To account for radioactive decay of the Oxalic Acid I standard
+			between $1950$ and the year of sample measurement ($y$),
+			radiocarbon values are further reported as $\Delta^{14}\text{C}$
+			($\text{\textperthousand}$) \citep{Trumbore2016}:
+
+			\begin{equation}
+				\Delta^{14}\text{C} = \left( \frac{\text{F}^{14}\text{C}}{e^{(y -
+				1950)/8267}} - 1 \right) \times 1000
+			\end{equation}
+
+			where $1/8267\,\text{yr}^{-1}$ is the true decay constant of
+			$^{14}\text{C}$ \citep{Trumbore2016}.
+
+			\clearpage
+
+			\subsection{Supplementary Tables}
+			\label{sec:si_tables}
+			\footnotesize
+			\begin{longtable}{
+					>{\raggedright\arraybackslash}p{0.32\textwidth}
+					>{\raggedright\arraybackslash}p{0.32\textwidth}
+					>{\centering\arraybackslash}p{0.18\textwidth}
+					>{\centering\arraybackslash}p{0.10\textwidth}
+				}
+
+				\caption{Strong pairwise Spearman correlations ($|\rho| > 0.7$)
+				among soil geochemical parameters across the 15 field plots.}
+				\label{tab:geochemical_correlations} \\
+
+				\toprule
+				\textbf{Variable 1} &
+				\textbf{Variable 2} &
+				\textbf{Spearman $\rho$} &
+				\textbf{$n$} \\
+				\midrule
+				\endfirsthead
+
+				\multicolumn{4}{c}%
+				{{\tablename\ \thetable{} -- continued from previous page}} \\
+				\toprule
+				\textbf{Variable 1} &
+				\textbf{Variable 2} &
+				\textbf{Spearman $\rho$} &
+				\textbf{$n$} \\
+				\midrule
+				\endhead
+
+				\midrule
+				\multicolumn{4}{r}{Continued on next page} \\
+				\endfoot
+
+				\bottomrule
+				\endlastfoot
+
+				GMD\_h2o & MWD\_h2o & 0.984 & 21 \\
+				FTIR\_delta\_carbonyl & FTIR\_delta\_COO\_total & 0.981 & 21 \\
+				GMD\_oxalate\_over\_h2o & MWD\_oxalate\_over\_h2o & 0.978 & 21 \\
+				FTIR\_delta\_poorly\_crystalline & FTIR\_delta\_total\_area &
+				0.969 & 21 \\
+				Al\_ox\_over\_Si\_ox & Tessier\_Acetic\_K\_mg\_g & -0.945 & 21 \\
+				Tessier\_Acetic\_K\_mg\_g & Tessier\_Acetic\_Na\_mg\_g & 0.935 & 21 \\
+				Tessier\_H2O2\_Fe\_mg\_g & Tessier\_H2O2\_Si\_mg\_g & 0.918 & 21 \\
+				Tessier\_H2O2\_Si\_mg\_g & Tessier\_H2O2\_K\_mg\_g & 0.906 & 21 \\
+				Al\_ox\_over\_Si\_ox & Tessier\_Acetic\_Na\_mg\_g & -0.903 & 21 \\
+				Tessier\_Hydroxylamine\_Si\_mg\_g & Tessier\_H2O2\_Si\_mg\_g &
+				0.903 & 21 \\
+				FTIR\_delta\_polysaccharide & FTIR\_delta\_Silicate & 0.903 & 21 \\
+				Fe\_ox\_over\_Si\_ox & Al\_ox\_over\_Si\_ox & 0.891 & 21 \\
+				Mn\_ox\_over\_DCB & Tessier\_Hydroxylamine\_Mn\_mg\_g & 0.887 & 21 \\
+				Si\_ox\_over\_DCB & Al\_ox\_over\_Si\_ox & -0.886 & 21 \\
+				Fe\_ox\_over\_Si\_ox & Tessier\_Acetic\_K\_mg\_g & -0.877 & 21 \\
+				Tessier\_Hydroxylamine\_Fe\_mg\_g &
+				Tessier\_Hydroxylamine\_Si\_mg\_g & 0.870 & 21 \\
+				Si\_ox\_over\_DCB & Tessier\_Acetic\_K\_mg\_g & 0.868 & 21 \\
+				Tessier\_Hydroxylamine\_Fe\_mg\_g & Tessier\_H2O2\_Fe\_mg\_g &
+				0.862 & 21 \\
+				Si\_ox\_over\_DCB & Fe\_ox\_over\_Si\_ox & -0.857 & 21 \\
+				FTIR\_delta\_carbonate\_stretch & FTIR\_delta\_COO\_total & 0.855 & 21 \\
+				Tessier\_H2O2\_Ca\_mg\_g & Tessier\_H2O2\_Mg\_mg\_g & 0.853 & 20 \\
+				GMD\_h2o & D\_h2o & -0.852 & 21 \\
+				Al\_ox\_over\_Si\_ox & Tessier\_H2O2\_Ca\_mg\_g & -0.851 & 20 \\
+				Tessier\_Acetic\_K\_mg\_g & Tessier\_H2O2\_Ca\_mg\_g & 0.850 & 20 \\
+				Tessier\_Hydroxylamine\_Al\_mg\_g &
+				Tessier\_Hydroxylamine\_Mn\_mg\_g & 0.848 & 21 \\
+				Tessier\_H2O2\_Al\_mg\_g & Tessier\_H2O2\_Si\_mg\_g & 0.843 & 21 \\
+				Tessier\_Hydroxylamine\_Fe\_mg\_g & Tessier\_H2O2\_Si\_mg\_g &
+				0.842 & 21 \\
+				CEC\_Ca & CEC\_CEC & 0.827 & 21 \\
+				FTIR\_delta\_Carbonate\_bend & FTIR\_delta\_carbonate\_stretch &
+				0.826 & 21 \\
+				FTIR\_delta\_carbonyl & FTIR\_delta\_total\_area & 0.821 & 21 \\
+				Fe\_ox\_over\_Si\_ox & Tessier\_Acetic\_Na\_mg\_g & -0.817 & 21 \\
+				Tessier\_Hydroxylamine\_Si\_mg\_g & Tessier\_H2O2\_K\_mg\_g &
+				0.814 & 21 \\
+				Tessier\_H2O2\_Al\_mg\_g & Tessier\_H2O2\_K\_mg\_g & 0.814 & 21 \\
+				CEC\_H & CEC\_Al & 0.813 & 21 \\
+				Fe\_ox\_over\_Si\_ox & Tessier\_H2O2\_Ca\_mg\_g & -0.811 & 20 \\
+				Tessier\_Acetic\_K\_mg\_g & Tessier\_H2O2\_Mg\_mg\_g & 0.808 & 21 \\
+				Al\_ox\_over\_Si\_ox & Tessier\_H2O2\_Mg\_mg\_g & -0.805 & 21 \\
+				FTIR\_delta\_COO\_total & FTIR\_delta\_total\_area & 0.805 & 21 \\
+				Tessier\_Hydroxylamine\_Si\_mg\_g & Tessier\_H2O2\_Al\_mg\_g &
+				0.799 & 21 \\
+				FTIR\_delta\_Carbonate\_bend & FTIR\_delta\_COO\_total & 0.799 & 21 \\
+				Tessier\_H2O2\_Fe\_mg\_g & Tessier\_H2O2\_K\_mg\_g & 0.796 & 21 \\
+				FTIR\_delta\_carbonyl & FTIR\_delta\_poorly\_crystalline & 0.796 & 21 \\
+				D\_h2o & MWD\_h2o & -0.795 & 21 \\
+				Tessier\_H2O2\_Fe\_mg\_g & Tessier\_H2O2\_Al\_mg\_g & 0.794 & 21 \\
+				Tessier\_H2O2\_Si\_mg\_g & Tessier\_H2O2\_Mg\_mg\_g & 0.794 & 21 \\
+				soil\_pH & CEC\_Ca & 0.792 & 21 \\
+				Tessier\_Acetic\_Ca\_mg\_g & Tessier\_Acetic\_Mg\_mg\_g & 0.791 & 21 \\
+				D\_h2o & CEC\_Al & 0.787 & 21 \\
+				Si\_ox\_over\_DCB & Tessier\_Acetic\_Na\_mg\_g & 0.787 & 21 \\
+				FTIR\_delta\_COO\_total & FTIR\_delta\_poorly\_crystalline & 0.787 & 21 \\
+				FTIR\_delta\_carbonate\_stretch & FTIR\_delta\_carbonyl & 0.786 & 21 \\
+				FTIR\_delta\_Carbonate\_bend & FTIR\_delta\_poorly\_crystalline &
+				0.779 & 21 \\
+				Tessier\_Hydroxylamine\_Si\_mg\_g & Tessier\_H2O2\_Fe\_mg\_g &
+				0.775 & 21 \\
+				Tessier\_H2O2\_K\_mg\_g & Tessier\_H2O2\_Mg\_mg\_g & 0.771 & 21 \\
+				Tessier\_Hydroxylamine\_Si\_mg\_g & Tessier\_H2O2\_Mg\_mg\_g &
+				0.768 & 21 \\
+				Si\_ox\_over\_DCB & CEC\_Na & 0.757 & 21 \\
+				Tessier\_Hydroxylamine\_Al\_mg\_g &
+				Tessier\_Hydroxylamine\_Si\_mg\_g & 0.757 & 21 \\
+				Tessier\_Acetic\_Ca\_mg\_g & soil\_pH & 0.757 & 21 \\
+				Tessier\_Acetic\_Na\_mg\_g & Tessier\_H2O2\_Ca\_mg\_g & 0.756 & 20 \\
+				CEC\_Mg & CEC\_CEC & 0.753 & 21 \\
+				Tessier\_H2O2\_Al\_mg\_g & Tessier\_H2O2\_Mg\_mg\_g & 0.752 & 21 \\
+				soil\_pH & CEC\_Base\_saturation & 0.751 & 21 \\
+				Tessier\_Acetic\_Na\_mg\_g & CEC\_Na & 0.751 & 21 \\
+				Tessier\_Hydroxylamine\_Mn\_mg\_g & CEC\_Fe & -0.749 & 21 \\
+				Tessier\_Hydroxylamine\_Al\_mg\_g & Tessier\_H2O2\_Al\_mg\_g &
+				0.744 & 21 \\
+				FTIR\_delta\_carbonate\_stretch & FTIR\_delta\_Aliphatic\_total &
+				0.744 & 21 \\
+				Al\_ox\_over\_DCB & Si\_ox\_over\_DCB & 0.743 & 21 \\
+				Tessier\_Hydroxylamine\_Fe\_mg\_g & Tessier\_H2O2\_Al\_mg\_g &
+				0.743 & 21 \\
+				Mn\_ox\_over\_DCB & CEC\_H & 0.742 & 21 \\
+				Tessier\_Acetic\_Na\_mg\_g & Tessier\_H2O2\_Mg\_mg\_g & 0.742 & 21 \\
+				CEC\_H & CEC\_Base\_saturation & -0.740 & 21 \\
+				FTIR\_delta\_Carbonate\_bend & FTIR\_delta\_carbonyl & 0.738 & 21 \\
+				CEC\_Oct2023 & CEC\_Ca & 0.732 & 21 \\
+				Mn\_ox\_over\_DCB & CEC\_Al & 0.732 & 21 \\
+				Tessier\_Acetic\_Mg\_mg\_g & soil\_pH & 0.729 & 21 \\
+				Tessier\_Hydroxylamine\_Fe\_mg\_g & Tessier\_H2O2\_K\_mg\_g &
+				0.726 & 21 \\
+				Tessier\_Hydroxylamine\_Fe\_mg\_g &
+				Tessier\_Hydroxylamine\_Al\_mg\_g & 0.725 & 21 \\
+				D\_oxalate\_over\_h2o & Tessier\_Acetic\_Ca\_mg\_g & 0.719 & 21 \\
+				FTIR\_delta\_Carbonate\_bend & FTIR\_delta\_total\_area & 0.719 & 21 \\
+				Fe\_ox\_over\_Si\_ox & Tessier\_H2O2\_Mg\_mg\_g & -0.713 & 21 \\
+				Al\_ox\_over\_Si\_ox & CEC\_Na & -0.712 & 21 \\
+				Fe\_ox\_over\_Si\_ox & CEC\_Na & -0.710 & 21 \\
+				D\_h2o & CEC\_H & 0.704 & 21 \\
+				Tessier\_Acetic\_Ca\_mg\_g & Tessier\_H2O2\_Al\_mg\_g & 0.704 & 21 \\
+				Mn\_ox\_over\_DCB & CEC\_Fe & -0.703 & 21 \\
+				Tessier\_Acetic\_Ca\_mg\_g & Tessier\_Hydroxylamine\_Al\_mg\_g &
+				0.701 & 21 \\
+
+			\end{longtable}
+			\clearpage
+
+			\begin{landscape}
+				\begin{table}[htbp]
+					\centering
+					\caption{Sensitivity analysis of Bayesian regression models predicting
+						fPOM radiocarbon ($\Delta^{14}\mathrm{C}$): model performance,
+						PSIS-LOO cross-validation, and MCMC convergence diagnostics across
+					candidate predictor subsets.}
+					\label{tab:sens_diagnostics}
+					\begingroup
+					\tiny
+					\setlength{\tabcolsep}{2.2pt}
+					\renewcommand{\arraystretch}{1.15}
+					\begin{tabular}{llrrlrrrrrrrrrrrrrrr}
+						\toprule
+						\makecell[l]{Model\\ID} & \makecell[l]{Model} & $n$ & $k$ &
+						\makecell[l]{Predictors} & RMSE & MAE & $R^2_{\text{in}}$ &
+						\makecell[r]{$\text{Cov}_{95,}$\\$\text{mean}$} &
+						\makecell[r]{$\text{Cov}_{95,}$\\$\text{pred}$} &
+						$\text{elpd}_{\text{loo}}$ &
+						\makecell[r]{SE\\($\text{elpd}_{\text{loo}}$)} &
+						\makecell[r]{Max\\$\hat{k}$} & \makecell[r]{$\hat{k}>$\\$0.7$} &
+						\makecell[r]{$\hat{k}>$\\$1$} & \makecell[r]{Max\\$\hat{R}$} &
+						\makecell[r]{Bulk\\ESS} & \makecell[r]{Tail\\ESS} & Div &
+						\makecell[r]{Max\\TD} \\
+						\midrule
+						M1\_full & Full select & 15 & 4 & Mn\_Oct20 & 7.196 & 6.057 &
+						0.847 & 0.667 & 1 & -14.65 & 1.86 & 0.691 & 0 & 0 & 1.0010 &
+						1700 & 2813 & 0 & 0 \\
+						M2\_withou & Without M & 15 & 3 & FTIR\_delta & 14.261 & 12.888
+						& 0.253 & 0.533 & 1 & -22.96 & 1.46 & 0.598 & 0 & 0 & 1.0016 &
+						4603 & 4445 & 0 & 0 \\
+						M3\_withou & Without C & 15 & 3 & Mn\_Oct20 & 11.665 & 10.506 &
+						0.509 & 0.733 & 1 & -20.34 & 1.62 & 0.757 & 1 & 0 & 1.0007 &
+						4546 & 4401 & 0 & 0 \\
+						M4\_withou & Without F & 15 & 3 & Mn\_Oct20 & 13.048 & 10.736 &
+						0.397 & 0.667 & 1 & -21.59 & 2.04 & 0.682 & 0 & 0 & 1.0008 &
+						4031 & 4450 & 0 & 0 \\
+						M5\_withou & Without F & 15 & 3 & Mn\_Oct20 & 10.129 & 8.918 &
+						0.643 & 0.600 & 1 & -18.20 & 1.39 & 0.672 & 0 & 0 & 1.0015 &
+						3666 & 3930 & 0 & 0 \\
+						\bottomrule
+					\end{tabular}
+					\endgroup
+				\end{table}
+			\end{landscape}
+
+			\clearpage
+			\begin{landscape}
+				\begin{table}[htbp]
+					\centering
+					\caption{Sensitivity analysis of Bayesian regression models predicting
+						fPOM radiocarbon ($\Delta^{14}\mathrm{C}$): posterior coefficient
+						summaries, directional probabilities, and original-scale effect
+					estimates across candidate predictor subsets.}
+					\label{tab:sens_coefficients}
+					\begingroup
+					\scriptsize
+					\setlength{\tabcolsep}{3pt}
+					\renewcommand{\arraystretch}{1.08}
+					\begin{tabular}{lllrrrrrrrrrr}
+						\toprule
+						\makecell[l]{Model\\ID} & \makecell[l]{Model} &
+						\makecell[l]{Term} & Mean & SD & $\text{CI}_{2.5\%}$ & Median &
+						$\text{CI}_{97.5\%}$ & \makecell[r]{$P(\beta>$\\$0)$} &
+						\makecell[r]{$P(\beta<$\\$0)$} & $\text{Est}_{\text{orig}}$ &
+						$\text{Orig}_{2.5\%}$ & $\text{Orig}_{97.5\%}$ \\
+						\midrule
+						M1\_full & Full select & Intercept & -0.003 & 0.144 & -0.290 &
+						-0.003 & 0.287 & 0.492 & 0.508 & -0.048 & -4.903 & 4.859 \\
+						M1\_full & Full select & Mn\_Oct20 & 0.848 & 0.227 & 0.329 &
+						0.871 & 1.226 & 0.999 & 0.002 & 14.357 & 5.573 & 20.762 \\
+						M1\_full & Full select & FTIR\_delta & 0.660 & 0.195 & 0.216 &
+						0.678 & 0.995 & 0.996 & 0.004 & 11.183 & 3.661 & 16.852 \\
+						M1\_full & Full select & CEC\_Mn & -0.595 & 0.234 & -0.993 &
+						-0.617 & -0.068 & 0.017 & 0.983 & -10.077 & -16.808 & -1.152 \\
+						M1\_full & Full select & FTIR\_delta & -0.397 & 0.213 & -0.761 &
+						-0.419 & 0.082 & 0.045 & 0.955 & -6.727 & -12.892 & 1.391 \\
+						M2\_withou & Without M & Intercept & 0.005 & 0.252 & -0.503 &
+						0.006 & 0.511 & 0.513 & 0.487 & 0.084 & -8.509 & 8.648 \\
+						M2\_withou & Without M & FTIR\_delta & 0.395 & 0.275 & -0.148 &
+						0.402 & 0.913 & 0.925 & 0.075 & 6.693 & -2.510 & 15.465 \\
+						M2\_withou & Without M & CEC\_Mn & 0.013 & 0.239 & -0.459 &
+						0.016 & 0.492 & 0.530 & 0.470 & 0.224 & -7.775 & 8.327 \\
+						M2\_withou & Without M & FTIR\_delta & -0.016 & 0.272 & -0.544 &
+						-0.019 & 0.522 & 0.472 & 0.528 & -0.273 & -9.205 & 8.836 \\
+						M3\_withou & Without C & Intercept & -0.002 & 0.214 & -0.433 &
+						0.000 & 0.427 & 0.500 & 0.500 & -0.026 & -7.325 & 7.222 \\
+						M3\_withou & Without C & Mn\_Oct20 & 0.421 & 0.210 & -0.006 &
+						0.425 & 0.819 & 0.973 & 0.027 & 7.124 & -0.098 & 13.860 \\
+						M3\_withou & Without C & FTIR\_delta & 0.434 & 0.239 & -0.059 &
+						0.439 & 0.886 & 0.959 & 0.041 & 7.342 & -0.997 & 15.002 \\
+						M3\_withou & Without C & FTIR\_delta & -0.099 & 0.235 & -0.547 &
+						-0.103 & 0.371 & 0.330 & 0.670 & -1.668 & -9.268 & 6.285 \\
+						M4\_withou & Without F & Intercept & 0.003 & 0.233 & -0.466 &
+						0.004 & 0.461 & 0.505 & 0.495 & 0.047 & -7.888 & 7.806 \\
+						M4\_withou & Without F & Mn\_Oct20 & 0.541 & 0.280 & -0.033 &
+						0.553 & 1.062 & 0.969 & 0.031 & 9.160 & -0.566 & 17.989 \\
+						M4\_withou & Without F & CEC\_Mn & -0.240 & 0.277 & -0.754 &
+						-0.247 & 0.328 & 0.186 & 0.814 & -4.057 & -12.774 & 5.550 \\
+						M4\_withou & Without F & FTIR\_delta & 0.059 & 0.229 & -0.382 &
+						0.055 & 0.524 & 0.598 & 0.402 & 0.998 & -6.470 & 8.877 \\
+						M5\_withou & Without F & Intercept & -0.003 & 0.188 & -0.382 &
+						-0.002 & 0.380 & 0.495 & 0.505 & -0.045 & -6.460 & 6.427 \\
+						M5\_withou & Without F & Mn\_Oct20 & 0.611 & 0.231 & 0.115 &
+						0.626 & 1.035 & 0.990 & 0.010 & 10.350 & 1.938 & 17.525 \\
+						M5\_withou & Without F & FTIR\_delta & 0.422 & 0.185 & 0.047 &
+						0.426 & 0.775 & 0.985 & 0.015 & 7.144 & 0.792 & 13.130 \\
+						M5\_withou & Without F & CEC\_Mn & -0.337 & 0.229 & -0.764 &
+						-0.352 & 0.159 & 0.075 & 0.925 & -5.707 & -12.939 & 2.692 \\
+						\bottomrule
+					\end{tabular}
+					\endgroup
+				\end{table}
+			\end{landscape}
+			\clearpage
+
+			\begin{landscape}
+				\setlength{\LTcapwidth}{\textwidth}
+				\begin{scriptsize}
+					\begin{longtable}{@{} >{\raggedright\arraybackslash}p{4.7cm}
+							>{\raggedright\arraybackslash}p{2.0cm} r r
+							>{\centering\arraybackslash}p{2.2cm} r r
+						>{\centering\arraybackslash}p{2.2cm} @{}}
+						\caption{Posterior means, medians, and 95\% credible intervals for all
+							geochemical, aggregate, ATR--FTIR, soil-carbon, and
+							radiocarbon responses
+							included in the treatment-level Bayesian models. Estimates are shown on
+							standardized ($z$-score) and original measurement scales for
+							each treatment.
+							Models were fitted in \texttt{cmdstanr} using a Student-$t$ likelihood
+						($\nu=4$).}
+						\label{tab:geochem_means_sub} \\
+						\toprule
+						Response & Treatment & $\text{Mean}_{\text{std}}$ &
+						$\text{Med.}_{\text{std}}$ & $\text{CI}_{95,\text{std}}$ &
+						$\text{Mean}_{\text{orig}}$ & $\text{Med.}_{\text{orig}}$ &
+						$\text{CI}_{95,\text{orig}}$ \\
+						\midrule
+						\endfirsthead
+						\multicolumn{8}{@{}l@{}}{\textit{\tablename\ \thetable{} --
+						continued from previous page}}\\[0.5ex]
+						\toprule
+						Response & Treatment & $\text{Mean}_{\text{std}}$ &
+						$\text{Med.}_{\text{std}}$ & $\text{CI}_{95,\text{std}}$ &
+						$\text{Mean}_{\text{orig}}$ & $\text{Med.}_{\text{orig}}$ &
+						$\text{CI}_{95,\text{orig}}$ \\
+						\midrule
+						\endhead
+						\midrule
+						\multicolumn{8}{r@{}}{\textit{Continued on next page}}\\
+						\endfoot
+						\bottomrule
+						\endlastfoot
+						Soil pH & Control & -0.989 & -1.000 & [-1.841, -0.072] & 5.993
+						& 5.991 & [5.879, 6.115] \\
+						Soil pH & Lime & 0.413 & 0.422 & [-0.451, 1.249] & 6.180 &
+						6.181 & [6.064, 6.291] \\
+						Soil pH & H\"{u}hnerberg 50 & 0.272 & 0.279 & [-0.606, 1.108] &
+						6.161 & 6.162 & [6.044, 6.273] \\
+						Soil pH & Eifelgold 50 & -0.230 & -0.238 & [-1.169, 0.738] &
+						6.094 & 6.093 & [5.969, 6.223] \\
+						Soil pH & Bolsdorfer 50 & 0.620 & 0.632 & [-0.222, 1.400] &
+						6.207 & 6.209 & [6.095, 6.312] \\
+						Soil electrical conductivity (EC) & Control & -0.486 & -0.496 &
+						[-1.441, 0.540] & 39.354 & 39.308 & [34.777, 44.272] \\
+						Soil electrical conductivity (EC) & Lime & 0.083 & 0.086 &
+						[-0.866, 1.023] & 42.080 & 42.093 & [37.534, 46.584] \\
+						Soil electrical conductivity (EC) & H\"{u}hnerberg 50 & -0.179
+						& -0.177 & [-1.138, 0.786] & 40.828 & 40.833 & [36.231, 45.452] \\
+						Soil electrical conductivity (EC) & Eifelgold 50 & 0.031 &
+						0.038 & [-1.101, 1.117] & 41.832 & 41.864 & [36.409, 47.037] \\
+						Soil electrical conductivity (EC) & Bolsdorfer 50 & 0.697 &
+						0.710 & [-0.354, 1.672] & 45.025 & 45.087 & [39.989, 49.693] \\
+						Cation-exchange capacity (CEC) & Control & -0.463 & -0.472 &
+						[-1.546, 0.670] & 5.611 & 5.603 & [4.692, 6.572] \\
+						Cation-exchange capacity (CEC) & Lime & 0.035 & 0.035 &
+						[-1.052, 1.132] & 6.033 & 6.033 & [5.111, 6.964] \\
+						Cation-exchange capacity (CEC) & H\"{u}hnerberg 50 & 0.128 &
+						0.128 & [-0.970, 1.165] & 6.113 & 6.113 & [5.181, 6.992] \\
+						Cation-exchange capacity (CEC) & Eifelgold 50 & 0.059 & 0.057 &
+						[-1.076, 1.200] & 6.054 & 6.052 & [5.091, 7.022] \\
+						Cation-exchange capacity (CEC) & Bolsdorfer 50 & 0.188 & 0.202
+						& [-0.924, 1.235] & 6.163 & 6.175 & [5.220, 7.052] \\
+						Base saturation & Control & -0.772 & -0.784 & [-1.690, 0.240] &
+						0.779 & 0.778 & [0.743, 0.819] \\
+						Base saturation & Lime & 0.252 & 0.256 & [-0.730, 1.228] &
+						0.819 & 0.820 & [0.781, 0.858] \\
+						Base saturation & H\"{u}hnerberg 50 & 0.256 & 0.258 & [-0.713,
+						1.228] & 0.820 & 0.820 & [0.781, 0.858] \\
+						Base saturation & Eifelgold 50 & -0.346 & -0.357 & [-1.273,
+						0.620] & 0.796 & 0.795 & [0.759, 0.834] \\
+						Base saturation & Bolsdorfer 50 & 0.543 & 0.550 & [-0.478,
+						1.522] & 0.831 & 0.831 & [0.790, 0.870] \\
+						Exchangeable H & Control & 0.334 & 0.335 & [-0.754, 1.352] &
+						1.200 & 1.201 & [0.909, 1.473] \\
+						Exchangeable H & Lime & -0.120 & -0.114 & [-1.214, 0.949] &
+						1.079 & 1.080 & [0.785, 1.365] \\
+						Exchangeable H & H\"{u}hnerberg 50 & -0.198 & -0.202 & [-1.228,
+						0.861] & 1.058 & 1.057 & [0.781, 1.342] \\
+						Exchangeable H & Eifelgold 50 & 0.328 & 0.338 & [-0.728, 1.349]
+						& 1.199 & 1.201 & [0.916, 1.473] \\
+						Exchangeable H & Bolsdorfer 50 & -0.288 & -0.302 & [-1.323,
+						0.831] & 1.034 & 1.030 & [0.756, 1.334] \\
+						Exchangeable Ca & Control & -0.634 & -0.651 & [-1.630, 0.458] &
+						3.411 & 3.401 & [2.839, 4.038] \\
+						Exchangeable Ca & Lime & 0.231 & 0.239 & [-0.802, 1.210] &
+						3.908 & 3.913 & [3.315, 4.470] \\
+						Exchangeable Ca & H\"{u}hnerberg 50 & 0.053 & 0.046 & [-0.939,
+						1.062] & 3.805 & 3.802 & [3.236, 4.385] \\
+						Exchangeable Ca & Eifelgold 50 & -0.035 & -0.035 & [-1.120,
+						1.121] & 3.755 & 3.755 & [3.132, 4.419] \\
+						Exchangeable Ca & Bolsdorfer 50 & 0.232 & 0.245 & [-0.781,
+						1.193] & 3.908 & 3.916 & [3.327, 4.460] \\
+						Exchangeable K & Control & -0.305 & -0.306 & [-1.170, 0.582] &
+						0.173 & 0.172 & [0.123, 0.223] \\
+						Exchangeable K & Lime & -0.267 & -0.283 & [-1.153, 0.691] &
+						0.175 & 0.174 & [0.124, 0.229] \\
+						Exchangeable K & H\"{u}hnerberg 50 & -0.470 & -0.473 & [-1.343,
+						0.444] & 0.163 & 0.163 & [0.113, 0.215] \\
+						Exchangeable K & Eifelgold 50 & -0.071 & -0.075 & [-0.949,
+						0.801] & 0.186 & 0.186 & [0.136, 0.236] \\
+						Exchangeable K & Bolsdorfer 50 & 1.082 & 1.110 & [0.055, 1.962]
+						& 0.252 & 0.253 & [0.193, 0.302] \\
+						Exchangeable Mg & Control & -0.664 & -0.677 & [-1.534, 0.309] &
+						0.744 & 0.742 & [0.599, 0.908] \\
+						Exchangeable Mg & Lime & -0.310 & -0.316 & [-1.218, 0.628] &
+						0.804 & 0.803 & [0.652, 0.961] \\
+						Exchangeable Mg & H\"{u}hnerberg 50 & 0.947 & 0.963 & [-0.005,
+						1.809] & 1.015 & 1.017 & [0.855, 1.159] \\
+						Exchangeable Mg & Eifelgold 50 & -0.118 & -0.124 & [-1.049,
+						0.846] & 0.836 & 0.835 & [0.680, 0.998] \\
+						Exchangeable Mg & Bolsdorfer 50 & 0.128 & 0.135 & [-0.798,
+						1.025] & 0.877 & 0.879 & [0.722, 1.028] \\
+						Exchangeable Na & Control & -0.486 & -0.492 & [-1.005, 0.061] &
+						0.030 & 0.030 & [0.019, 0.041] \\
+						Exchangeable Na & Lime & -0.711 & -0.728 & [-1.172, -0.155] &
+						0.025 & 0.025 & [0.016, 0.037] \\
+						Exchangeable Na & H\"{u}hnerberg 50 & -0.409 & -0.417 &
+						[-0.884, 0.121] & 0.032 & 0.031 & [0.022, 0.043] \\
+						Exchangeable Na & Eifelgold 50 & 0.140 & 0.142 & [-0.357,
+						0.620] & 0.043 & 0.043 & [0.033, 0.053] \\
+						Exchangeable Na & Bolsdorfer 50 & 0.982 & 0.924 & [0.417,
+						1.749] & 0.061 & 0.060 & [0.049, 0.077] \\
+						Exchangeable Al & Control & 0.233 & 0.238 & [-0.865, 1.346] &
+						0.020 & 0.020 & [0.014, 0.026] \\
+						Exchangeable Al & Lime & 0.354 & 0.362 & [-0.786, 1.445] &
+						0.021 & 0.021 & [0.015, 0.027] \\
+						Exchangeable Al & H\"{u}hnerberg 50 & -0.418 & -0.428 &
+						[-1.404, 0.634] & 0.017 & 0.016 & [0.011, 0.022] \\
+						Exchangeable Al & Eifelgold 50 & 0.085 & 0.088 & [-0.968,
+						1.120] & 0.019 & 0.019 & [0.014, 0.025] \\
+						Exchangeable Al & Bolsdorfer 50 & -0.237 & -0.240 & [-1.305,
+						0.829] & 0.018 & 0.017 & [0.012, 0.023] \\
+						Exchangeable Fe & Control & -0.140 & -0.142 & [-1.170, 0.935] &
+						0.006 & 0.006 & [0.005, 0.007] \\
+						Exchangeable Fe & Lime & -0.192 & -0.197 & [-1.256, 0.894] &
+						0.006 & 0.006 & [0.005, 0.007] \\
+						Exchangeable Fe & H\"{u}hnerberg 50 & 0.140 & 0.146 & [-1.012,
+						1.266] & 0.006 & 0.006 & [0.005, 0.008] \\
+						Exchangeable Fe & Eifelgold 50 & -0.009 & -0.014 & [-1.079,
+						1.107] & 0.006 & 0.006 & [0.005, 0.007] \\
+						Exchangeable Fe & Bolsdorfer 50 & 0.226 & 0.231 & [-0.890,
+						1.314] & 0.006 & 0.006 & [0.005, 0.008] \\
+						Exchangeable Mn & Control & 0.166 & 0.161 & [-0.856, 1.224] &
+						0.007 & 0.007 & [0.005, 0.009] \\
+						Exchangeable Mn & Lime & -0.236 & -0.245 & [-1.213, 0.811] &
+						0.007 & 0.006 & [0.005, 0.009] \\
+						Exchangeable Mn & H\"{u}hnerberg 50 & -0.261 & -0.266 &
+						[-1.223, 0.732] & 0.006 & 0.006 & [0.005, 0.008] \\
+						Exchangeable Mn & Eifelgold 50 & 0.690 & 0.701 & [-0.344,
+						1.666] & 0.008 & 0.008 & [0.006, 0.010] \\
+						Exchangeable Mn & Bolsdorfer 50 & -0.473 & -0.481 & [-1.440,
+						0.529] & 0.006 & 0.006 & [0.004, 0.008] \\
+						Oxalate:DCB-extractable Fe ratio & Control & 0.162 & 0.164 &
+						[-0.969, 1.266] & 0.642 & 0.643 & [0.524, 0.757] \\
+						Oxalate:DCB-extractable Fe ratio & Lime & -0.018 & -0.020 &
+						[-1.036, 1.036] & 0.624 & 0.623 & [0.518, 0.733] \\
+						Oxalate:DCB-extractable Fe ratio & H\"{u}hnerberg 50 & 0.147 &
+						0.148 & [-0.956, 1.294] & 0.641 & 0.641 & [0.526, 0.760] \\
+						Oxalate:DCB-extractable Fe ratio & Eifelgold 50 & 0.093 & 0.098
+						& [-0.977, 1.125] & 0.635 & 0.636 & [0.524, 0.743] \\
+						Oxalate:DCB-extractable Fe ratio & Bolsdorfer 50 & -0.352 &
+						-0.352 & [-1.409, 0.718] & 0.589 & 0.589 & [0.479, 0.700] \\
+						Oxalate:DCB-extractable Al ratio & Control & -0.648 & -0.661 &
+						[-1.528, 0.315] & 1.155 & 1.153 & [1.006, 1.318] \\
+						Oxalate:DCB-extractable Al ratio & Lime & -0.001 & 0.007 &
+						[-0.938, 0.924] & 1.264 & 1.266 & [1.106, 1.421] \\
+						Oxalate:DCB-extractable Al ratio & H\"{u}hnerberg 50 & -0.290 &
+						-0.286 & [-1.339, 0.759] & 1.216 & 1.216 & [1.038, 1.393] \\
+						Oxalate:DCB-extractable Al ratio & Eifelgold 50 & 0.389 & 0.396
+						& [-0.591, 1.346] & 1.330 & 1.332 & [1.165, 1.492] \\
+						Oxalate:DCB-extractable Al ratio & Bolsdorfer 50 & 0.457 &
+						0.458 & [-0.544, 1.500] & 1.342 & 1.342 & [1.172, 1.519] \\
+						Oxalate:DCB-extractable Mn ratio & Control & -0.007 & -0.007 &
+						[-1.114, 1.082] & 0.548 & 0.548 & [0.288, 0.804] \\
+						Oxalate:DCB-extractable Mn ratio & Lime & 0.224 & 0.231 &
+						[-0.928, 1.339] & 0.603 & 0.604 & [0.332, 0.865] \\
+						Oxalate:DCB-extractable Mn ratio & H\"{u}hnerberg 50 & -0.152 &
+						-0.153 & [-1.215, 0.910] & 0.514 & 0.514 & [0.265, 0.764] \\
+						Oxalate:DCB-extractable Mn ratio & Eifelgold 50 & 0.103 & 0.108
+						& [-1.023, 1.201] & 0.574 & 0.575 & [0.310, 0.832] \\
+						Oxalate:DCB-extractable Mn ratio & Bolsdorfer 50 & -0.217 &
+						-0.225 & [-1.308, 0.877] & 0.499 & 0.497 & [0.243, 0.756] \\
+						Oxalate:DCB-extractable Si ratio & Control & -0.717 & -0.725 &
+						[-1.334, -0.059] & 0.233 & 0.230 & [-0.004, 0.486] \\
+						Oxalate:DCB-extractable Si ratio & Lime & -0.516 & -0.524 &
+						[-1.137, 0.153] & 0.311 & 0.308 & [0.072, 0.568] \\
+						Oxalate:DCB-extractable Si ratio & H\"{u}hnerberg 50 & -0.436 &
+						-0.441 & [-1.059, 0.201] & 0.342 & 0.339 & [0.102, 0.586] \\
+						Oxalate:DCB-extractable Si ratio & Eifelgold 50 & 0.322 & 0.319
+						& [-0.356, 0.999] & 0.633 & 0.631 & [0.372, 0.893] \\
+						Oxalate:DCB-extractable Si ratio & Bolsdorfer 50 & 1.315 &
+						1.335 & [0.429, 2.076] & 1.014 & 1.022 & [0.674, 1.306] \\
+						Oxalate-extractable Fe:Si ratio & Control & 1.041 & 1.059 &
+						[0.190, 1.808] & 8.479 & 8.537 & [5.673, 11.007] \\
+						Oxalate-extractable Fe:Si ratio & Lime & 0.430 & 0.436 &
+						[-0.341, 1.173] & 6.465 & 6.485 & [3.922, 8.914] \\
+						Oxalate-extractable Fe:Si ratio & H\"{u}hnerberg 50 & -0.059 &
+						-0.063 & [-0.731, 0.646] & 4.850 & 4.840 & [2.638, 7.176] \\
+						Oxalate-extractable Fe:Si ratio & Eifelgold 50 & -0.609 &
+						-0.618 & [-1.262, 0.113] & 3.040 & 3.008 & [0.888, 5.420] \\
+						Oxalate-extractable Fe:Si ratio & Bolsdorfer 50 & -0.885 &
+						-0.896 & [-1.540, -0.156] & 2.131 & 2.092 & [-0.030, 4.533] \\
+						Oxalate-extractable Al:Si ratio & Control & 1.340 & 1.351 &
+						[0.797, 1.813] & 17.106 & 17.167 & [14.204, 19.641] \\
+						Oxalate-extractable Al:Si ratio & Lime & 0.623 & 0.626 &
+						[0.164, 1.067] & 13.268 & 13.287 & [10.814, 15.645] \\
+						Oxalate-extractable Al:Si ratio & H\"{u}hnerberg 50 & -0.173 &
+						-0.174 & [-0.627, 0.256] & 9.011 & 9.005 & [6.580, 11.309] \\
+						Oxalate-extractable Al:Si ratio & Eifelgold 50 & -0.653 &
+						-0.658 & [-1.098, -0.179] & 6.443 & 6.416 & [4.060, 8.981] \\
+						Oxalate-extractable Al:Si ratio & Bolsdorfer 50 & -1.128 &
+						-1.133 & [-1.556, -0.668] & 3.902 & 3.874 & [1.611, 6.361] \\
+						Acetic acid-extractable Ca & Control & -0.910 & -0.934 &
+						[-1.830, 0.116] & 0.262 & 0.260 & [0.180, 0.354] \\
+						Acetic acid-extractable Ca & Lime & 0.267 & 0.273 & [-0.678,
+						1.213] & 0.367 & 0.368 & [0.283, 0.452] \\
+						Acetic acid-extractable Ca & H\"{u}hnerberg 50 & 0.280 & 0.281
+						& [-0.659, 1.197] & 0.369 & 0.369 & [0.285, 0.450] \\
+						Acetic acid-extractable Ca & Eifelgold 50 & -0.109 & -0.121 &
+						[-1.106, 0.953] & 0.334 & 0.333 & [0.245, 0.429] \\
+						Acetic acid-extractable Ca & Bolsdorfer 50 & 0.367 & 0.373 &
+						[-0.585, 1.274] & 0.376 & 0.377 & [0.291, 0.457] \\
+						Acetic acid-extractable K & Control & -0.476 & -0.479 &
+						[-0.613, -0.312] & 0.003 & 0.003 & [-0.005, 0.013] \\
+						Acetic acid-extractable K & Lime & -0.445 & -0.447 & [-0.588,
+						-0.288] & 0.005 & 0.005 & [-0.003, 0.015] \\
+						Acetic acid-extractable K & H\"{u}hnerberg 50 & -0.389 & -0.389
+						& [-0.539, -0.234] & 0.009 & 0.009 & [-0.000, 0.018] \\
+						Acetic acid-extractable K & Eifelgold 50 & -0.276 & -0.281 &
+						[-0.415, -0.114] & 0.015 & 0.015 & [0.007, 0.025] \\
+						Acetic acid-extractable K & Bolsdorfer 50 & 0.817 & 0.895 &
+						[0.325, 1.271] & 0.081 & 0.085 & [0.051, 0.108] \\
+						Acetic acid-extractable Na & Control & -0.582 & -0.592 &
+						[-0.948, -0.143] & 0.005 & 0.004 & [-0.031, 0.046] \\
+						Acetic acid-extractable Na & Lime & -0.579 & -0.590 & [-0.943,
+						-0.149] & 0.005 & 0.004 & [-0.030, 0.046] \\
+						Acetic acid-extractable Na & H\"{u}hnerberg 50 & -0.378 &
+						-0.386 & [-0.752, 0.045] & 0.024 & 0.023 & [-0.012, 0.064] \\
+						Acetic acid-extractable Na & Eifelgold 50 & 0.023 & -0.000 &
+						[-0.374, 0.479] & 0.062 & 0.060 & [0.024, 0.106] \\
+						Acetic acid-extractable Na & Bolsdorfer 50 & 0.865 & 0.872 &
+						[0.255, 1.643] & 0.143 & 0.143 & [0.085, 0.217] \\
+						Acetic acid-extractable Mg & Control & -1.006 & -1.026 &
+						[-1.645, -0.285] & 0.011 & 0.011 & [0.007, 0.017] \\
+						Acetic acid-extractable Mg & Lime & -0.288 & -0.293 & [-0.941,
+						0.390] & 0.017 & 0.017 & [0.012, 0.022] \\
+						Acetic acid-extractable Mg & H\"{u}hnerberg 50 & 1.175 & 1.185
+						& [0.442, 1.872] & 0.028 & 0.028 & [0.022, 0.033] \\
+						Acetic acid-extractable Mg & Eifelgold 50 & -0.354 & -0.356 &
+						[-1.046, 0.355] & 0.016 & 0.016 & [0.011, 0.022] \\
+						Acetic acid-extractable Mg & Bolsdorfer 50 & 0.421 & 0.423 &
+						[-0.238, 1.065] & 0.022 & 0.022 & [0.017, 0.027] \\
+						H$_2$O$_2$-extractable Fe & Control & -1.002 & -1.023 &
+						[-1.858, -0.065] & 0.061 & 0.061 & [0.038, 0.087] \\
+						H$_2$O$_2$-extractable Fe & Lime & 0.469 & 0.479 & [-0.458,
+						1.369] & 0.102 & 0.102 & [0.076, 0.127] \\
+						H$_2$O$_2$-extractable Fe & H\"{u}hnerberg 50 & -0.017 & -0.017
+						& [-0.899, 0.844] & 0.089 & 0.089 & [0.064, 0.112] \\
+						H$_2$O$_2$-extractable Fe & Eifelgold 50 & 0.309 & 0.312 &
+						[-0.623, 1.229] & 0.098 & 0.098 & [0.072, 0.123] \\
+						H$_2$O$_2$-extractable Fe & Bolsdorfer 50 & 0.330 & 0.339 &
+						[-0.712, 1.305] & 0.098 & 0.098 & [0.069, 0.125] \\
+						H$_2$O$_2$-extractable Al & Control & -0.991 & -1.003 &
+						[-1.862, -0.023] & 0.035 & 0.035 & [0.019, 0.054] \\
+						H$_2$O$_2$-extractable Al & Lime & 0.433 & 0.438 & [-0.536,
+						1.374] & 0.062 & 0.062 & [0.044, 0.080] \\
+						H$_2$O$_2$-extractable Al & H\"{u}hnerberg 50 & 0.056 & 0.053 &
+						[-0.893, 0.965] & 0.055 & 0.055 & [0.037, 0.072] \\
+						H$_2$O$_2$-extractable Al & Eifelgold 50 & 0.392 & 0.401 &
+						[-0.558, 1.326] & 0.062 & 0.062 & [0.044, 0.079] \\
+						H$_2$O$_2$-extractable Al & Bolsdorfer 50 & 0.061 & 0.064 &
+						[-0.845, 0.957] & 0.055 & 0.055 & [0.038, 0.072] \\
+						H$_2$O$_2$-extractable Si & Control & -1.075 & -1.092 &
+						[-1.912, -0.150] & 0.057 & 0.057 & [0.038, 0.079] \\
+						H$_2$O$_2$-extractable Si & Lime & 0.423 & 0.440 & [-0.506,
+						1.274] & 0.093 & 0.093 & [0.071, 0.113] \\
+						H$_2$O$_2$-extractable Si & H\"{u}hnerberg 50 & 0.129 & 0.129 &
+						[-0.778, 1.035] & 0.086 & 0.086 & [0.064, 0.107] \\
+						H$_2$O$_2$-extractable Si & Eifelgold 50 & 0.100 & 0.101 &
+						[-0.779, 0.967] & 0.085 & 0.085 & [0.064, 0.105] \\
+						H$_2$O$_2$-extractable Si & Bolsdorfer 50 & 0.450 & 0.464 &
+						[-0.554, 1.369] & 0.093 & 0.094 & [0.070, 0.115] \\
+						Hydroxylamine-extractable Fe & Control & -0.971 & -0.991 &
+						[-1.825, -0.001] & 1.000 & 0.994 & [0.739, 1.295] \\
+						Hydroxylamine-extractable Fe & Lime & 0.282 & 0.288 & [-0.656,
+						1.159] & 1.382 & 1.384 & [1.096, 1.649] \\
+						Hydroxylamine-extractable Fe & H\"{u}hnerberg 50 & 0.427 &
+						0.433 & [-0.508, 1.312] & 1.426 & 1.428 & [1.141, 1.696] \\
+						Hydroxylamine-extractable Fe & Eifelgold 50 & -0.080 & -0.080 &
+						[-0.985, 0.847] & 1.272 & 1.272 & [0.996, 1.554] \\
+						Hydroxylamine-extractable Fe & Bolsdorfer 50 & 0.276 & 0.276 &
+						[-0.748, 1.295] & 1.380 & 1.380 & [1.068, 1.691] \\
+						Hydroxylamine-extractable Al & Control & -0.779 & -0.789 &
+						[-1.723, 0.246] & 1.408 & 1.403 & [0.924, 1.934] \\
+						Hydroxylamine-extractable Al & Lime & 0.408 & 0.415 & [-0.657,
+						1.444] & 2.017 & 2.020 & [1.471, 2.547] \\
+						Hydroxylamine-extractable Al & H\"{u}hnerberg 50 & 0.152 &
+						0.145 & [-0.851, 1.169] & 1.886 & 1.882 & [1.371, 2.407] \\
+						Hydroxylamine-extractable Al & Eifelgold 50 & -0.008 & -0.007 &
+						[-0.975, 0.988] & 1.803 & 1.804 & [1.308, 2.314] \\
+						Hydroxylamine-extractable Al & Bolsdorfer 50 & 0.245 & 0.250 &
+						[-0.728, 1.201] & 1.933 & 1.936 & [1.435, 2.423] \\
+						Hydroxylamine-extractable Mn & Control & -0.325 & -0.328 &
+						[-1.370, 0.767] & 0.034 & 0.034 & [0.010, 0.059] \\
+						Hydroxylamine-extractable Mn & Lime & 0.221 & 0.223 & [-0.857,
+						1.272] & 0.046 & 0.046 & [0.022, 0.070] \\
+						Hydroxylamine-extractable Mn & H\"{u}hnerberg 50 & 0.167 &
+						0.166 & [-0.945, 1.277] & 0.045 & 0.045 & [0.020, 0.070] \\
+						Hydroxylamine-extractable Mn & Eifelgold 50 & 0.040 & 0.040 &
+						[-1.040, 1.109] & 0.042 & 0.042 & [0.018, 0.067] \\
+						Hydroxylamine-extractable Mn & Bolsdorfer 50 & -0.184 & -0.190
+						& [-1.231, 0.901] & 0.037 & 0.037 & [0.013, 0.062] \\
+						Hydroxylamine-extractable Si & Control & -1.044 & -1.060 &
+						[-1.897, -0.080] & 0.558 & 0.554 & [0.367, 0.773] \\
+						Hydroxylamine-extractable Si & Lime & 0.216 & 0.217 & [-0.676,
+						1.103] & 0.838 & 0.839 & [0.640, 1.036] \\
+						Hydroxylamine-extractable Si & H\"{u}hnerberg 50 & 0.574 &
+						0.583 & [-0.375, 1.481] & 0.918 & 0.920 & [0.707, 1.120] \\
+						Hydroxylamine-extractable Si & Eifelgold 50 & -0.098 & -0.100 &
+						[-0.937, 0.746] & 0.768 & 0.768 & [0.581, 0.957] \\
+						Hydroxylamine-extractable Si & Bolsdorfer 50 & 0.335 & 0.332 &
+						[-0.580, 1.246] & 0.865 & 0.864 & [0.661, 1.068] \\
+						Water-stable aggregate GMD & Control & -0.376 & -0.390 &
+						[-0.728, 0.022] & 0.257 & 0.254 & [0.179, 0.344] \\
+						Water-stable aggregate GMD & Lime & -0.262 & -0.273 & [-0.609,
+						0.124] & 0.282 & 0.279 & [0.206, 0.366] \\
+						Water-stable aggregate GMD & H\"{u}hnerberg 50 & -0.108 &
+						-0.108 & [-0.455, 0.249] & 0.316 & 0.315 & [0.239, 0.394] \\
+						Water-stable aggregate GMD & Eifelgold 50 & -0.274 & -0.275 &
+						[-0.609, 0.064] & 0.279 & 0.279 & [0.206, 0.353] \\
+						Water-stable aggregate GMD & Bolsdorfer 50 & -0.159 & -0.191 &
+						[-0.569, 0.501] & 0.304 & 0.297 & [0.214, 0.449] \\
+						Water-stable aggregate fractal dimension ($D$) & Control &
+						0.443 & 0.453 & [-0.689, 1.486] & 2.363 & 2.364 & [2.259, 2.459] \\
+						Water-stable aggregate fractal dimension ($D$) & Lime & -0.108
+						& -0.115 & [-1.142, 0.989] & 2.312 & 2.312 & [2.217, 2.413] \\
+						Water-stable aggregate fractal dimension ($D$) & H\"{u}hnerberg
+						50 & -0.491 & -0.494 & [-1.529, 0.594] & 2.277 & 2.277 &
+						[2.181, 2.377] \\
+						Water-stable aggregate fractal dimension ($D$) & Eifelgold 50 &
+						0.116 & 0.120 & [-0.917, 1.127] & 2.333 & 2.333 & [2.238, 2.426] \\
+						Water-stable aggregate fractal dimension ($D$) & Bolsdorfer 50
+						& 0.052 & 0.061 & [-0.991, 1.079] & 2.327 & 2.328 & [2.231, 2.422] \\
+						Water-stable aggregate MWD & Control & -0.551 & -0.561 &
+						[-1.515, 0.488] & 0.476 & 0.475 & [0.409, 0.547] \\
+						Water-stable aggregate MWD & Lime & -0.199 & -0.211 & [-1.143,
+						0.787] & 0.500 & 0.499 & [0.435, 0.568] \\
+						Water-stable aggregate MWD & H\"{u}hnerberg 50 & 0.293 & 0.301
+						& [-0.693, 1.248] & 0.534 & 0.535 & [0.466, 0.600] \\
+						Water-stable aggregate MWD & Eifelgold 50 & -0.189 & -0.194 &
+						[-1.117, 0.767] & 0.501 & 0.500 & [0.437, 0.567] \\
+						Water-stable aggregate MWD & Bolsdorfer 50 & 0.485 & 0.485 &
+						[-0.575, 1.545] & 0.547 & 0.547 & [0.474, 0.620] \\
+						Oxalate:water aggregate GMD ratio & Control & 0.255 & 0.263 &
+						[-0.673, 1.136] & 0.855 & 0.856 & [0.670, 1.030] \\
+						Oxalate:water aggregate GMD ratio & Lime & -0.223 & -0.237 &
+						[-1.063, 0.684] & 0.759 & 0.756 & [0.592, 0.940] \\
+						Oxalate:water aggregate GMD ratio & H\"{u}hnerberg 50 & 0.141 &
+						0.147 & [-0.765, 1.010] & 0.832 & 0.833 & [0.651, 1.005] \\
+						Oxalate:water aggregate GMD ratio & Eifelgold 50 & 0.262 &
+						0.275 & [-0.710, 1.177] & 0.856 & 0.859 & [0.662, 1.038] \\
+						Oxalate:water aggregate GMD ratio & Bolsdorfer 50 & -0.006 &
+						0.025 & [-1.298, 1.097] & 0.803 & 0.809 & [0.545, 1.022] \\
+						Oxalate:water aggregate fractal-dimension ratio & Control &
+						-0.789 & -0.805 & [-1.600, 0.071] & 1.046 & 1.046 & [1.033, 1.060] \\
+						Oxalate:water aggregate fractal-dimension ratio & Lime & 0.905
+						& 0.913 & [-0.005, 1.766] & 1.073 & 1.073 & [1.059, 1.087] \\
+						Oxalate:water aggregate fractal-dimension ratio &
+						H\"{u}hnerberg 50 & 0.411 & 0.408 & [-0.434, 1.255] & 1.065 &
+						1.065 & [1.052, 1.079] \\
+						Oxalate:water aggregate fractal-dimension ratio & Eifelgold 50
+						& -0.444 & -0.451 & [-1.282, 0.432] & 1.052 & 1.051 & [1.038, 1.065] \\
+						Oxalate:water aggregate fractal-dimension ratio & Bolsdorfer 50
+						& -0.154 & -0.157 & [-0.994, 0.704] & 1.056 & 1.056 & [1.043, 1.070] \\
+						Oxalate:water aggregate MWD ratio & Control & 0.200 & 0.197 &
+						[-0.830, 1.201] & 0.906 & 0.905 & [0.779, 1.028] \\
+						Oxalate:water aggregate MWD ratio & Lime & -0.445 & -0.455 &
+						[-1.397, 0.560] & 0.827 & 0.825 & [0.710, 0.950] \\
+						Oxalate:water aggregate MWD ratio & H\"{u}hnerberg 50 & 0.115 &
+						0.118 & [-0.874, 1.069] & 0.895 & 0.896 & [0.774, 1.012] \\
+						Oxalate:water aggregate MWD ratio & Eifelgold 50 & 0.234 &
+						0.240 & [-0.838, 1.270] & 0.910 & 0.911 & [0.778, 1.037] \\
+						Oxalate:water aggregate MWD ratio & Bolsdorfer 50 & -0.001 &
+						0.007 & [-1.176, 1.143] & 0.881 & 0.882 & [0.737, 1.021] \\
+						ATR--FTIR aromatic band-area change & Control & -0.130 & -0.132
+						& [-1.170, 0.942] & -0.072 & -0.072 & [-0.187, 0.047] \\
+						ATR--FTIR aromatic band-area change & Lime & -0.070 & -0.066 &
+						[-1.171, 1.029] & -0.065 & -0.065 & [-0.187, 0.057] \\
+						ATR--FTIR aromatic band-area change & H\"{u}hnerberg 50 & 0.028
+						& 0.027 & [-1.135, 1.210] & -0.054 & -0.054 & [-0.183, 0.077] \\
+						ATR--FTIR aromatic band-area change & Eifelgold 50 & -0.052 &
+						-0.050 & [-1.149, 1.074] & -0.063 & -0.063 & [-0.184, 0.062] \\
+						ATR--FTIR aromatic band-area change & Bolsdorfer 50 & 0.173 &
+						0.181 & [-0.863, 1.169] & -0.038 & -0.037 & [-0.153, 0.072] \\
+						ATR--FTIR carbonate-bending band-area change & Control & -0.068
+						& -0.070 & [-1.066, 0.963] & -0.031 & -0.031 & [-0.069, 0.010] \\
+						ATR--FTIR carbonate-bending band-area change & Lime & 0.053 &
+						0.057 & [-1.000, 1.086] & -0.026 & -0.026 & [-0.067, 0.014] \\
+						ATR--FTIR carbonate-bending band-area change & H\"{u}hnerberg
+						50 & 0.265 & 0.263 & [-0.772, 1.288] & -0.018 & -0.018 &
+						[-0.058, 0.022] \\
+						ATR--FTIR carbonate-bending band-area change & Eifelgold 50 &
+						-0.588 & -0.593 & [-1.622, 0.492] & -0.051 & -0.051 &
+						[-0.091, -0.009] \\
+						ATR--FTIR carbonate-bending band-area change & Bolsdorfer 50 &
+						0.381 & 0.388 & [-0.639, 1.382] & -0.013 & -0.013 & [-0.053, 0.026] \\
+						ATR--FTIR carbonate-stretching band-area change & Control &
+						-0.192 & -0.201 & [-1.210, 0.870] & 0.086 & 0.085 & [-0.019, 0.196] \\
+						ATR--FTIR carbonate-stretching band-area change & Lime & -0.157
+						& -0.164 & [-1.150, 0.868] & 0.090 & 0.089 & [-0.013, 0.196] \\
+						ATR--FTIR carbonate-stretching band-area change &
+						H\"{u}hnerberg 50 & 0.417 & 0.419 & [-0.693, 1.517] & 0.149 &
+						0.149 & [0.034, 0.263] \\
+						ATR--FTIR carbonate-stretching band-area change & Eifelgold 50
+						& -0.262 & -0.263 & [-1.315, 0.806] & 0.079 & 0.079 & [-0.030, 0.189] \\
+						ATR--FTIR carbonate-stretching band-area change & Bolsdorfer 50
+						& 0.158 & 0.162 & [-0.901, 1.224] & 0.122 & 0.123 & [0.013, 0.232] \\
+						ATR--FTIR carbonyl band-area change & Control & -0.542 & -0.553
+						& [-1.453, 0.412] & -0.547 & -0.550 & [-0.817, -0.264] \\
+						ATR--FTIR carbonyl band-area change & Lime & -0.398 & -0.407 &
+						[-1.295, 0.520] & -0.504 & -0.507 & [-0.770, -0.232] \\
+						ATR--FTIR carbonyl band-area change & H\"{u}hnerberg 50 & 0.473
+						& 0.475 & [-0.532, 1.496] & -0.246 & -0.245 & [-0.544, 0.057] \\
+						ATR--FTIR carbonyl band-area change & Eifelgold 50 & -0.194 &
+						-0.199 & [-1.114, 0.749] & -0.444 & -0.445 & [-0.717, -0.164] \\
+						ATR--FTIR carbonyl band-area change & Bolsdorfer 50 & 0.464 &
+						0.466 & [-0.526, 1.429] & -0.249 & -0.248 & [-0.542, 0.038] \\
+						ATR--FTIR total aliphatic band-area change & Control & -0.416 &
+						-0.431 & [-1.097, 0.360] & -0.065 & -0.066 & [-0.116, -0.007] \\
+						ATR--FTIR total aliphatic band-area change & Lime & -0.261 &
+						-0.267 & [-0.941, 0.420] & -0.053 & -0.054 & [-0.104, -0.003] \\
+						ATR--FTIR total aliphatic band-area change & H\"{u}hnerberg 50
+						& 0.053 & -0.036 & [-0.731, 1.222] & -0.030 & -0.037 &
+						[-0.088, 0.057] \\
+						ATR--FTIR total aliphatic band-area change & Eifelgold 50 &
+						-0.416 & -0.430 & [-1.047, 0.295] & -0.065 & -0.066 &
+						[-0.112, -0.012] \\
+						ATR--FTIR total aliphatic band-area change & Bolsdorfer 50 &
+						0.333 & 0.363 & [-0.494, 1.015] & -0.009 & -0.007 & [-0.071, 0.041] \\
+						ATR--FTIR total carboxylate band-area change & Control & -0.456
+						& -0.466 & [-1.361, 0.513] & -0.352 & -0.355 & [-0.627, -0.058] \\
+						ATR--FTIR total carboxylate band-area change & Lime & -0.371 &
+						-0.381 & [-1.288, 0.586] & -0.326 & -0.329 & [-0.604, -0.036] \\
+						ATR--FTIR total carboxylate band-area change & H\"{u}hnerberg
+						50 & 0.610 & 0.621 & [-0.456, 1.614] & -0.028 & -0.025 &
+						[-0.352, 0.276] \\
+						ATR--FTIR total carboxylate band-area change & Eifelgold 50 &
+						-0.230 & -0.235 & [-1.191, 0.715] & -0.283 & -0.285 & [-0.575, 0.004] \\
+						ATR--FTIR total carboxylate band-area change & Bolsdorfer 50 &
+						0.353 & 0.355 & [-0.680, 1.393] & -0.106 & -0.106 & [-0.420, 0.209] \\
+						ATR--FTIR polysaccharide band-area change & Control & 0.435 &
+						0.434 & [-0.634, 1.460] & 0.302 & 0.302 & [0.075, 0.520] \\
+						ATR--FTIR polysaccharide band-area change & Lime & -0.362 &
+						-0.366 & [-1.408, 0.722] & 0.133 & 0.132 & [-0.089, 0.363] \\
+						ATR--FTIR polysaccharide band-area change & H\"{u}hnerberg 50 &
+						-0.053 & -0.058 & [-1.127, 1.062] & 0.199 & 0.198 & [-0.029, 0.436] \\
+						ATR--FTIR polysaccharide band-area change & Eifelgold 50 &
+						-0.128 & -0.126 & [-1.173, 0.931] & 0.183 & 0.183 & [-0.039, 0.408] \\
+						ATR--FTIR polysaccharide band-area change & Bolsdorfer 50 &
+						0.031 & 0.038 & [-1.054, 1.114] & 0.217 & 0.218 & [-0.014, 0.447] \\
+						ATR--FTIR poorly crystalline mineral band-area change & Control
+						& -0.158 & -0.168 & [-1.075, 0.796] & -0.502 & -0.516 &
+						[-1.873, 0.928] \\
+						ATR--FTIR poorly crystalline mineral band-area change & Lime &
+						-0.159 & -0.158 & [-1.074, 0.793] & -0.503 & -0.501 & [-1.872, 0.923] \\
+						ATR--FTIR poorly crystalline mineral band-area change &
+						H\"{u}hnerberg 50 & 0.337 & 0.344 & [-0.617, 1.259] & 0.240 &
+						0.251 & [-1.188, 1.620] \\
+						ATR--FTIR poorly crystalline mineral band-area change &
+						Eifelgold 50 & -0.602 & -0.613 & [-1.608, 0.501] & -1.165 &
+						-1.181 & [-2.672, 0.486] \\
+						ATR--FTIR poorly crystalline mineral band-area change &
+						Bolsdorfer 50 & 0.564 & 0.567 & [-0.451, 1.563] & 0.580 & 0.585
+						& [-0.940, 2.075] \\
+						ATR--FTIR silicate band-area change & Control & 0.299 & 0.309 &
+						[-0.766, 1.312] & 0.251 & 0.254 & [-0.074, 0.560] \\
+						ATR--FTIR silicate band-area change & Lime & -0.400 & -0.407 &
+						[-1.442, 0.653] & 0.038 & 0.036 & [-0.280, 0.359] \\
+						ATR--FTIR silicate band-area change & H\"{u}hnerberg 50 &
+						-0.137 & -0.147 & [-1.197, 0.952] & 0.118 & 0.115 & [-0.205, 0.450] \\
+						ATR--FTIR silicate band-area change & Eifelgold 50 & 0.130 &
+						0.130 & [-0.958, 1.239] & 0.200 & 0.199 & [-0.132, 0.538] \\
+						ATR--FTIR silicate band-area change & Bolsdorfer 50 & -0.004 &
+						-0.002 & [-1.063, 1.071] & 0.159 & 0.159 & [-0.164, 0.487] \\
+						ATR--FTIR total band-area change & Control & -0.197 & -0.190 &
+						[-1.097, 0.727] & -0.772 & -0.760 & [-2.385, 0.884] \\
+						ATR--FTIR total band-area change & Lime & -0.305 & -0.305 &
+						[-1.228, 0.635] & -0.965 & -0.966 & [-2.620, 0.720] \\
+						ATR--FTIR total band-area change & H\"{u}hnerberg 50 & 0.404 &
+						0.411 & [-0.564, 1.329] & 0.305 & 0.318 & [-1.429, 1.963] \\
+						ATR--FTIR total band-area change & Eifelgold 50 & -0.574 &
+						-0.588 & [-1.532, 0.440] & -1.448 & -1.472 & [-3.165, 0.369] \\
+						ATR--FTIR total band-area change & Bolsdorfer 50 & 0.525 &
+						0.528 & [-0.505, 1.576] & 0.522 & 0.528 & [-1.325, 2.406] \\
+						Bulk SOC & Control & -0.253 & -0.262 & [-1.263, 0.794] & 1.995
+						& 1.993 & [1.817, 2.179] \\
+						Bulk SOC & Lime & 0.209 & 0.221 & [-0.833, 1.189] & 2.076 &
+						2.078 & [1.893, 2.248] \\
+						Bulk SOC & H\"{u}hnerberg 50 & -0.206 & -0.212 & [-1.277,
+						0.920] & 2.003 & 2.002 & [1.815, 2.201] \\
+						Bulk SOC & Eifelgold 50 & -0.101 & -0.111 & [-1.218, 1.086] &
+						2.022 & 2.020 & [1.825, 2.230] \\
+						Bulk SOC & Bolsdorfer 50 & 0.207 & 0.207 & [-0.862, 1.281] &
+						2.076 & 2.076 & [1.888, 2.265] \\
+						MAOM-C & Control & 0.272 & 0.272 & [-0.765, 1.284] & 1.108 &
+						1.108 & [0.847, 1.362] \\
+						MAOM-C & Lime & 0.176 & 0.180 & [-0.864, 1.228] & 1.084 & 1.085
+						& [0.822, 1.348] \\
+						MAOM-C & H\"{u}hnerberg 50 & -0.447 & -0.453 & [-1.516, 0.643]
+						& 0.927 & 0.926 & [0.659, 1.201] \\
+						MAOM-C & Eifelgold 50 & 0.047 & 0.049 & [-0.969, 1.035] & 1.051
+						& 1.052 & [0.796, 1.299] \\
+						MAOM-C & Bolsdorfer 50 & 0.055 & 0.059 & [-1.065, 1.165] &
+						1.053 & 1.054 & [0.772, 1.332] \\
+						oPOM-C & Control & -0.074 & -0.064 & [-1.192, 1.001] & 33.536 &
+						33.606 & [25.886, 40.891] \\
+						oPOM-C & Lime & -0.236 & -0.228 & [-1.368, 0.839] & 32.429 &
+						32.484 & [24.682, 39.783] \\
+						oPOM-C & H\"{u}hnerberg 50 & 0.237 & 0.245 & [-0.779, 1.224] &
+						35.663 & 35.716 & [28.710, 42.414] \\
+						oPOM-C & Eifelgold 50 & 0.318 & 0.324 & [-0.694, 1.277] &
+						36.219 & 36.257 & [29.293, 42.776] \\
+						oPOM-C & Bolsdorfer 50 & 0.047 & 0.054 & [-0.970, 1.019] &
+						34.363 & 34.409 & [27.409, 41.013] \\
+						fPOM-C & Control & -0.752 & -0.763 & [-1.658, 0.207] & 17.954 &
+						17.873 & [11.270, 25.034] \\
+						fPOM-C & Lime & -0.126 & -0.134 & [-1.101, 0.870] & 22.577 &
+						22.518 & [15.382, 29.928] \\
+						fPOM-C & H\"{u}hnerberg 50 & 0.676 & 0.692 & [-0.240, 1.523] &
+						28.498 & 28.614 & [21.740, 34.750] \\
+						fPOM-C & Eifelgold 50 & -0.199 & -0.198 & [-1.113, 0.694] &
+						22.036 & 22.047 & [15.290, 28.631] \\
+						fPOM-C & Bolsdorfer 50 & 0.482 & 0.498 & [-0.440, 1.377] &
+						27.066 & 27.184 & [20.259, 33.669] \\
+						Bulk $\Delta^{14}$C & Control & 0.328 & 0.335 & [-0.619, 1.264]
+						& -78.508 & -78.338 & [-102.844, -54.465] \\
+						Bulk $\Delta^{14}$C & Lime & 0.326 & 0.333 & [-0.608, 1.253] &
+						-78.558 & -78.372 & [-102.554, -54.746] \\
+						Bulk $\Delta^{14}$C & H\"{u}hnerberg 50 & 0.010 & 0.022 &
+						[-1.020, 1.005] & -86.666 & -86.356 & [-113.120, -61.111] \\
+						Bulk $\Delta^{14}$C & Eifelgold 50 & 0.162 & 0.173 & [-0.799,
+						1.101] & -82.762 & -82.489 & [-107.456, -58.648] \\
+						Bulk $\Delta^{14}$C & Bolsdorfer 50 & -0.548 & -0.543 &
+						[-1.628, 0.514] & -101.000 & -100.875 & [-128.744, -73.740] \\
+						MAOM $\Delta^{14}$C & Control & -0.164 & -0.164 & [-1.249,
+						0.922] & -105.712 & -105.703 & [-135.303, -76.057] \\
+						MAOM $\Delta^{14}$C & Lime & 0.118 & 0.122 & [-0.961, 1.158] &
+						-97.990 & -97.902 & [-127.443, -69.617] \\
+						MAOM $\Delta^{14}$C & H\"{u}hnerberg 50 & 0.231 & 0.235 &
+						[-0.989, 1.394] & -94.921 & -94.802 & [-128.214, -63.185] \\
+						MAOM $\Delta^{14}$C & Eifelgold 50 & -0.086 & -0.081 & [-1.090,
+						0.935] & -103.568 & -103.446 & [-130.985, -75.714] \\
+						MAOM $\Delta^{14}$C & Bolsdorfer 50 & 0.034 & 0.028 & [-1.009,
+						1.110] & -100.294 & -100.449 & [-128.763, -70.937] \\
+						oPOM $\Delta^{14}$C & Control & -0.091 & -0.092 & [-1.099,
+						0.911] & -36.422 & -36.450 & [-53.165, -19.780] \\
+						oPOM $\Delta^{14}$C & Lime & 0.263 & 0.266 & [-0.835, 1.346] &
+						-30.550 & -30.494 & [-48.788, -12.568] \\
+						oPOM $\Delta^{14}$C & H\"{u}hnerberg 50 & 0.261 & 0.262 &
+						[-0.785, 1.322] & -30.582 & -30.569 & [-47.955, -12.957] \\
+						oPOM $\Delta^{14}$C & Eifelgold 50 & -0.021 & -0.005 & [-1.195,
+						1.090] & -35.268 & -35.006 & [-54.755, -16.821] \\
+						oPOM $\Delta^{14}$C & Bolsdorfer 50 & -0.299 & -0.311 &
+						[-1.301, 0.738] & -39.877 & -40.075 & [-56.519, -22.666] \\
+						fPOM $\Delta^{14}$C & Control & -0.631 & -0.650 & [-1.516,
+						0.310] & -76.597 & -76.914 & [-91.574, -60.654] \\
+						fPOM $\Delta^{14}$C & Lime & 0.356 & 0.361 & [-0.530, 1.233] &
+						-59.886 & -59.798 & [-74.883, -45.037] \\
+						fPOM $\Delta^{14}$C & H\"{u}hnerberg 50 & 0.680 & 0.682 &
+						[-0.259, 1.585] & -54.400 & -54.364 & [-70.288, -39.072] \\
+						fPOM $\Delta^{14}$C & Eifelgold 50 & 0.059 & 0.053 & [-0.888,
+						1.038] & -64.912 & -65.007 & [-80.952, -48.335] \\
+						fPOM $\Delta^{14}$C & Bolsdorfer 50 & -0.544 & -0.550 &
+						[-1.482, 0.439] & -75.127 & -75.228 & [-91.006, -58.473] \\
+					\end{longtable}
+				\end{scriptsize}
+			\end{landscape}
+
+			\newpage
+			\begin{landscape}
+				\begin{longtable}{@{} >{\raggedright\arraybackslash}p{4.2cm}
+					>{\raggedright\arraybackslash}p{3.8cm} r r r r r r @{} }
+					\caption{Supported Bayesian treatment-minus-control contrasts in
+						standardized and original units, with 95\% credible intervals,
+						posterior exceedance probabilities $P(T_1 > T_2)$, and
+						directional Bayesian $p$-values ($p_{\mathrm{B}}$) computed from
+						10,000 posterior difference draws. Only contrasts with 95\%
+						credible intervals excluding zero ($p_{\mathrm{B}} < 0.025$) are
+						shown, with $p_{\mathrm{B}} = 1 - P(T_1 > T_2)$ for positive
+						contrasts and $p_{\mathrm{B}} = P(T_1 > T_2)$ for negative
+						contrasts. Positive and negative contrasts indicate higher and
+					lower values relative to the control, respectively.}\\
+					\label{tab:geochem_comparisons} \\
+					\toprule
+					Response & Comparison & Diff.$_{\text{std}}$ &
+					CI95$_{\text{std}}$ & Diff.$_{\text{orig}}$ &
+					CI95$_{\text{orig}}$ & $P(T_1 > T_2)$ & $p_{\mathrm{B}}$ \\
+					\midrule
+					\endfirsthead
+					\multicolumn{8}{c}{{\tablename\ \thetable{} -- continued from
+					previous page}} \\
+					\toprule
+					Response & Comparison & Diff.$_{\text{std}}$ &
+					CI95$_{\text{std}}$ & Diff.$_{\text{orig}}$ &
+					CI95$_{\text{orig}}$ & $P(T_1 > T_2)$ & $p_{\mathrm{B}}$ \\
+					\midrule
+					\endhead
+					\midrule \multicolumn{8}{r}{{Continued on next page}} \\ \endfoot
+					\bottomrule \endlastfoot
+					soil\_\allowbreak{}pH & Lime minus Control & 1.401 & [0.14, 2.57]
+					& 0.187 & [0.018, 0.343] & 0.982 & 0.018 \\
+					soil\_\allowbreak{}pH & HB 50 minus Control & 1.261 & [0.00,
+					2.44] & 0.168 & [0.000, 0.326] & 0.975 & 0.025 \\
+					soil\_\allowbreak{}pH & BD 50 minus Control & 1.608 & [0.36,
+					2.75] & 0.215 & [0.047, 0.368] & 0.992 & 0.008 \\
+					CEC\_\allowbreak{}K & BD 50 minus Control & 1.388 & [0.05, 2.61]
+					& 0.079 & [0.003, 0.149] & 0.978 & 0.022 \\
+					CEC\_\allowbreak{}Mg & HB 50 minus Control & 1.611 & [0.20, 2.84]
+					& 0.270 & [0.033, 0.476] & 0.985 & 0.015 \\
+					CEC\_\allowbreak{}Na & BD 50 minus Control & 1.468 & [0.69, 2.42]
+					& 0.031 & [0.014, 0.051] & 0.999 & 0.001 \\
+					Si\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}DCB & EG 50
+					minus Control & 1.039 & [0.05, 1.94] & 0.399 & [0.020, 0.746] &
+					0.980 & 0.020 \\
+					Si\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}DCB & BD 50
+					minus Control & 2.033 & [0.88, 3.03] & 0.781 & [0.339, 1.162] &
+					0.998 & 0.002 \\
+					Fe\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}Si\_\allowbreak{}ox
+					& HB 50 minus Control & -1.101 & [-2.11, -0.01] & -3.628 &
+					[-6.970, -0.048] & 0.024 & 0.024 \\
+					Fe\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}Si\_\allowbreak{}ox
+					& EG 50 minus Control & -1.650 & [-2.66, -0.53] & -5.439 &
+					[-8.776, -1.744] & 0.004 & 0.004 \\
+					Fe\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}Si\_\allowbreak{}ox
+					& BD 50 minus Control & -1.926 & [-2.94, -0.79] & -6.348 &
+					[-9.681, -2.606] & 0.002 & 0.002 \\
+					Al\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}Si\_\allowbreak{}ox
+					& Lime minus Control & -0.717 & [-1.36, -0.01] & -3.838 &
+					[-7.296, -0.071] & 0.023 & 0.023 \\
+					Al\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}Si\_\allowbreak{}ox
+					& HB 50 minus Control & -1.513 & [-2.14, -0.79] & -8.096 &
+					[-11.475, -4.244] & 0.000 & 0.000 \\
+					Al\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}Si\_\allowbreak{}ox
+					& EG 50 minus Control & -1.993 & [-2.63, -1.28] & -10.663 &
+					[-14.081, -6.831] & 0.000 & 0.000 \\
+					Al\_\allowbreak{}ox\_\allowbreak{}over\_\allowbreak{}Si\_\allowbreak{}ox
+					& BD 50 minus Control & -2.468 & [-3.11, -1.73] & -13.205 &
+					[-16.655, -9.257] & 0.000 & 0.000 \\
+					Tessier\_\allowbreak{}Acetic\_\allowbreak{}K\_\allowbreak{}mg\_\allowbreak{}g
+					& BD 50 minus Control & 1.293 & [0.78, 1.78] & 0.077 & [0.047,
+					0.106] & 1.000 & 0.000 \\
+					Tessier\_\allowbreak{}Acetic\_\allowbreak{}Na\_\allowbreak{}mg\_\allowbreak{}g
+					& EG 50 minus Control & 0.604 & [0.02, 1.19] & 0.058 & [0.002,
+					0.114] & 0.977 & 0.023 \\
+					Tessier\_\allowbreak{}Acetic\_\allowbreak{}Na\_\allowbreak{}mg\_\allowbreak{}g
+					& BD 50 minus Control & 1.447 & [0.76, 2.33] & 0.138 & [0.072,
+					0.223] & 1.000 & 0.000 \\
+					Tessier\_\allowbreak{}Acetic\_\allowbreak{}Mg\_\allowbreak{}mg\_\allowbreak{}g
+					& HB 50 minus Control & 2.181 & [1.10, 3.12] & 0.016 & [0.008,
+					0.023] & 0.999 & 0.001 \\
+					Tessier\_\allowbreak{}Acetic\_\allowbreak{}Mg\_\allowbreak{}mg\_\allowbreak{}g
+					& BD 50 minus Control & 1.426 & [0.41, 2.31] & 0.011 & [0.003,
+					0.017] & 0.995 & 0.005 \\
+					Tessier\_\allowbreak{}H2O2\_\allowbreak{}Fe\_\allowbreak{}mg\_\allowbreak{}g
+					& Lime minus Control & 1.471 & [0.13, 2.68] & 0.040 & [0.004,
+					0.074] & 0.984 & 0.016 \\
+					Tessier\_\allowbreak{}H2O2\_\allowbreak{}Al\_\allowbreak{}mg\_\allowbreak{}g
+					& Lime minus Control & 1.424 & [0.06, 2.72] & 0.027 & [0.001,
+					0.052] & 0.978 & 0.022 \\
+					Tessier\_\allowbreak{}H2O2\_\allowbreak{}Al\_\allowbreak{}mg\_\allowbreak{}g
+					& EG 50 minus Control & 1.383 & [0.04, 2.62] & 0.026 & [0.001,
+					0.050] & 0.978 & 0.022 \\
+					Tessier\_\allowbreak{}H2O2\_\allowbreak{}Si\_\allowbreak{}mg\_\allowbreak{}g
+					& Lime minus Control & 1.498 & [0.16, 2.67] & 0.035 & [0.004,
+					0.063] & 0.984 & 0.016 \\
+					Tessier\_\allowbreak{}H2O2\_\allowbreak{}Si\_\allowbreak{}mg\_\allowbreak{}g
+					& BD 50 minus Control & 1.526 & [0.12, 2.78] & 0.036 & [0.003,
+					0.065] & 0.984 & 0.016 \\
+					Tessier\_\allowbreak{}Hydroxylamine\_\allowbreak{}Fe\_\allowbreak{}mg\_\allowbreak{}g
+					& HB 50 minus Control & 1.399 & [0.04, 2.63] & 0.426 & [0.012,
+					0.803] & 0.978 & 0.022 \\
+					Tessier\_\allowbreak{}Hydroxylamine\_\allowbreak{}Si\_\allowbreak{}mg\_\allowbreak{}g
+					& HB 50 minus Control & 1.618 & [0.28, 2.85] & 0.361 & [0.062,
+					0.634] & 0.988 & 0.012 \\
+					Tessier\_\allowbreak{}Hydroxylamine\_\allowbreak{}Si\_\allowbreak{}mg\_\allowbreak{}g
+					& BD 50 minus Control & 1.379 & [0.07, 2.60] & 0.307 & [0.016,
+					0.579] & 0.979 & 0.021 \\
+					D\_\allowbreak{}oxalate\_\allowbreak{}over\_\allowbreak{}h2o &
+					Lime minus Control & 1.694 & [0.41, 2.84] & 0.027 & [0.007,
+					0.045] & 0.994 & 0.006 \\
+					C\_\allowbreak{}fPOM & HB 50 minus Control & 1.428 & [0.07, 2.66]
+					& 10.543 & [0.492, 19.655] & 0.979 & 0.021 \\
+				\end{longtable}
+
+				\newpage
+
+				\begin{longtable}{llrrrrr}
+					\caption{Posterior summary statistics (mean, median, SD, and 95\%
+						credible interval) of SoilR three-pool compartmental
+						parameters—decomposition rates ($k_f, k_i, k_s$), transfer
+						coefficients ($\alpha_{fi}, \alpha_{is}$), pool ages, and
+						whole-system transit time ($n_{\text{draws}} = 1,000$
+					post-burn-in draws per treatment).}\\
+					\label{tab:soilr_means}\\
+					\toprule
+					Treatment & Response & Mean & Median & SD & 95\% CI Low & 95\% CI High \\
+					\midrule
+					\endfirsthead
+					\multicolumn{7}{c}{{\tablename\ \thetable{} -- continued from
+					previous page}} \\
+					\toprule
+					Treatment & Response & Mean & Median & SD & 95\% CI Low & 95\% CI High \\
+					\midrule
+					\endhead
+					\midrule \multicolumn{7}{r}{{Continued on next page}} \\ \endfoot
+					\bottomrule \endlastfoot
+					Control & MAOM\_age & 99.867 & 84.830 & 48.083 & 43.799 & 229.340 \\
+					Control & alpha\_fi & 0.233 & 0.228 & 0.134 & 0.014 & 0.476 \\
+					Control & alpha\_is & 0.243 & 0.245 & 0.142 & 0.010 & 0.481 \\
+					Control & fPOM\_age & 3.627 & 3.623 & 0.269 & 3.138 & 4.215 \\
+					Control & kf & 0.274 & 0.273 & 0.020 & 0.235 & 0.314 \\
+					Control & ki & 0.045 & 0.039 & 0.028 & 0.008 & 0.107 \\
+					Control & ks & 0.024 & 0.023 & 0.013 & 0.002 & 0.047 \\
+					Control & oPOM\_age & 38.856 & 29.401 & 28.410 & 12.829 & 122.854 \\
+					Control & system\_transit\_time & 13.316 & 11.936 & 6.715 &
+					4.211 & 30.278 \\
+					Lime & MAOM\_age & 168.819 & 168.305 & 61.319 & 62.477 & 278.782 \\
+					Lime & alpha\_fi & 0.299 & 0.318 & 0.131 & 0.034 & 0.487 \\
+					Lime & alpha\_is & 0.283 & 0.297 & 0.140 & 0.022 & 0.489 \\
+					Lime & fPOM\_age & 2.654 & 2.720 & 0.405 & 1.739 & 3.384 \\
+					Lime & kf & 0.377 & 0.360 & 0.062 & 0.291 & 0.547 \\
+					Lime & ki & 0.028 & 0.025 & 0.018 & 0.006 & 0.068 \\
+					Lime & ks & 0.009 & 0.008 & 0.007 & 0.001 & 0.026 \\
+					Lime & oPOM\_age & 55.257 & 42.392 & 35.491 & 17.206 & 145.881 \\
+					Lime & system\_transit\_time & 23.748 & 21.182 & 12.781 & 4.812 & 57.662 \\
+					HB 50 & MAOM\_age & 81.459 & 70.092 & 34.640 & 43.710 & 168.119 \\
+					HB 50 & alpha\_fi & 0.248 & 0.250 & 0.133 & 0.018 & 0.477 \\
+					HB 50 & alpha\_is & 0.224 & 0.212 & 0.140 & 0.009 & 0.480 \\
+					HB 50 & fPOM\_age & 3.411 & 3.325 & 1.215 & 1.550 & 6.090 \\
+					HB 50 & kf & 0.325 & 0.296 & 0.117 & 0.163 & 0.607 \\
+					HB 50 & ki & 0.030 & 0.026 & 0.019 & 0.006 & 0.077 \\
+					HB 50 & ks & 0.040 & 0.042 & 0.009 & 0.016 & 0.050 \\
+					HB 50 & oPOM\_age & 53.725 & 42.888 & 33.598 & 17.649 & 139.231 \\
+					HB 50 & system\_transit\_time & 15.643 & 13.353 & 8.517 & 4.649 & 38.438 \\
+					EG 50 & MAOM\_age & 148.993 & 140.875 & 62.102 & 56.644 & 276.120 \\
+					EG 50 & alpha\_fi & 0.338 & 0.361 & 0.118 & 0.078 & 0.492 \\
+					EG 50 & alpha\_is & 0.256 & 0.257 & 0.146 & 0.017 & 0.486 \\
+					EG 50 & fPOM\_age & 2.831 & 2.651 & 1.523 & 0.806 & 6.478 \\
+					EG 50 & kf & 0.437 & 0.369 & 0.226 & 0.154 & 1.042 \\
+					EG 50 & ki & 0.028 & 0.022 & 0.022 & 0.005 & 0.082 \\
+					EG 50 & ks & 0.015 & 0.013 & 0.011 & 0.001 & 0.042 \\
+					EG 50 & oPOM\_age & 61.446 & 49.649 & 39.457 & 15.873 & 150.870 \\
+					EG 50 & system\_transit\_time & 27.421 & 24.438 & 14.111 & 7.519
+					& 62.571 \\
+					BD 50 & MAOM\_age & 120.539 & 104.608 & 64.510 & 39.105 & 251.454 \\
+					BD 50 & alpha\_fi & 0.305 & 0.326 & 0.132 & 0.038 & 0.492 \\
+					BD 50 & alpha\_is & 0.273 & 0.281 & 0.144 & 0.016 & 0.493 \\
+					BD 50 & fPOM\_age & 3.131 & 3.068 & 0.458 & 2.352 & 4.274 \\
+					BD 50 & kf & 0.320 & 0.320 & 0.044 & 0.232 & 0.413 \\
+					BD 50 & ki & 0.066 & 0.060 & 0.041 & 0.008 & 0.162 \\
+					BD 50 & ks & 0.017 & 0.014 & 0.013 & 0.001 & 0.046 \\
+					BD 50 & oPOM\_age & 29.583 & 19.919 & 26.848 & 9.328 & 116.236 \\
+					BD 50 & system\_transit\_time & 16.440 & 13.793 & 10.103 & 4.611
+					& 42.080 \\
+				\end{longtable}
+
+				\newpage
+
+				\newpage
+
+				\begin{longtable}{@{} >{\raggedright\arraybackslash}p{3.2cm}
+					>{\raggedright\arraybackslash}p{3.6cm} r r r r r r @{} }
+					\caption{Bayesian treatment-minus-control contrasts for SoilR
+						compartmental parameters (posterior mean, median, 95\% credible
+							interval, exceedance probability $P(T_1 > T_2)$, and
+							directional Bayesian $p$-value $p_{\mathrm{B}}$ across 10,000
+						posterior contrast draws). Here, $p_{\mathrm{B}} = 1 - P(T_1 > T_2)$
+						for positive contrasts and $p_{\mathrm{B}} = P(T_1 > T_2)$ for
+						negative contrasts; positive and negative contrasts indicate higher
+					and lower values relative to the control, respectively.}\\
+					\label{tab:soilr_tmt}\\
+					\toprule
+					Response & Comparison & Diff. Mean & Diff. Med. & 95\% Low & 95\%
+					High & $P(T_1 > T_2)$ & $p_{\mathrm{B}}$ \\
+					\midrule
+					\endfirsthead
+					\multicolumn{8}{c}{{\tablename\ \thetable{} -- continued from
+					previous page}} \\
+					\toprule
+					Response & Comparison & Diff. Mean & Diff. Med. & 95\% Low & 95\%
+					High & $P(T_1 > T_2)$ & $p_{\mathrm{B}}$ \\
+					\midrule
+					\endhead
+					\midrule \multicolumn{8}{r}{{Continued on next page}} \\ \endfoot
+					\bottomrule \endlastfoot
+					kf & Lime minus Control & 0.1033 & 0.0886 & 0.0073 & 0.2657 &
+					0.983 & 0.017 \\
+					kf & HB 50 minus Control & 0.0527 & 0.0224 & -0.1189 & 0.3401 &
+					0.595 & 0.405 \\
+					kf & EG 50 minus Control & 0.1665 & 0.0984 & -0.1251 & 0.7710 &
+					0.774 & 0.226 \\
+					kf & BD 50 minus Control & 0.0478 & 0.0471 & -0.0445 & 0.1485 &
+					0.849 & 0.151 \\
+					ki & Lime minus Control & -0.0164 & -0.0133 & -0.0852 & 0.0422 &
+					0.318 & 0.318 \\
+					ki & HB 50 minus Control & -0.0156 & -0.0131 & -0.0862 & 0.0474
+					& 0.331 & 0.331 \\
+					ki & EG 50 minus Control & -0.0170 & -0.0151 & -0.0877 & 0.0528
+					& 0.306 & 0.306 \\
+					ki & BD 50 minus Control & 0.0206 & 0.0183 & -0.0691 & 0.1260 &
+					0.648 & 0.352 \\
+					ks & Lime minus Control & -0.0145 & -0.0141 & -0.0418 & 0.0130 &
+					0.168 & 0.168 \\
+					ks & HB 50 minus Control & 0.0158 & 0.0166 & -0.0172 & 0.0431 &
+					0.830 & 0.170 \\
+					ks & EG 50 minus Control & -0.0086 & -0.0088 & -0.0395 & 0.0261
+					& 0.306 & 0.306 \\
+					ks & BD 50 minus Control & -0.0067 & -0.0070 & -0.0391 & 0.0306
+					& 0.344 & 0.344 \\
+					alpha\_\allowbreak{}fi & Lime minus Control & 0.0662 & 0.0728 &
+					-0.3075 & 0.3991 & 0.638 & 0.362 \\
+					alpha\_\allowbreak{}fi & HB 50 minus Control & 0.0165 & 0.0180 &
+					-0.3523 & 0.3783 & 0.535 & 0.465 \\
+					alpha\_\allowbreak{}fi & EG 50 minus Control & 0.1035 & 0.1109 &
+					-0.2674 & 0.4178 & 0.716 & 0.284 \\
+					alpha\_\allowbreak{}fi & BD 50 minus Control & 0.0744 & 0.0824 &
+					-0.3071 & 0.4087 & 0.654 & 0.346 \\
+					alpha\_\allowbreak{}is & Lime minus Control & 0.0390 & 0.0418 &
+					-0.3550 & 0.4149 & 0.576 & 0.424 \\
+					alpha\_\allowbreak{}is & HB 50 minus Control & -0.0174 & -0.0173
+					& -0.3858 & 0.3675 & 0.464 & 0.464 \\
+					alpha\_\allowbreak{}is & EG 50 minus Control & 0.0147 & 0.0131 &
+					-0.3789 & 0.4041 & 0.526 & 0.474 \\
+					alpha\_\allowbreak{}is & BD 50 minus Control & 0.0340 & 0.0354 &
+					-0.3628 & 0.4075 & 0.572 & 0.428 \\
+					fPOM\_\allowbreak{}age & Lime minus Control & -0.9760 & -0.9299
+					& -2.0213 & -0.0803 & 0.017 & 0.017 \\
+					fPOM\_\allowbreak{}age & HB 50 minus Control & -0.2131 & -0.2871
+					& -2.1810 & 2.5940 & 0.405 & 0.405 \\
+					fPOM\_\allowbreak{}age & EG 50 minus Control & -0.8050 & -1.0112
+					& -2.9168 & 2.8890 & 0.227 & 0.227 \\
+					fPOM\_\allowbreak{}age & BD 50 minus Control & -0.4977 & -0.5315
+					& -1.4846 & 0.6867 & 0.164 & 0.164 \\
+					oPOM\_\allowbreak{}age & Lime minus Control & 16.7248 & 12.3925
+					& -83.1933 & 118.2077 & 0.671 & 0.329 \\
+					oPOM\_\allowbreak{}age & HB 50 minus Control & 15.0884 & 11.3868
+					& -83.7154 & 113.6342 & 0.668 & 0.332 \\
+					oPOM\_\allowbreak{}age & EG 50 minus Control & 22.1355 & 15.5386
+					& -79.5731 & 123.6790 & 0.692 & 0.308 \\
+					oPOM\_\allowbreak{}age & BD 50 minus Control & -9.6543 & -7.6516
+					& -101.2636 & 85.5908 & 0.335 & 0.335 \\
+					MAOM\_\allowbreak{}age & Lime minus Control & 69.3557 & 71.6496
+					& -93.1630 & 204.7123 & 0.817 & 0.183 \\
+					MAOM\_\allowbreak{}age & HB 50 minus Control & -18.2955 &
+					-13.4298 & -155.1191 & 93.6847 & 0.372 & 0.372 \\
+					MAOM\_\allowbreak{}age & EG 50 minus Control & 49.1299 & 46.9107
+					& -112.5471 & 198.9814 & 0.739 & 0.261 \\
+					MAOM\_\allowbreak{}age & BD 50 minus Control & 20.5453 & 13.0205
+					& -137.6182 & 178.8737 & 0.574 & 0.426 \\
+					system\_\allowbreak{}transit\_\allowbreak{}time & Lime minus
+					Control & 10.1639 & 8.7568 & -14.6805 & 43.6949 & 0.769 & 0.231 \\
+					system\_\allowbreak{}transit\_\allowbreak{}time & HB 50 minus
+					Control & 2.1454 & 1.6125 & -17.4539 & 27.0946 & 0.575 & 0.425 \\
+					system\_\allowbreak{}transit\_\allowbreak{}time & EG 50 minus
+					Control & 14.2518 & 12.1491 & -12.1911 & 50.6958 & 0.834 & 0.166 \\
+					system\_\allowbreak{}transit\_\allowbreak{}time & BD 50 minus
+					Control & 3.1954 & 2.0094 & -17.3042 & 31.5769 & 0.581 & 0.419 \\
+				\end{longtable}
+
+				\newpage
+
+				\begin{table}[htbp]
+					\centering
+					\caption{In-sample predictive performance metrics (RMSE, MAE,
+							squared correlation $R^2_{\text{in}}$, and 95\% credible interval
+						coverage for fitted means and posterior predictions) for
+						one-standard-error parsimonious Bayesian Gaussian models
+						(projpred + PSIS-LOO) predicting carbon and $\Delta^{14}\text{C}$
+						across bulk soil and density fractions ($n = 15$ plots; $k$ =
+					number of retained predictors).}
+					\label{tab:cd14c_mod_perf}
+					\begingroup
+					\small
+					\setlength{\tabcolsep}{5pt}
+					\renewcommand{\arraystretch}{1.2}
+					\begin{tabular}{llrrrrrrr}
+						\toprule
+						Response & Model & $n$ & $k$ & RMSE & MAE & $R^2_{\text{in}}$ &
+						\makecell[r]{$\text{Cov}_{95,}$\\$\text{mean}$} &
+						\makecell[r]{$\text{Cov}_{95,}$\\$\text{pred}$} \\
+						\midrule
+						C\_Bulk & projpred one-SE best model & 15 & 2 & 0.075 & 0.065 &
+						0.820 & 0.533 & 1 \\
+						C\_MAOM & projpred one-SE best model & 15 & 1 & 0.099 & 0.080 &
+						0.837 & 0.600 & 1 \\
+						C\_oPOM & projpred one-SE best model & 15 & 2 & 3.278 & 2.690 &
+						0.759 & 0.800 & 1 \\
+						C\_fPOM & projpred one-SE best model & 15 & 1 & 4.878 & 4.185 &
+						0.544 & 0.600 & 1 \\
+						d14C\_2026\_Bulk & projpred one-SE best model & 15 & 2 & 11.536
+						& 9.612 & 0.790 & 0.733 & 1 \\
+						d14C\_2026\_MAOM & projpred one-SE best model & 15 & 2 & 11.053
+						& 9.538 & 0.827 & 0.600 & 1 \\
+						d14C\_2026\_oPOM & projpred one-SE best model & 15 & 3 & 6.875 &
+						5.765 & 0.824 & 0.533 & 1 \\
+						d14C\_2026\_fPOM & projpred one-SE best model & 15 & 4 & 7.113 &
+						5.990 & 0.849 & 0.667 & 1 \\
+						\bottomrule
+					\end{tabular}
+					\endgroup
+				\end{table}
+
+				\newpage
+
+				\begin{longtable}{llrrrrrrr}
+					\caption{Posterior coefficient estimates (standardized and
+						original-unit slopes per predictor SD) for predictors retained in
+						the parsimonious projpred models of carbon and
+					$\Delta^{14}\text{C}$ across bulk soil, MAOM, oPOM, and fPOM}\\
+					\label{tab:coeffs_cd14c}\\
+					\toprule
+					Response & Term & Est. & SD & Q2.5 & Q50 & Q97.5 & $P(>0)$ &
+					Orig. Est./SD \\
+					\midrule
+					\endfirsthead
+					\multicolumn{9}{c}{{\tablename\ \thetable{} -- continued from
+					previous page}} \\
+					\toprule
+					Response & Term & Est. & SD & Q2.5 & Q50 & Q97.5 & $P(>0)$ &
+					Orig. Est./SD \\
+					\midrule
+					\endhead
+					\midrule \multicolumn{9}{r}{{Continued on next page}} \\ \endfoot
+					\bottomrule \endlastfoot
+					C\_Bulk & Intercept & -0.002 & 0.136 & -0.271 & -0.001 & 0.267 &
+					0.496 & 0.000 \\
+					C\_Bulk & CEC\_Ca & 1.012 & 0.182 & 0.617 & 1.025 & 1.333 &
+					1.000 & 0.178 \\
+					C\_Bulk & Tessier\_Hydroxylamine\_Fe\_mg\_g & -0.493 & 0.176 &
+					-0.805 & -0.502 & -0.109 & 0.010 & -0.087 \\
+					C\_MAOM & Intercept & -0.001 & 0.124 & -0.247 & -0.001 & 0.242 &
+					0.498 & 0.000 \\
+					C\_MAOM & D\_h2o & 0.862 & 0.125 & 0.604 & 0.866 & 1.094 &
+					1.000 & 0.216 \\
+					C\_oPOM & Intercept & 0.000 & 0.150 & -0.304 & 0.000 & 0.299 &
+					0.499 & 0.002 \\
+					C\_oPOM & Al\_Oct2023 & 0.638 & 0.149 & 0.326 & 0.643 & 0.925 &
+					1.000 & 4.367 \\
+					C\_oPOM & Tessier\_Hydroxylamine\_Si\_mg\_g & 0.469 & 0.149 &
+					0.160 & 0.472 & 0.754 & 0.996 & 3.208 \\
+					C\_fPOM & Intercept & 0.002 & 0.199 & -0.390 & 0.001 & 0.405 &
+					0.503 & 0.014 \\
+					C\_fPOM & pH\_Oct2023 & 0.630 & 0.196 & 0.210 & 0.639 & 0.999 &
+					0.995 & 4.648 \\
+					d14C\_2026\_Bulk & Intercept & -0.002 & 0.140 & -0.281 & -0.003 &
+					0.271 & 0.492 & -0.048 \\
+					d14C\_2026\_Bulk & Tessier\_Acetic\_Na\_mg\_g & -0.741 & 0.146 &
+					-1.014 & -0.746 & -0.439 & 0.000 & -19.035 \\
+					d14C\_2026\_Bulk & Fe\_ox\_over\_DCB & -0.436 & 0.141 & -0.706 &
+					-0.441 & -0.144 & 0.006 & -11.194 \\
+					d14C\_2026\_MAOM & Intercept & -0.002 & 0.127 & -0.259 & -0.002 &
+					0.254 & 0.493 & -0.054 \\
+					d14C\_2026\_MAOM & Tessier\_Hydroxylamine\_Si\_mg\_g & 0.591 &
+					0.126 & 0.336 & 0.594 & 0.838 & 1.000 & 16.140 \\
+					d14C\_2026\_MAOM & D\_h2o & 0.559 & 0.129 & 0.291 & 0.562 & 0.804
+					& 1.000 & 15.261 \\
+					d14C\_2026\_oPOM & Intercept & 0.001 & 0.139 & -0.275 & 0.001 &
+					0.279 & 0.502 & 0.020 \\
+					d14C\_2026\_oPOM & Al\_Oct2023 & -0.675 & 0.141 & -0.939 & -0.680
+					& -0.372 & 0.000 & -11.210 \\
+					d14C\_2026\_oPOM & Fe\_ox\_over\_DCB & -0.472 & 0.149 & -0.753 &
+					-0.475 & -0.161 & 0.003 & -7.835 \\
+					d14C\_2026\_oPOM & soil\_EC & -0.341 & 0.150 & -0.628 & -0.346 &
+					-0.037 & 0.013 & -5.670 \\
+					d14C\_2026\_fPOM & Intercept & -0.004 & 0.149 & -0.298 & -0.002 &
+					0.290 & 0.492 & -0.061 \\
+					d14C\_2026\_fPOM & Mn\_Oct2023 & 0.861 & 0.222 & 0.349 & 0.885 &
+					1.241 & 0.999 & 14.585 \\
+					d14C\_2026\_fPOM & FTIR\_delta\_aromatic & 0.666 & 0.194 & 0.234
+					& 0.683 & 1.003 & 0.997 & 11.273 \\
+					d14C\_2026\_fPOM & CEC\_Mn & -0.607 & 0.228 & -0.997 & -0.626 &
+					-0.107 & 0.012 & -10.283 \\
+					d14C\_2026\_fPOM & FTIR\_delta\_Carbonate\_bend & -0.407 & 0.213
+					& -0.766 & -0.427 & 0.076 & 0.044 & -6.883 \\
+				\end{longtable}
+
+				\newpage
+				\begingroup
+				\small
+				\setlength{\tabcolsep}{3pt}
+				\begin{longtable}{@{} >{\raggedright\arraybackslash}p{2.6cm}
+						>{\raggedright\arraybackslash}p{6.0cm}
+					*{6}{>{\centering\arraybackslash}p{1.6cm}} @{} }
+					\caption{Posterior Spearman rank correlations ($r$) between SoilR
+						parameters and geochemical/FTIR predictors, accounting for
+					posterior uncertainty in modelled turnover and persistence metrics.}\\
+					\label{tab:soilr_corr_sub}\\
+					\toprule
+					Outcome & Predictor & Mean $r$ & Med. $r$ & SD & 95\% CI &
+					$P(r>0)$ & $P(|r|>0.5)$ \\
+					\midrule
+					\endfirsthead
+					\multicolumn{8}{c}{{\tablename\ \thetable{} -- continued from
+					previous page}} \\
+					\toprule
+					Outcome & Predictor & Mean $r$ & Med. $r$ & SD & 95\% CI &
+					$P(r>0)$ & $P(|r|>0.5)$ \\
+					\midrule
+					\endhead
+					\midrule \multicolumn{8}{r}{{Continued on next page}} \\ \endfoot
+					\bottomrule \endlastfoot
+					MAOM\_age & CEC\_Al & 0.378 & 0.40 & 0.391 & [-0.60, 0.90] &
+					0.821 & 0.421 \\
+					alpha\_is & Tessier\_Hydroxylamine\_Mn\_mg\_g & 0.040 & 0.10 &
+					0.490 & [-0.90, 0.90] & 0.520 & 0.333 \\
+					alpha\_is & Tessier\_H2O2\_Na\_mg\_g & -0.056 & -0.10 & 0.492 &
+					[-0.90, 0.90] & 0.432 & 0.343 \\
+					alpha\_is & Mn\_Oct2023 & -0.080 & -0.10 & 0.494 & [-0.90, 0.90]
+					& 0.405 & 0.351 \\
+					alpha\_is & Mn\_ox\_over\_DCB & 0.090 & 0.10 & 0.492 & [-0.90,
+					0.90] & 0.544 & 0.352 \\
+					alpha\_is & Tessier\_H2O2\_Al\_mg\_g & 0.136 & 0.20 & 0.487 &
+					[-0.80, 0.90] & 0.592 & 0.366 \\
+					alpha\_is & Tessier\_H2O2\_Fe\_mg\_g & 0.122 & 0.10 & 0.496 &
+					[-0.80, 0.90] & 0.570 & 0.360 \\
+					alpha\_is & Tessier\_H2O2\_K\_mg\_g & 0.089 & 0.10 & 0.507 &
+					[-0.90, 0.90] & 0.532 & 0.374 \\
+					alpha\_is & FTIR\_delta\_total\_area & -0.056 & -0.10 & 0.495 &
+					[-0.90, 0.90] & 0.440 & 0.352 \\
+					alpha\_is & FTIR\_delta\_poorly\_crystalline & -0.048 & 0.00 &
+					0.499 & [-0.90, 0.90] & 0.454 & 0.360 \\
+					alpha\_is & FTIR\_delta\_polysaccharide & -0.075 & -0.10 & 0.496
+					& [-0.90, 0.90] & 0.405 & 0.357 \\
+					fPOM\_age & Tessier\_H2O2\_K\_mg\_g & -0.444 & -0.60 & 0.435 &
+					[-1.00, 0.40] & 0.191 & 0.531 \\
+					fPOM\_age & Tessier\_H2O2\_Fe\_mg\_g & -0.492 & -0.50 & 0.318 &
+					[-0.90, 0.20] & 0.050 & 0.468 \\
+					kf & Tessier\_H2O2\_Al\_mg\_g & 0.495 & 0.50 & 0.317 & [-0.20,
+					0.90] & 0.901 & 0.479 \\
+					kf & Tessier\_H2O2\_K\_mg\_g & 0.450 & 0.60 & 0.430 & [-0.40,
+					1.00] & 0.774 & 0.539 \\
+					kf & FTIR\_delta\_polysaccharide & -0.475 & -0.50 & 0.296 &
+					[-0.90, 0.20] & 0.061 & 0.502 \\
+					ki & FTIR\_delta\_polysaccharide & 0.340 & 0.40 & 0.437 &
+					[-0.60, 0.90] & 0.738 & 0.462 \\
+					ki & Mn\_Oct2023 & -0.377 & -0.50 & 0.442 & [-1.00, 0.70] &
+					0.174 & 0.492 \\
+					ki & Tessier\_H2O2\_Na\_mg\_g & -0.301 & -0.40 & 0.447 & [-0.90,
+					0.70] & 0.250 & 0.430 \\
+					ki & Tessier\_Hydroxylamine\_Mn\_mg\_g & -0.312 & -0.40 & 0.439
+					& [-0.90, 0.70] & 0.238 & 0.428 \\
+					ks & FTIR\_delta\_COO\_total & 0.346 & 0.30 & 0.358 & [-0.30,
+					0.90] & 0.792 & 0.320 \\
+					ks & Fe\_ox\_over\_DCB & 0.461 & 0.50 & 0.348 & [-0.30, 1.00] &
+					0.884 & 0.430 \\
+					ks & CEC\_Mg & 0.350 & 0.30 & 0.357 & [-0.40, 0.90] & 0.804 & 0.326 \\
+					ks & FTIR\_delta\_carbonyl & 0.344 & 0.30 & 0.366 & [-0.40,
+					1.00] & 0.788 & 0.330 \\
+					ks & CEC\_Al & -0.484 & -0.50 & 0.317 & [-1.00, 0.20] & 0.046 & 0.485 \\
+					oPOM\_age & Tessier\_H2O2\_Na\_mg\_g & 0.298 & 0.40 & 0.453 &
+					[-0.70, 0.90] & 0.692 & 0.437 \\
+					oPOM\_age & Mn\_Oct2023 & 0.384 & 0.50 & 0.436 & [-0.70, 1.00] &
+					0.795 & 0.477 \\
+					oPOM\_age & FTIR\_delta\_polysaccharide & -0.321 & -0.40 & 0.441
+					& [-0.90, 0.60] & 0.231 & 0.435 \\
+					system\_transit\_time & Tessier\_H2O2\_K\_mg\_g & 0.419 & 0.50 &
+					0.417 & [-0.60, 1.00] & 0.815 & 0.505 \\
+					system\_transit\_time & Tessier\_H2O2\_Al\_mg\_g & 0.397 & 0.50
+					& 0.431 & [-0.60, 1.00] & 0.792 & 0.506 \\
+					system\_transit\_time & Tessier\_H2O2\_Fe\_mg\_g & 0.404 & 0.50
+					& 0.426 & [-0.60, 1.00] & 0.795 & 0.501 \\
+					system\_transit\_time & Tessier\_Hydroxylamine\_Mn\_mg\_g &
+					0.280 & 0.30 & 0.437 & [-0.70, 0.90] & 0.736 & 0.381 \\
+					system\_transit\_time & Mn\_ox\_over\_DCB & 0.326 & 0.40 & 0.446
+					& [-0.70, 0.90] & 0.734 & 0.444 \\
+					system\_transit\_time & FTIR\_delta\_poorly\_crystalline &
+					-0.339 & -0.40 & 0.455 & [-1.00, 0.70] & 0.217 & 0.468 \\
+					system\_transit\_time & FTIR\_delta\_total\_area & -0.357 &
+					-0.50 & 0.442 & [-0.90, 0.70] & 0.199 & 0.472 \\
+					system\_transit\_time & FTIR\_delta\_polysaccharide & -0.385 &
+					-0.50 & 0.436 & [-1.00, 0.60] & 0.184 & 0.490 \\
+				\end{longtable}
+				\endgroup
+			\end{landscape}
+			\clearpage
+			\subsection{Supplementary Figures}
+			\label{sec:si_figures}
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/temporal_porewater_alkalinity.png}
+				\caption{Temporal dynamics of soil porewater carbonate alkalinity
+					(2023-2025) across silicate, lime, and unamended control
+				treatments at the Westmalle field trial.}
+				\label{fig:temporal_porewater_alkalinity}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/FTIR_comparison.png}
+				\caption{
+					Posterior comparisons of relative changes in integrated
+					attenuated total reflectance Fourier-transform infrared
+					(ATR-FTIR) band areas ($\Delta A_{\mathrm{band}}$, \%) following
+					cation extraction with 1 M ammonium acetate ($\mathrm{NH_4OAc}$,
+					pH 7) between the amended treatments and the unamended control.
+					Band areas were integrated from ALS baseline-corrected, L2
+					vector-normalised spectra over the
+					$800$--$3000\ \mathrm{cm}^{-1}$ spectral range. Changes in band
+					areas represent relative differences following extraction and
+					provide an indication of changes in the spectral features
+					associated with the extracted cation fraction.
+				}
+				\label{fig:FTIR_comparison}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/aggstab_comparison.png}
+				\caption{
+					Posterior comparisons of soil aggregate stability indices between
+					the amended treatments and the unamended control.
+					Wet-sieving indices comprise mean weight diameter (MWD),
+					geometric mean diameter (GMD), and aggregate fractal dimension
+					($D$), measured following water ($\mathrm{H_2O}$) soaking.
+					Oxalate-to-water ratios ($\mathrm{Oxalate}:\mathrm{H_2O}$) are
+					also shown to assess the relative contribution of
+					oxalate-extractable cementing phases to aggregate stability.
+				}
+				\label{fig:aggstab_comparison}
+			\end{figure}
+
+			\newpage
+
+			\clearpage
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.2\textwidth]{figures/observed_vs_predicted_panel_C_pools.png}
+				\caption{Observed versus posterior mean predicted organic carbon
+					concentrations across bulk soil and physical density fractions
+					(fPOM, oPOM, and MAOM) from one-standard-error parsimonious
+					Bayesian Gaussian models selected via projection predictive
+					variable selection (projpred) and PSIS-LOO cross-validation on
+					standardized ($z$-scored) geochemical and spectroscopic predictors
+					($n = 15$ plots). Points represent posterior mean fitted values
+					($\mu$), with blue intervals indicating 95\% credible intervals
+					for the fitted means and grey intervals indicating 95\% posterior
+					predictive intervals for replicated observations ($y_{\mathrm{rep}}$),
+				which additionally incorporate residual variation.}
+				\label{fig:obs_vs_pred_C}
+			\end{figure}
+
+			\clearpage
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.2\textwidth]{figures/observed_vs_predicted_panel_d14C_pools.png}
+				\caption{Observed versus posterior mean predicted radiocarbon
+					values ($\Delta^{14}$C) across bulk soil and physical density
+					fractions (fPOM, oPOM, and MAOM) from one-standard-error
+					parsimonious Bayesian Gaussian models selected via projection
+					predictive variable selection (projpred) and PSIS-LOO
+					cross-validation on standardized ($z$-scored) geochemical and
+					spectroscopic predictors ($n = 15$ plots). Points represent
+					posterior mean fitted values ($\mu$), with blue intervals
+					indicating 95\% credible intervals for the fitted means and
+					grey intervals indicating 95\% posterior predictive intervals
+					for replicated observations ($y_{\mathrm{rep}}$), which
+				additionally incorporate residual variation.}
+				\label{fig:obs_vs_pred_d14C}
+			\end{figure}
+			\clearpage
+
+			% density and pair plots SoilR modeled pars
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/pairs_plot_control.png}
+				\caption{Marginal posterior density and bivariate pairs plots for
+					SoilR three-pool compartmental parameters ($k_f, k_i, k_s$,
+					$\alpha_{fi}, \alpha_{is}$) from adaptive Metropolis MCMC sampling
+				in Control plots.}
+				\label{fig:pairs_plot_control}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/pairs_plot_Bolsdorfer.png}
+				\caption{Marginal posterior density and bivariate pairs plots for
+					SoilR three-pool compartmental parameters ($k_f, k_i, k_s$,
+					$\alpha_{fi}, \alpha_{is}$) from adaptive Metropolis MCMC sampling
+				in Bolsdorfer basalt plots.}
+				\label{fig:pairs_plot_Bolsdorfer}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/pairs_plot_Huhnerberg.png}
+				\caption{Marginal posterior density and bivariate pairs plots for
+					SoilR three-pool compartmental parameters ($k_f, k_i, k_s$,
+					$\alpha_{fi}, \alpha_{is}$) from adaptive Metropolis MCMC sampling
+				in H\"uhnerberg basalt plots.}
+				\label{fig:pairs_plot_Huhnerberg}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/pairs_plot_Eifelgold.png}
+				\caption{Marginal posterior density and bivariate pairs plots for
+					SoilR three-pool compartmental parameters ($k_f, k_i, k_s$,
+					$\alpha_{fi}, \alpha_{is}$) from adaptive Metropolis MCMC sampling
+				in Eifelgold plots.}
+				\label{fig:pairs_plot_Eifelgold}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/pairs_plot_Lime.png}
+				\caption{Marginal posterior density and bivariate pairs plots for
+					SoilR three-pool compartmental parameters ($k_f, k_i, k_s$,
+					$\alpha_{fi}, \alpha_{is}$) from adaptive Metropolis MCMC sampling
+				in Lime plots.}
+				\label{fig:pairs_plot_Lime}
+			\end{figure}
+
+			\newpage
+
+			% trace plots SoilR modeled pars
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/convergence_plot_control.png}
+				\caption{MCMC trace and convergence diagnostics for SoilR
+				three-pool model parameters in Control plots.}
+				\label{fig:convergence_plot_control}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/convergence_plot_Bolsdorfer.png}
+				\caption{MCMC trace and convergence diagnostics for SoilR
+				three-pool model parameters in Bolsdorfer basalt plots.}
+				\label{fig:convergence_plot_Bolsdorfer}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/convergence_plot_Huhnerberg.png}
+				\caption{MCMC trace and convergence diagnostics for SoilR
+				three-pool model parameters in H\"uhnerberg basalt plots.}
+				\label{fig:convergence_plot_Huhnerberg}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/convergence_plot_Eifelgold.png}
+				\caption{MCMC trace and convergence diagnostics for SoilR
+				three-pool model parameters in Eifelgold tephrite plots.}
+				\label{fig:convergence_plot_Eifelgold}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/convergence_plot_Lime.png}
+				\caption{MCMC trace and convergence diagnostics for SoilR
+				three-pool model parameters in Lime plots.}
+				\label{fig:convergence_plot_Lime}
+			\end{figure}
+
+			\newpage
+
+			% posterior distributions of modeled SoilR pars
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/plot_log_age_tt_control.png}
+				\caption{Posterior distributions of SoilR-derived pool ages (fPOM,
+					oPOM, MAOM) and whole-system carbon transit time (0--500 yr
+				horizon) in control soil.}
+				\label{fig:plot_log_age_tt_control}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/plot_log_age_tt_Bolsdorfer.png}
+				\caption{Posterior distributions of SoilR-derived pool ages (fPOM,
+					oPOM, MAOM) and whole-system carbon transit time (0--500 yr
+				horizon) in soil amended with Bolsdorfer basalt.}
+				\label{fig:plot_log_age_tt_Bolsdorfer}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/plot_log_age_tt_Huhnerberg.png}
+				\caption{Posterior distributions of SoilR-derived pool ages (fPOM,
+					oPOM, MAOM) and whole-system carbon transit time (0--500 yr
+				horizon) in soil amended with H\"uhnerberg basalt.}
+				\label{fig:plot_log_age_tt_Huhnerberg}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/plot_log_age_tt_Eifelgold.png}
+				\caption{Posterior distributions of SoilR-derived pool ages (fPOM,
+					oPOM, MAOM) and whole-system carbon transit time (0--500 yr
+				horizon) in soil amended with Eifelgold tephrite.}
+				\label{fig:plot_log_age_tt_Eifelgold}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/plot_log_age_tt_Lime.png}
+				\caption{Posterior distributions of SoilR-derived pool ages (fPOM,
+					oPOM, MAOM) and whole-system carbon transit time (0--500 yr
+				horizon) in soil amended with lime.}
+				\label{fig:plot_log_age_tt_Lime}
+			\end{figure}
+
+			% spearman correlations
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/soilR_spearmancorr.png}
+				\caption{Posterior Spearman rank correlations ($r$) between SoilR
+					compartmental turnover/persistence parameters  (soil organic
+						matter decomposition rates, transfer coefficients, soil organic
+					matter pool ages and system transit time) and geochemical
+					properties. Geochemical predictors are displayed only where the
+				absolute median Spearman rho $\geq$ 0.5 for at least one parameter}
+				\label{fig:soilR_spearmancorr}
+			\end{figure}
+
+			% residual plots for C and D14C prediction models from geochem pars
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_C_Bulk.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of bulk soil organic carbon concentration.}
+				\label{fig:posterior_residuals_faceted_C_Bulk}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_C_fPOM.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of fPOM organic carbon concentration.}
+				\label{fig:posterior_residuals_faceted_C_fPOM}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_C_oPOM.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of oPOM organic carbon concentration.}
+				\label{fig:posterior_residuals_faceted_C_oPOM}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_C_MAOM.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of MAOM organic carbon concentration.}
+				\label{fig:posterior_residuals_faceted_C_MAOM}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_d14C_2026_Bulk.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of bulk soil $\Delta^{14}\text{C}$ (2026). }
+				\label{fig:posterior_residuals_faceted_d14C_2026_Bulk}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_d14C_2026_fPOM.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of fPOM $\Delta^{14}\text{C}$ (2026). }
+				\label{fig:posterior_residuals_faceted_d14C_2026_fPOM}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_d14C_2026_oPOM.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of oPOM $\Delta^{14}\text{C}$ (2026). }
+				\label{fig:posterior_residuals_faceted_d14C_2026_oPOM}
+			\end{figure}
+
+			\newpage
+
+			\begin{figure}[htbp]
+				\centering
+				\includegraphics[width=1.0\textwidth]{figures/posterior_residuals_faceted_d14C_2026_MAOM.png}
+				\caption{Posterior mean residuals and 95\% credible intervals
+					plotted against selected predictors for the parsimonious projpred
+				Bayesian models of MAOM $\Delta^{14}\text{C}$ (2026).}
+				\label{fig:posterior_residuals_faceted_d14C_2026_MAOM}
+			\end{figure}
+
+			\end{document}
